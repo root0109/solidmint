@@ -78,19 +78,23 @@
     }
     function root() { return (window.Shopify && window.Shopify.routes && window.Shopify.routes.root) || '/'; }
 
-    document.addEventListener('submit', function (event) {
+    // Listen on window so theme.js document listeners (pending-variant lock) always run first,
+    // whatever order the scripts load in.
+    window.addEventListener('submit', function (event) {
       var form = event.target;
-      if (event.defaultPrevented || !drawer() || !window.fetch || !window.FormData) return;
+      if (event.defaultPrevented || !drawer() || !window.fetch || !window.FormData || !form.getAttribute) return;
       var action = form.getAttribute('action') || '';
       if (!/\/cart\/add\/?$/.test(action)) return;
+      if (form.closest('[data-product-section][aria-busy="true"]')) { event.preventDefault(); return; }
       event.preventDefault();
+      if (form.hasAttribute('data-cart-adding')) return;
       var submitter = event.submitter;
       var data = new FormData(form);
       if (submitter && submitter.name) data.append(submitter.name, submitter.value);
       data.append('sections', SECTION);
       data.append('sections_url', window.location.pathname);
-      if (submitter) submitter.disabled = true;
-      form.setAttribute('aria-busy', 'true');
+      form.setAttribute('data-cart-adding', '');
+      if (submitter) submitter.setAttribute('aria-disabled', 'true');
       var error = form.querySelector('[data-cart-add-error]');
       if (error) error.remove();
       fetch(action.replace(/\/?$/, '') + '.js', { method: 'POST', body: data, headers: { Accept: 'application/json', 'X-Requested-With': 'XMLHttpRequest' } })
@@ -110,11 +114,10 @@
           form.appendChild(message);
         })
         .finally(function () {
-          if (submitter) submitter.disabled = false;
-          form.removeAttribute('aria-busy');
+          if (submitter) submitter.removeAttribute('aria-disabled');
+          form.removeAttribute('data-cart-adding');
         });
     });
-
     document.addEventListener('click', function (event) {
       var dialog = drawer();
       if (!dialog) return;
