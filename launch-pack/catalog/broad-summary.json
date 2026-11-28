@@ -1,0 +1,16 @@
+{
+  "date": "2026-11-23",
+  "departments": 12,
+  "distinct_design_briefs": 240,
+  "pilot_candidates": 48,
+  "sale_ready_products": 0,
+  "explanation": "240 concepts across 12 departments; 10 currently link original procedural CAD, representing 7 families including four Ganesha study variations. All remain unprinted and unapproved. Local source provenance does not prove global legal exclusivity.",
+  "import_warning": "Optional new-store DRAFT seed import is deliberately unpriced. Shopify defaults missing prices to zero. DO NOT activate these drafts until exact specs, real price, rights, tests and stock are approved. Use the briefs CSV for sourcing first.",
+  "pilot_selection": "Editorial sampling slate for subject/process coverage, not evidence-ranked paid demand. Includes nonfunctional cartoon-blaster display briefs and varied devotional subjects.",
+  "breadth_expansion": "Build original CAD and commission exclusive sculpts. Shared, public-domain or ordinary merchant-licensed models cannot satisfy the owner exclusivity requirement. Do not count size or finish variants as independent design research.",
+  "original_cad_candidates": 10,
+  "original_design_families": 7,
+  "original_nonhome_stl_files": 59,
+  "briefs_without_original_mesh": 230,
+  "originality_policy": "Store STL files must be independently authored for this brand or exclusively commissioned. Shared, CC0 and nonexclusive merchant models are reference-only outside this release. Original renders or actual photography only; no copied product photos."
+}

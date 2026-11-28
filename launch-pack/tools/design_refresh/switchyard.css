@@ -1,0 +1,37 @@
+.shop-theme-switchyard{--shop-bg:#f2f0e5;--shop-ink:#101f36;--shop-header:#10213d;--shop-action:#203cb5;--shop-line:#101f36}
+.shop-theme-switchyard .shop-head{border-bottom:6px solid #f5d83c}
+.shop-theme-switchyard .shop-head .shop-wordmark,.shop-theme-switchyard .shop-head .wordmark{letter-spacing:-.04em;font-weight:900}
+.shop-theme-switchyard .shop-nav{background:#233eaa}
+.shop-theme-switchyard .switchboard{margin:1.25rem 0 2.5rem;border:2px solid #101f36;background:#f7f4e9;color:#101f36;box-shadow:8px 8px 0 #101f36}
+.shop-theme-switchyard .switchboard-heading{display:flex;justify-content:space-between;gap:2rem;align-items:center;padding:clamp(1.2rem,3vw,3rem);background:#f3db4d;border-bottom:2px solid #101f36}
+.shop-theme-switchyard .switchboard-heading h1{font:900 clamp(2.5rem,5vw,5.5rem)/.95 Arial,sans-serif;letter-spacing:-.065em;margin:.4rem 0 1rem;max-width:15ch}
+.shop-theme-switchyard .switchboard-heading p:not(.switchboard-kicker){max-width:40rem;line-height:1.45}
+.shop-theme-switchyard .switchboard-heading a{margin-top:.5rem}
+.shop-theme-switchyard .switchboard-kicker,.shop-theme-switchyard .switchboard-title span,.shop-theme-switchyard .switchboard-paths>span{font:800 .72rem/1.2 Arial,sans-serif;letter-spacing:.1em}
+.shop-theme-switchyard .switchboard-kicker span{display:inline-grid;place-items:center;border:2px solid;width:1.8rem;height:1.8rem;border-radius:50%}
+.shop-theme-switchyard .switchboard-stamp{flex:0 0 10rem;display:grid;place-items:center;transform:rotate(7deg);border:3px solid #101f36;border-radius:50%;width:10rem;height:10rem;background:#f17c58;text-align:center;font:900 1.45rem/.9 Arial,sans-serif;letter-spacing:-.04em}
+.shop-theme-switchyard .switchboard-stamp span{font-size:1.8rem}
+.shop-theme-switchyard .switchboard-body{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(15rem,.8fr)}
+.shop-theme-switchyard .switchboard-directory,.shop-theme-switchyard .switchboard-products{padding:clamp(1rem,2vw,2rem);min-width:0}
+.shop-theme-switchyard .switchboard-directory{border-right:2px solid #101f36;background:#bfe5db}
+.shop-theme-switchyard .switchboard-products{background:#eee8d9}
+.shop-theme-switchyard .switchboard-title{display:flex;justify-content:space-between;align-items:end;gap:1rem;margin-bottom:1rem}
+.shop-theme-switchyard .switchboard-title h2{font:900 clamp(1.5rem,2.5vw,2.6rem)/1 Arial,sans-serif;letter-spacing:-.05em;margin:0}
+.shop-theme-switchyard .switchboard-title span{text-align:right}
+.shop-theme-switchyard .switchboard-links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.55rem}
+.shop-theme-switchyard .switchboard-links a{display:flex;align-items:center;justify-content:space-between;gap:.4rem;min-height:4.5rem;padding:.7rem;border:2px solid #101f36;background:#fff7d5;color:#101f36;text-decoration:none;font-weight:800;line-height:1.15;box-shadow:3px 3px 0 #101f36}
+.shop-theme-switchyard .switchboard-links a:after{content:'↗';font-size:1.2rem}
+.shop-theme-switchyard .switchboard-links a:nth-child(4n + 2){background:#f6b9a8}.shop-theme-switchyard .switchboard-links a:nth-child(4n + 3){background:#c6c9f4}.shop-theme-switchyard .switchboard-links a:nth-child(4n){background:#f6dd68}
+.shop-theme-switchyard .switchboard-links a:hover,.shop-theme-switchyard .switchboard-links a:focus-visible{transform:translate(2px,2px);box-shadow:1px 1px 0 #101f36;text-decoration:underline}
+.shop-theme-switchyard .switchboard-products .shop-feature{border:2px solid #101f36;min-height:0;height:clamp(14rem,22vw,22rem)}
+.shop-theme-switchyard .switchboard-products .shop-feature span{border-radius:0;border:1px solid #101f36;background:#fff9e4}
+.shop-theme-switchyard .switchboard-product-pair{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;margin-top:.6rem}
+.shop-theme-switchyard .switchboard-product-pair .shop-feature{height:9rem}
+.shop-theme-switchyard .switchboard-paths{display:flex;align-items:center;gap:.7rem;flex-wrap:wrap;padding:1rem;background:#203cb5;color:#fff;border-top:2px solid #101f36}
+.shop-theme-switchyard .switchboard-paths a{display:inline-flex;align-items:center;min-height:2.5rem;padding:.4rem .8rem;background:#fff;color:#101f36;border:2px solid #101f36;text-decoration:none;font-weight:700}
+.shop-theme-switchyard .switchboard-paths a:hover{text-decoration:underline;background:#f5d83c}
+.shop-theme-switchyard .shop-shelf{border:2px solid #101f36;box-shadow:4px 4px 0 #101f36}
+.shop-theme-switchyard .shop-shelf-head{background:#c6c9f4;border-bottom:2px solid #101f36}
+.shop-theme-switchyard .shop-tile{border:2px solid #101f36}
+@media(max-width:900px){.shop-theme-switchyard .switchboard-body{grid-template-columns:1fr}.shop-theme-switchyard .switchboard-directory{border-right:0;border-bottom:2px solid #101f36}.shop-theme-switchyard .switchboard-products{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}.shop-theme-switchyard .switchboard-products .switchboard-title{grid-column:1/-1}.shop-theme-switchyard .switchboard-product-pair{margin:0}.shop-theme-switchyard .switchboard-products .shop-feature,.shop-theme-switchyard .switchboard-product-pair .shop-feature{height:13rem}}
+@media(max-width:560px){.shop-theme-switchyard .switchboard{margin-right:5px}.shop-theme-switchyard .switchboard-heading{gap:.6rem}.shop-theme-switchyard .switchboard-heading h1{font-size:2.5rem}.shop-theme-switchyard .switchboard-stamp{flex-basis:5rem;width:5rem;height:5rem;font-size:.75rem;border-width:2px}.shop-theme-switchyard .switchboard-stamp span{font-size:1rem}.shop-theme-switchyard .switchboard-links{grid-template-columns:repeat(2,minmax(0,1fr))}.shop-theme-switchyard .switchboard-links a{font-size:.87rem;min-height:4.3rem}.shop-theme-switchyard .switchboard-products{grid-template-columns:1fr}.shop-theme-switchyard .switchboard-products .switchboard-title{grid-column:auto}.shop-theme-switchyard .switchboard-products .shop-feature{height:14rem}.shop-theme-switchyard .switchboard-product-pair .shop-feature{height:8rem}}

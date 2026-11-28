@@ -1,0 +1,19 @@
+Purpose,Collection title,URL handle,Condition,Product tag
+Homepage shelf,Games & collectibles,games-and-collectibles,Product tag is equal to,ff-shelf-play
+Homepage shelf,Devotional & heritage,devotional-and-heritage,Product tag is equal to,ff-shelf-sacred
+Homepage shelf,For the home,for-the-home,Product tag is equal to,ff-shelf-interior
+Homepage shelf,For the desk & shelf,for-the-desk-and-shelf,Product tag is equal to,ff-shelf-space
+Department destination,Devotional idols & shrine art,devotional,Product tag is equal to,ff-dept-devotional
+Department destination,Collector figures & dioramas,collector-figures,Product tag is equal to,ff-dept-collector-figures
+Department destination,"Premium toys, games & puzzles",toys-games,Product tag is equal to,ff-dept-toys-games
+Department destination,Cosplay & nonfunctional props,cosplay-props,Product tag is equal to,ff-dept-cosplay-props
+Department destination,Architectural & heritage models,architecture,Product tag is equal to,ff-dept-architecture
+Department destination,"Portraits, wedding & family commissions",portraits,Product tag is equal to,ff-dept-portraits
+Department destination,Business displays & branded commissions,business-displays,Product tag is equal to,ff-dept-business-displays
+Department destination,Scale vehicles & hobby displays,scale-hobby,Product tag is equal to,ff-dept-scale-hobby
+Department destination,Educational & museum displays,education-exhibits,Product tag is equal to,ff-dept-education-exhibits
+Department destination,"Fashion, events & statement accessories",fashion-events,Product tag is equal to,ff-dept-fashion-events
+Department destination,"Home, lighting & interior systems",interiors,Product tag is equal to,ff-dept-interiors
+Department destination,Professional prototypes & master patterns,professional-mockups,Product tag is equal to,ff-dept-professional-mockups
+Department destination,Traditional Devotional,traditional-devotional,Product tag is equal to,ff-dept-traditional-devotional
+Department destination,Modern Devotional,modern-devotional,Product tag is equal to,ff-dept-modern-devotional

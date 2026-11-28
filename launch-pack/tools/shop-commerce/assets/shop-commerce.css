@@ -1,0 +1,101 @@
+.commerce-detail { grid-template-columns: minmax(0,1.12fr) minmax(0,.88fr); }
+.commerce-detail .product-copy { min-width: 0; }
+.commerce-detail .product-copy h1 { font-size: clamp(2rem,4vw,4.5rem); }
+.commerce-detail .product-price { font-weight: 650; }
+.commerce-detail .product-price s { font-size: .82em; font-weight: 400; }
+.commerce-stock, .commerce-rating, .commerce-policies { font-size: .9rem; }
+.commerce-stock { margin: .35rem 0 0; font-weight: 500; }
+.commerce-variant-swatches { display: flex; gap: .35rem; flex-wrap: wrap; }
+.commerce-variant-swatches button { display: inline-grid; place-items: center; min-width: 44px; min-height: 44px; padding: .3rem; border: 1px solid var(--line); background: var(--paper); cursor: pointer; }
+.commerce-variant-swatches button[aria-pressed="true"] { outline: 2px solid var(--accent); outline-offset: -2px; }
+.commerce-swatch { display: inline-block; width: 1.55rem; height: 1.55rem; flex: 0 0 auto; background: var(--swatch-colour, transparent); overflow: hidden; border: 1px solid var(--line); border-radius: 50%; }
+.commerce-swatch img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.commerce-gallery { display: block; min-width: 0; }
+.commerce-panels { background: var(--muted); }
+.commerce-panels .product-media > img, .commerce-panels .product-media > video {
+  width: 100%; height: clamp(22rem,51vw,42rem); object-fit: contain;
+}
+.commerce-panels iframe, .commerce-panels model-viewer { width: 100%; height: clamp(22rem,51vw,42rem); }
+.commerce-zoom { display: block; position: relative; cursor: zoom-in; }
+.commerce-zoom > span { position: absolute; right: .8rem; bottom: .8rem; display: grid; place-items: center; width: 2.5rem; height: 2.5rem; background: var(--paper); color: var(--ink); border-radius: 50%; font-size: 1.35rem; }
+.commerce-thumbs { display: flex; gap: .55rem; overflow-x: auto; padding: .7rem .18rem .3rem; }
+.commerce-thumbs a { position: relative; flex: 0 0 4.2rem; display: block; border: 1px solid var(--line); background: var(--muted); }
+.commerce-thumbs [aria-current] { outline: 2px solid var(--ink); outline-offset: 1px; }
+.commerce-thumbs img { width: 100%; height: 4rem; object-fit: contain; }
+.commerce-thumbs span { position: absolute; right: .15rem; bottom: .15rem; background: var(--paper); font: 600 .7rem/1.3 var(--body); padding-inline: .2rem; }
+.commerce-personalization { padding-block: .7rem; border-block: 1px solid var(--line); }
+.commerce-personalization summary, .commerce-filter-panel > summary { font-weight: 650; }
+.commerce-personalization label, .commerce-personalization input { display: block; margin-top: .5rem; }
+.commerce-personalization input { width: 100%; }
+.commerce-policies { display: flex; flex-wrap: wrap; gap: .5rem 1.2rem; }
+.commerce-pickup { list-style: none; padding: 0; margin: .75rem 0 0; }
+.commerce-pickup li + li { margin-top: .65rem; }
+.commerce-pickup span { display: block; }
+.store-breadcrumbs { padding-block: .8rem; font-size: .875rem; overflow-wrap: anywhere; }
+.store-breadcrumbs ol { display: flex; flex-wrap: wrap; align-items: baseline; gap: .15rem .65rem; margin: 0; padding: 0; list-style: none; }
+.store-breadcrumbs li + li::before { content: '›'; margin-inline-end: .5rem; }
+.store-breadcrumbs + .page-space { padding-block-start: clamp(.85rem, 2vw, 2rem); }
+.commerce-nojs a { display: inline-flex; align-items: center; min-height: 44px; margin-inline-end: 1rem; }
+@media (scripting: none) { .commerce-detail .variant-selects { display: none; } }
+.commerce-search { position: relative; display: block; min-width: 0; color: var(--ink); }
+.commerce-search form { display: flex; align-items: stretch; border: 1px solid var(--field-line); color: var(--ink); background: var(--paper); }
+.commerce-search input[type=search] { flex: 1 1 auto; width: 100%; border: 0; background: transparent; color: inherit; }
+.commerce-search button { display: grid; place-items: center; flex: 0 0 2.85rem; border: 0; background: transparent; color: inherit; cursor: pointer; }
+.commerce-search :focus-visible { outline-offset: -3px; }
+.commerce-suggestions { position: absolute; z-index: 25; top: 100%; inset-inline: 0; max-height: min(52vh,26rem); overflow: auto; background: var(--paper); color: var(--ink); border: 1px solid var(--line); box-shadow: 0 10px 25px #0002; }
+.commerce-suggestions a { display: flex; align-items: center; min-height: 3.55rem; padding: .4rem .7rem; gap: .65rem; text-align: start; white-space: normal; overflow-wrap: anywhere; text-decoration: none; }
+.commerce-suggestions a:hover, .commerce-suggestions [aria-selected=true] { background: var(--muted); outline: 1px solid var(--line); outline-offset: -1px; }
+.commerce-suggestions img { width: 3rem; height: 3rem; object-fit: contain; background: var(--muted); }
+.commerce-suggestions small { display: block; }
+.commerce-search-page header .commerce-search { max-width: 40rem; margin-top: 1.5rem; }
+.commerce-results-layout { display: grid; grid-template-columns: minmax(12rem,16rem) minmax(0,1fr); gap: clamp(1.3rem,3.6vw,4rem); align-items: start; }
+.commerce-results-layout[data-no-filters] { grid-template-columns: minmax(0,1fr); }
+.commerce-filter-panel > summary { padding-block: .75rem; font-size: 1.18rem; border-block: 1px solid var(--line); }
+.commerce-filter { border-bottom: 1px solid var(--line); }
+.commerce-filter > summary { padding-block: .65rem; font-weight: 650; }
+.commerce-filter-values { max-height: 15rem; overflow: auto; padding-block-end: .5rem; }
+.commerce-filter-values label { display: flex; gap: .6rem; align-items: center; min-height: 2.45rem; cursor: pointer; }
+.commerce-filter-values input { flex: 0 0 auto; min-height: 0; width: 1rem; height: 1rem; accent-color: var(--accent); margin: 0; }
+.commerce-filter-values label:has(:disabled) { opacity: .6; cursor: default; }
+.commerce-filter-values small { margin-inline-start: auto; }
+.commerce-filter-panel > button { margin-block-start: .85rem; }
+.commerce-price-range { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .5rem; padding-block-end: .7rem; }
+.commerce-price-range label, .commerce-sort label { font-size: .83rem; }
+.commerce-price-range input { display: block; width: 100%; margin-top: .25rem; }
+.commerce-active, .commerce-sort, .commerce-sort > div { display: flex; gap: .55rem; flex-wrap: wrap; align-items: center; }
+.commerce-active { margin-top: .75rem; }
+.commerce-active a { padding: .35rem .6rem; border: 1px solid var(--line); font-size: .85rem; text-decoration: none; }
+.commerce-active .commerce-clear { border-color: transparent; text-decoration: underline; }
+.commerce-results { min-width: 0; }
+.commerce-sort { justify-content: space-between; padding-block-end: 1rem; margin-bottom: 1rem; border-bottom: 1px solid var(--line); }
+.commerce-related { padding-block: 2rem; }
+.commerce-related h2 { margin-bottom: 1.4rem; }
+.commerce-related .product-grid { grid-template-columns: repeat(4,minmax(0,1fr)); }
+.commerce-catalog .product-grid { grid-template-columns: repeat(3,minmax(0,1fr)); }
+@media (max-width: 900px) {
+  .commerce-catalog .product-grid, .commerce-related .product-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
+@media (max-width: 700px) {
+  .commerce-results-layout, .commerce-detail { grid-template-columns: minmax(0,1fr); }
+  .commerce-panels .product-media > img, .commerce-panels .product-media > video, .commerce-panels iframe, .commerce-panels model-viewer { height: clamp(15rem,89vw,32rem); }
+  .commerce-sort > div { width: 100%; }
+  .commerce-sort select { flex: 1 1 8rem; }
+  .commerce-filter-panel { max-height: none; overflow: visible; }
+}
+/* Exchange and Blockparty draw side-by-side tiles. Inside the multi-column native
+   grids (catalog, search, related products, blog) that leaves too little room for
+   the copy, so stack image over copy through tablet landscape widths. */
+@media (max-width: 1199px) {
+  :is(.shop-theme-exchange,.shop-theme-blockparty) .product-grid .shop-tile {
+    grid-template-columns: minmax(0,1fr);
+  }
+  :is(.shop-theme-exchange,.shop-theme-blockparty) .product-grid .shop-tile > a:first-child {
+    min-height: 0;
+    aspect-ratio: 1;
+    border-inline-end: 0;
+    border-radius: 0;
+  }
+  .shop-theme-blockparty .product-grid .shop-tile > a:first-child {
+    border-radius: .6rem .6rem 0 0;
+  }
+}

@@ -1,0 +1,20 @@
+{% liquid
+  assign material = variant.metafields.custom.material | default: product.metafields.custom.material
+  assign dimensions = variant.metafields.custom.dimensions | default: product.metafields.custom.dimensions
+  assign includes = variant.metafields.custom.included_items | default: product.metafields.custom.included_items
+  assign care = product.metafields.custom.care
+  assign origin = product.metafields.custom.country_of_origin
+%}
+{% if material != blank or dimensions != blank or includes != blank or care != blank or origin != blank or variant.sku != blank %}
+  <details class="product-specs" open>
+    <summary>{{ 'commerce.specifications' | t }}</summary>
+    <dl>
+      {% if material != blank %}<dt>{{ 'product.material' | t }}</dt><dd>{{ material | metafield_tag }}</dd>{% endif %}
+      {% if dimensions != blank %}<dt>{{ 'product.dimensions' | t }}</dt><dd>{{ dimensions | metafield_tag }}</dd>{% endif %}
+      {% if includes != blank %}<dt>{{ 'commerce.includes' | t }}</dt><dd>{{ includes | metafield_tag }}</dd>{% endif %}
+      {% if care != blank %}<dt>{{ 'product.care' | t }}</dt><dd>{{ care | metafield_tag }}</dd>{% endif %}
+      {% if origin != blank %}<dt>{{ 'product.origin' | t }}</dt><dd>{{ origin | metafield_tag }}</dd>{% endif %}
+      {% if variant.sku != blank %}<dt>{{ 'commerce.sku' | t }}</dt><dd>{{ variant.sku | escape }}</dd>{% endif %}
+    </dl>
+  </details>
+{% endif %}

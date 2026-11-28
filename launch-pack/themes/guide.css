@@ -1,0 +1,27 @@
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; font: 1rem/1.58 Arial, sans-serif; color: #252923; background: #f3f1e8; }
+a { color: #38462e; text-underline-offset: .2em; }
+:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+.guide, .wrap { width: min(100% - 2rem, 76rem); margin-inline: auto; padding-block: clamp(1.5rem, 5vw, 4.75rem); }
+pre { overflow-x: auto; padding: 18px; background: #e5e9df; font-size: 14px; }
+.reading { max-width: 51rem; }
+.guide-head { margin-bottom: 2.2rem; }
+.guide-head p { margin: .75rem 0; }
+h1, h2 { font-family: Georgia, 'Times New Roman', serif; font-weight: 500; line-height: 1.05; margin: 0; letter-spacing: -.05em; }
+h1 { font-size: clamp(2.65rem, 8vw, 5.75rem); margin-top: .95rem; }
+h2 { font-size: clamp(1.65rem, 3vw, 2.65rem); }
+.back { font-size: .95rem; font-weight: 700; }
+.theme-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.15rem; }
+.theme-card { display: grid; background: #fffdf6; border: 1px solid #b7baab; }
+.theme-image { min-height: 11rem; display: flex; align-items: flex-end; gap: 1rem; padding: clamp(.9rem, 3vw, 2.15rem); font: 700 clamp(1.8rem, 3.3vw, 3.3rem)/1.05 Georgia, serif; text-decoration: none; }
+.theme-image:hover span { text-decoration: underline; }
+.theme-image svg { width: 3.6rem; height: 3.6rem; flex: 0 0 auto; }
+.tile-signal { color: #fff; background: #1235c8; font-family: 'Trebuchet MS', Arial, sans-serif; }
+.tile-signal svg { color: #ffb922; }
+.theme-text { padding: 1.15rem; display: flex; flex-direction: column; align-items: start; }
+.links { display: flex; flex-wrap: wrap; gap: 1.1rem; margin-top: auto; font-weight: 700; }
+.reading section { padding-block: 1.55rem; border-top: 1px solid #b7baab; }
+.reading li + li { margin-top: .5rem; }
+code { overflow-wrap: anywhere; }
+pre { white-space: pre-wrap; background: #e9e8de; padding: .85rem; }
+@media (max-width: 610px) { .theme-grid { grid-template-columns: 1fr; } }

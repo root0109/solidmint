@@ -1,0 +1,202 @@
+{
+  "date": "2026-11-23",
+  "policy": "Store STL files must be independently authored for this brand or exclusively commissioned. Shared, CC0 and nonexclusive merchant models are reference-only outside this release. Original renders or actual photography only; no copied product photos.",
+  "design_families": 7,
+  "catalog_candidates": 10,
+  "stl_files": 59,
+  "assets": [
+    {
+      "product_id": "FF-DEV-001",
+      "design_family": "ORIGINAL-GANESHA-STUDY-FAMILY",
+      "title": "Padma blessing study — Ganesha-inspired CAD study",
+      "stl_files": [
+        "production-original/devotional/stl/FF-OG-DEV-001.stl"
+      ],
+      "preview": "production-original/devotional/previews/FF-OG-DEV-001.png",
+      "manifest": "production-original/devotional/model-manifest.json",
+      "editable_source": "production-original/devotional/generate.py",
+      "originality": "Authored here using mathematical construction; no external geometry or product-image tracing. Common ideas and local hashes do not establish global legal novelty.",
+      "sample_approved": false,
+      "physical_photo": false
+    },
+    {
+      "product_id": "FF-DEV-002",
+      "design_family": "ORIGINAL-GANESHA-STUDY-FAMILY",
+      "title": "Torana lotus study — Ganesha-inspired CAD study",
+      "stl_files": [
+        "production-original/devotional/stl/FF-OG-DEV-002.stl"
+      ],
+      "preview": "production-original/devotional/previews/FF-OG-DEV-002.png",
+      "manifest": "production-original/devotional/model-manifest.json",
+      "editable_source": "production-original/devotional/generate.py",
+      "originality": "Authored here using mathematical construction; no external geometry or product-image tracing. Common ideas and local hashes do not establish global legal novelty.",
+      "sample_approved": false,
+      "physical_photo": false
+    },
+    {
+      "product_id": "FF-DEV-003",
+      "design_family": "ORIGINAL-GANESHA-STUDY-FAMILY",
+      "title": "Lehar crown study — Ganesha-inspired CAD study",
+      "stl_files": [
+        "production-original/devotional/stl/FF-OG-DEV-003.stl"
+      ],
+      "preview": "production-original/devotional/previews/FF-OG-DEV-003.png",
+      "manifest": "production-original/devotional/model-manifest.json",
+      "editable_source": "production-original/devotional/generate.py",
+      "originality": "Authored here using mathematical construction; no external geometry or product-image tracing. Common ideas and local hashes do not establish global legal novelty.",
+      "sample_approved": false,
+      "physical_photo": false
+    },
+    {
+      "product_id": "FF-DEV-005",
+      "design_family": "ORIGINAL-GANESHA-STUDY-FAMILY",
+      "title": "Sahaj seated study — Ganesha-inspired CAD study",
+      "stl_files": [
+        "production-original/devotional/stl/FF-OG-DEV-004.stl"
+      ],
+      "preview": "production-original/devotional/previews/FF-OG-DEV-004.png",
+      "manifest": "production-original/devotional/model-manifest.json",
+      "editable_source": "production-original/devotional/generate.py",
+      "originality": "Authored here using mathematical construction; no external geometry or product-image tracing. Common ideas and local hashes do not establish global legal novelty.",
+      "sample_approved": false,
+      "physical_photo": false
+    },
+    {
+      "product_id": "FF-GAM-001",
+      "design_family": "ORIGINAL-CHESS-baoli-court",
+      "title": "Baoli Court Chess Set — original CAD prototype",
+      "stl_files": [
+        "production-original/games/stl/baoli-court/bishop.stl",
+        "production-original/games/stl/baoli-court/board-panel.stl",
+        "production-original/games/stl/baoli-court/board-tile.stl",
+        "production-original/games/stl/baoli-court/king.stl",
+        "production-original/games/stl/baoli-court/knight.stl",
+        "production-original/games/stl/baoli-court/pawn.stl",
+        "production-original/games/stl/baoli-court/queen.stl",
+        "production-original/games/stl/baoli-court/rook.stl",
+        "production-original/games/stl/shared-quadrant-bridge.stl"
+      ],
+      "preview": "production-original/games/previews/baoli-court.png",
+      "manifest": "production-original/games/games-manifest.json",
+      "editable_source": "production-original/games/build_games.py",
+      "originality": "Authored here using mathematical construction; no external geometry or product-image tracing. Common ideas and local hashes do not establish global legal novelty.",
+      "sample_approved": false,
+      "physical_photo": false
+    },
+    {
+      "product_id": "FF-GAM-002",
+      "design_family": "ORIGINAL-CHESS-jali-court",
+      "title": "Jali Court Chess Set — original CAD prototype",
+      "stl_files": [
+        "production-original/games/stl/jali-court/bishop.stl",
+        "production-original/games/stl/jali-court/board-panel.stl",
+        "production-original/games/stl/jali-court/board-tile.stl",
+        "production-original/games/stl/jali-court/king.stl",
+        "production-original/games/stl/jali-court/knight.stl",
+        "production-original/games/stl/jali-court/pawn.stl",
+        "production-original/games/stl/jali-court/queen.stl",
+        "production-original/games/stl/jali-court/rook.stl",
+        "production-original/games/stl/shared-quadrant-bridge.stl"
+      ],
+      "preview": "production-original/games/previews/jali-court.png",
+      "manifest": "production-original/games/games-manifest.json",
+      "editable_source": "production-original/games/build_games.py",
+      "originality": "Authored here using mathematical construction; no external geometry or product-image tracing. Common ideas and local hashes do not establish global legal novelty.",
+      "sample_approved": false,
+      "physical_photo": false
+    },
+    {
+      "product_id": "FF-GAM-003",
+      "design_family": "ORIGINAL-CHESS-monsoon-line",
+      "title": "Monsoon Line Chess Set — original CAD prototype",
+      "stl_files": [
+        "production-original/games/stl/monsoon-line/bishop.stl",
+        "production-original/games/stl/monsoon-line/board-panel.stl",
+        "production-original/games/stl/monsoon-line/board-tile.stl",
+        "production-original/games/stl/monsoon-line/king.stl",
+        "production-original/games/stl/monsoon-line/knight.stl",
+        "production-original/games/stl/monsoon-line/pawn.stl",
+        "production-original/games/stl/monsoon-line/queen.stl",
+        "production-original/games/stl/monsoon-line/rook.stl",
+        "production-original/games/stl/shared-quadrant-bridge.stl"
+      ],
+      "preview": "production-original/games/previews/monsoon-line.png",
+      "manifest": "production-original/games/games-manifest.json",
+      "editable_source": "production-original/games/build_games.py",
+      "originality": "Authored here using mathematical construction; no external geometry or product-image tracing. Common ideas and local hashes do not establish global legal novelty.",
+      "sample_approved": false,
+      "physical_photo": false
+    },
+    {
+      "product_id": "FF-GAM-004",
+      "design_family": "ORIGINAL-CHESS-celestial-survey",
+      "title": "Celestial Survey Chess Set — original CAD prototype",
+      "stl_files": [
+        "production-original/games/stl/celestial-survey/bishop.stl",
+        "production-original/games/stl/celestial-survey/board-panel.stl",
+        "production-original/games/stl/celestial-survey/board-tile.stl",
+        "production-original/games/stl/celestial-survey/king.stl",
+        "production-original/games/stl/celestial-survey/knight.stl",
+        "production-original/games/stl/celestial-survey/pawn.stl",
+        "production-original/games/stl/celestial-survey/queen.stl",
+        "production-original/games/stl/celestial-survey/rook.stl",
+        "production-original/games/stl/shared-quadrant-bridge.stl"
+      ],
+      "preview": "production-original/games/previews/celestial-survey.png",
+      "manifest": "production-original/games/games-manifest.json",
+      "editable_source": "production-original/games/build_games.py",
+      "originality": "Authored here using mathematical construction; no external geometry or product-image tracing. Common ideas and local hashes do not establish global legal novelty.",
+      "sample_approved": false,
+      "physical_photo": false
+    },
+    {
+      "product_id": "FF-ARC-001",
+      "design_family": "ORIGINAL-COURTYARD-CAMPUS",
+      "title": "Courtyard Campus — original imaginary architecture study",
+      "stl_files": [
+        "production-original/scale-displays/site-plinth.stl",
+        "production-original/scale-displays/west-pavilion.stl",
+        "production-original/scale-displays/east-pavilion.stl",
+        "production-original/scale-displays/north-west-tower.stl",
+        "production-original/scale-displays/north-east-tower.stl",
+        "production-original/scale-displays/west-pavilion-roof.stl",
+        "production-original/scale-displays/east-pavilion-roof.stl",
+        "production-original/scale-displays/north-west-roof.stl",
+        "production-original/scale-displays/north-east-roof.stl",
+        "production-original/scale-displays/courtyard-centrepiece.stl"
+      ],
+      "preview": "production-original/scale-displays/assembly-cad-preview.png",
+      "manifest": "production-original/scale-displays/model-manifest.json",
+      "editable_source": "production-original/scale-displays/generate.py",
+      "originality": "Authored here using mathematical construction; no external geometry or product-image tracing. Common ideas and local hashes do not establish global legal novelty.",
+      "sample_approved": false,
+      "physical_photo": false
+    },
+    {
+      "product_id": "FF-COL-007",
+      "design_family": "ORIGINAL-EXPLORER-TOTEM",
+      "title": "Explorer Totem — original static robot study",
+      "stl_files": [
+        "production-original/inert-props/display-plinth.stl",
+        "production-original/inert-props/left-leg.stl",
+        "production-original/inert-props/right-leg.stl",
+        "production-original/inert-props/torso.stl",
+        "production-original/inert-props/left-arm.stl",
+        "production-original/inert-props/right-arm.stl",
+        "production-original/inert-props/neck.stl",
+        "production-original/inert-props/head.stl",
+        "production-original/inert-props/left-eye.stl",
+        "production-original/inert-props/right-eye.stl",
+        "production-original/inert-props/chest-inset.stl",
+        "production-original/inert-props/antenna.stl"
+      ],
+      "preview": "production-original/inert-props/assembly-cad-preview.png",
+      "manifest": "production-original/inert-props/model-manifest.json",
+      "editable_source": "production-original/scale-displays/generate.py",
+      "originality": "Authored here using mathematical construction; no external geometry or product-image tracing. Common ideas and local hashes do not establish global legal novelty.",
+      "sample_approved": false,
+      "physical_photo": false
+    }
+  ],
+  "limits": "Procedural source was created here; physical quality, Indian-market premium positioning, legal novelty and sale readiness remain unverified. Sources and images are original authoring outputs, not a legal exclusivity certificate."
+}

@@ -1,0 +1,36 @@
+{
+  "scenario_test": "passed",
+  "expected_contribution": 2454.3888888888887,
+  "actual_contribution": 2454.3888888888887,
+  "shipping_fee_test": "passed",
+  "shipping_case_contribution": 2431.8888888888887,
+  "failed_attempt_boundary": "passed",
+  "release_guard_tests": "rejected owner, failed specialist and missing date blocked; complete approval passed",
+  "blank_inputs": "n.a.",
+  "formula_scan": {
+    "recordCount": 1,
+    "truncated": false,
+    "metadata": {
+      "revision": "byvcth",
+      "target": {
+        "id": "wb/fip44f",
+        "beforeLines": 0,
+        "afterLines": 0
+      },
+      "kind": {
+        "requested": "match",
+        "tokens": [
+          "match"
+        ]
+      },
+      "include": {
+        "tokens": []
+      },
+      "exclude": {
+        "tokens": []
+      },
+      "notices": []
+    }
+  },
+  "excel_native_application_test": "not run"
+}

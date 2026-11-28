@@ -1,0 +1,9 @@
+<div class="product-media">
+  {% if media.media_type == 'image' %}
+    {% assign loading = 'lazy' %}
+    {% if primary %}{% assign loading = 'eager' %}{% endif %}
+    {{ media.preview_image | image_url: width: 1600 | image_tag: widths: '420,680,840,1100,1600', sizes: '(max-width: 790px) 100vw, 56vw', loading: loading }}
+  {% else %}
+    {{ media | media_tag: image_size: '1000x', controls: true }}
+  {% endif %}
+</div>

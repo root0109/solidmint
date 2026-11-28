@@ -1,0 +1,45 @@
+<section class="frame page-space">
+  <h1 class="page-heading">{{ 'navigation.cart' | t }}</h1>
+  {% if cart.item_count == 0 %}
+    <p>{{ 'cart.empty' | t }}</p>
+    <a class="button" href="{{ routes.all_products_collection_url }}">{{ 'cart.continue' | t }}</a>
+  {% else %}
+    <form action="{{ routes.cart_url }}" method="post" class="cart-layout">
+      <ul class="cart-lines" role="list">
+        {% for item in cart.items %}
+          <li class="cart-line">
+            {% if item.image %}<a href="{{ item.url }}" tabindex="-1" aria-hidden="true">{{ item.image | image_url: width: 320 | image_tag: widths: '120,200,320', sizes: '(max-width: 700px) 76px, 104px', alt: '', loading: 'lazy' }}</a>{% endif %}
+            <div class="cart-item">
+              <a class="cart-product" href="{{ item.url }}">{{ item.product.title | escape }}</a>
+              {% unless item.product.has_only_default_variant %}<p>{{ item.variant.title | escape }}</p>{% endunless %}
+              {% if item.selling_plan_allocation %}<p>{{ item.selling_plan_allocation.selling_plan.name | escape }}</p>{% endif %}
+              {% for property in item.properties %}
+                {% assign leading = property.first | slice: 0 %}
+                {% if property.last != blank and leading != '_' %}<p>{{ property.first | escape }} · {{ property.last | escape }}</p>{% endif %}
+              {% endfor %}
+              {% for discount in item.line_level_discount_allocations %}<p>{{ discount.discount_application.title | escape }} (−{{ discount.amount | money }})</p>{% endfor %}
+              {% if item.unit_price_measurement %}<p>{{ item.unit_price | unit_price_with_measurement: item.unit_price_measurement }}</p>{% endif %}
+              <a class="text-link" href="{{ item.url_to_remove }}">{{ 'cart.remove' | t }}<span class="sr-only"> {{ item.title | escape }}</span></a>
+            </div>
+            <div class="cart-quantity">
+              <label for="CartQuantity-{{ forloop.index }}">{{ 'product.quantity' | t }}<span class="sr-only"> {{ item.title | escape }}</span></label>
+              <input type="number" inputmode="numeric" name="updates[]" id="CartQuantity-{{ forloop.index }}" min="0" value="{{ item.quantity }}" required>
+            </div>
+            <p class="cart-line-total">{% render 'price', amount: item.final_line_price, compare_at: item.original_line_price %}</p>
+          </li>
+        {% endfor %}
+      </ul>
+      <div class="cart-summary">
+        {% for discount in cart.cart_level_discount_applications %}<p>{{ discount.title | escape }} (−{{ discount.total_allocated_amount | money }})</p>{% endfor %}
+        <p class="cart-total">{{ 'cart.total' | t }} <strong>{{ cart.total_price | money_with_currency }}</strong></p>
+        {% if cart.taxes_included %}<p>{{ 'cart.tax_included' | t }}</p>{% endif %}
+        <p>{{ 'cart.shipping_at_checkout' | t }}</p>
+        <button class="button secondary" type="submit" name="update">{{ 'cart.update' | t }}</button>
+        <button class="button" type="submit" name="checkout">{{ 'cart.checkout' | t }}</button>
+      </div>
+    </form>
+  {% endif %}
+</section>
+{% schema %}
+{"name":"Shopping cart"}
+{% endschema %}

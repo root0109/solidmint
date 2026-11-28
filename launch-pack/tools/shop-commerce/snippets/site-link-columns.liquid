@@ -1,0 +1,56 @@
+<div class="footer-link-column">
+  <h2>{{ 'footer.shop' | t }}</h2>
+  <ul>
+    <li><a href="{{ routes.all_products_collection_url }}">{{ 'footer.all_products' | t }}</a></li>
+    <li><a href="{{ routes.collections_url }}">{{ 'footer.collections' | t }}</a></li>
+    {% assign featured_handles = 'games-and-collectibles,devotional-and-heritage,for-the-home,for-the-desk-and-shelf' | split: ',' %}
+    {% for handle in featured_handles %}
+      {% assign linked_collection = collections[handle] %}
+      {% if linked_collection.url != blank %}<li><a href="{{ linked_collection.url | escape }}">{{ linked_collection.title | escape }}</a></li>{% endif %}
+    {% endfor %}
+  </ul>
+</div>
+{% capture support_links %}
+  {% render 'site-page-links', page_handles: 'help,contact,track-order,product-care' %}
+  {% if shop.customer_accounts_enabled %}<li><a href="{{ routes.account_url }}">{{ 'footer.orders' | t }}</a></li>{% endif %}
+{% endcapture %}
+{% assign support_links = support_links | strip %}
+{% if support_links != blank %}
+  <div class="footer-link-column"><h2>{{ 'footer.help' | t }}</h2><ul>{{ support_links }}</ul></div>
+{% endif %}
+{% capture company_links %}
+  {% render 'site-page-links', page_handles: 'about,custom-orders,grievance' %}
+  {% if show_site_map %}{% render 'site-page-links', page_handles: 'site-map' %}{% endif %}
+  {% for link in extra_menu.links %}
+    {% if link.url != blank and link.url != '#' %}
+      <li><a href="{{ link.url | escape }}"{% if link.current %} aria-current="page"{% endif %}>{{ link.title | escape }}</a></li>
+    {% endif %}
+    {% for sublink in link.links %}
+      {% if sublink.url != blank and sublink.url != '#' %}
+        <li><a href="{{ sublink.url | escape }}"{% if sublink.current %} aria-current="page"{% endif %}>{{ sublink.title | escape }}</a></li>
+      {% endif %}
+      {% for item in sublink.links %}
+        {% if item.url != blank and item.url != '#' %}
+          <li><a href="{{ item.url | escape }}"{% if item.current %} aria-current="page"{% endif %}>{{ item.title | escape }}</a></li>
+        {% endif %}
+      {% endfor %}
+    {% endfor %}
+  {% endfor %}
+{% endcapture %}
+{% assign company_links = company_links | strip %}
+{% if company_links != blank %}
+  <div class="footer-link-column"><h2>{{ 'footer.company' | t }}</h2><ul>{{ company_links }}</ul></div>
+{% endif %}
+{% if show_policies %}
+  {% capture policy_links %}
+    {% for policy in shop.policies %}
+      {% if policy.url != blank and policy.title != blank and policy.body != blank %}
+        <li><a href="{{ policy.url | escape }}"{% if request.path == policy.url %} aria-current="page"{% endif %}>{{ policy.title | escape }}</a></li>
+      {% endif %}
+    {% endfor %}
+  {% endcapture %}
+  {% assign policy_links = policy_links | strip %}
+  {% if policy_links != blank %}
+    <div class="footer-link-column"><h2>{{ 'footer.policies' | t }}</h2><ul>{{ policy_links }}</ul></div>
+  {% endif %}
+{% endif %}

@@ -1,0 +1,19 @@
+<shop-recommendations data-endpoint="{{ routes.product_recommendations_url | escape }}" data-section="{{ section.id }}" data-product="{{ product.id }}" data-limit="{{ section.settings.limit }}">
+  {% if recommendations.performed and recommendations.products_count > 0 %}
+    <section class="frame commerce-related" data-recommended-products>
+      <h2>{{ section.settings.heading | escape }}</h2>
+      <div class="product-grid">{% for item in recommendations.products %}{% render 'card', item: item %}{% endfor %}</div>
+    </section>
+  {% endif %}
+</shop-recommendations>
+{% schema %}
+{
+  "name":"Related products",
+  "enabled_on":{"templates":["product"]},
+  "settings":[
+    {"type":"text","id":"heading","label":"Heading","default":"You may also like"},
+    {"type":"range","id":"limit","label":"Maximum products","min":2,"max":8,"step":1,"default":4}
+  ],
+  "presets":[{"name":"Related products"}]
+}
+{% endschema %}

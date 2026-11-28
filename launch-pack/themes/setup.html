@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en-IN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shopify upload and launch manual · Solidmint</title><link rel="icon" type="image/svg+xml" href="brand/solidmint-mark.svg"><link rel="stylesheet" href="guide.css"></head>
+<body><main class="wrap">
+<p><a href="index.html">Theme gallery</a> · <a href="../README.md">Owner readme</a></p>
+<h1>Shopify upload and launch manual</h1>
+<p>Use this guide for any of the eight Solidmint themes. Set up the store and products once, then configure the theme you plan to publish.</p>
+<nav aria-label="Manual"><a href="#upload">Upload</a> · <a href="#brand">Brand and domain</a> · <a href="#site-pages">Footer and policies</a> · <a href="#google">Search and analytics</a> · <a href="#catalogue">Products and navigation</a> · <a href="#india">India store settings</a> · <a href="#apps">Apps and integrations</a> · <a href="#test">Test and publish</a></nav>
+
+<h2 id="upload">1. Upload one theme as a draft</h2>
+<p>Use a Shopify plan that allows custom themes, such as Basic, Grow, Advanced or Plus. Shopify Starter supports only the Spotlight theme. <a href="https://help.shopify.com/en/manual/online-store/themes/adding-themes#theme-eligibility-requirements">Theme eligibility by plan</a></p>
+<ol>
+  <li>Extract the eight-theme download. Pick a single <code>solidmint-[name].zip</code> from it. Upload the individual ZIP as-is.</li>
+  <li>In Shopify admin, go to <strong>Online Store → Themes</strong>. Under <strong>Draft themes</strong>, select <strong>Import theme → Upload zip file</strong>. Choose the file and click <strong>Upload</strong>.</li>
+  <li>Open the draft's editor or preview. Repeat the import step per theme if you want to compare all eight.</li>
+</ol>
+<p><a href="https://help.shopify.com/en/manual/online-store/themes/adding-themes">Shopify's theme upload and preview instructions</a></p>
+
+<h3 id="brand">Set the brand and connect the domain</h3>
+<ol>
+  <li>Set the Shopify store name to <strong>Solidmint</strong> in <strong>Settings → General</strong>. The imported theme displays the Solidmint wordmark and browser icon by default. Use <strong>Theme settings → Brand</strong> to edit the text, disable the default mark or upload a replacement logo or favicon.</li>
+  <li>The <strong>Announcement bar</strong> at the top of the header shows "Dispatched from Lucknow across India" by default. In the theme editor, open <strong>Header → Announcement bar</strong> to edit up to three messages and links, or clear the text to hide it. Only announce offers, delivery times or free-shipping thresholds that your Shopify settings and policies actually support.</li>
+  <li>For checkout and customer accounts, add the <a href="brand/solidmint-logo.png">Solidmint logo PNG</a> in Shopify's checkout and accounts editor. Use the <a href="brand/solidmint-icon.png">square PNG</a> where an icon is requested.</li>
+  <li>When you control <code>solidmint.in</code>, go to <strong>Settings → Domains → Connect existing domain</strong> and follow Shopify's DNS instructions. Confirm the connection, then set it as the primary domain.</li>
+</ol>
+<p><a href="https://help.shopify.com/en/manual/domains/add-a-domain/connecting-domains/connect-domain-manual">Connect a third-party domain</a> · <a href="https://help.shopify.com/en/manual/checkout-settings/customize-checkout-configurations/checkout-style">Shopify checkout branding</a></p>
+
+<h3 id="site-pages">Publish the footer pages and policies</h3>
+<p>All eight themes identify <strong>Zaprit Technologies</strong> as the operating company. Use the <a href="site-content/publish.html">copy-ready page and policy kit</a> to complete and create eight Shopify Pages and four native Policies. Follow the supplied handles to populate the footer automatically. The <a href="site-content/site-map.html">local site map preview</a> shows the resulting links.</p>
+<p>Fill in your exact legal business name, address, monitored support channels, grievance officer details, return terms and data practices before publication. The <a href="site-content/launch.md">site launch guide</a> covers contact testing and Shopify menu settings.</p>
+
+<h3 id="google">Connect Search Console and GA4</h3>
+<p>Submit Shopify’s generated <code>sitemap.xml</code> in Google Search Console after verifying your primary domain. Connect a GA4 property through Shopify’s Google &amp; YouTube channel and configure consent in Customer Privacy. Use the <a href="site-content/launch.md#connect-search-and-analytics">live verification steps</a> to confirm page views, footer destinations and a test purchase. <a href="https://help.shopify.com/en/manual/promoting-marketing/seo/find-site-map">Shopify sitemaps</a> · <a href="https://help.shopify.com/en/manual/reports-and-analytics/google-analytics/google-analytics-setup">GA4 setup</a></p>
+<p>The <a href="../research/production-storefront.md">production storefront checklist</a> covers published collections, SEO fields, rich results, device checks and storefront performance.</p>
+
+<h2 id="catalogue">2. Import the physical products and check the shelves</h2>
+<ol>
+  <li>Under <strong>Products → Import</strong>, choose the <a href="../catalog/shopify-physical-product-drafts.csv">37-product draft CSV</a>. These items start unpublished, with zero stock. Shopify defaults omitted prices to zero. Preview the import and leave existing handle updates off unless you intend to replace those records.</li>
+  <li>Enter approved prices, quantities, weights, materials and product options. Review product descriptions and set available inventory for your Lucknow location. Add your approved media directly to Shopify products when ready. The <a href="../catalog/physical-product-image-map.csv">media template</a> is an optional worksheet for URLs and alt text.</li>
+  <li>Activate and publish approved products to the Online Store channel. Keep the starter tags such as <code>ff-dept-modern-devotional</code> and <code>ff-shelf-sacred</code>. The theme uses these tags for department links and starter shelves when you haven't selected a collection. The three spotlight products can load from the imported handles.</li>
+  <li>When you want custom assortments, choose a collection in each Marketplace shelf and choose a product in each Marketplace highlight. The starter shelf fallback scans up to 50 products. For a larger store, create the four <a href="../catalog/shopify-collection-map.csv">automatic shelf collections</a> and confirm their handles, or select them in the editor. The same map lists the optional 14 department destinations. For commission-only departments, set the destination to the actual contact or service page.</li>
+</ol>
+<p><a href="https://help.shopify.com/en/manual/products/import-export/using-csv">Shopify product CSV fields and defaults</a> · <a href="https://help.shopify.com/en/manual/online-store/storefront-search/search-behavior">Shopify tag search behaviour</a></p>
+
+<h2 id="india">3. Configure payment, tax and delivery in Shopify admin</h2>
+<ul>
+  <li>Set INR and India as your selling market. Set the Lucknow dispatch location and create an India shipping zone with rates based on your packed products. Configure checkout contact details, customer accounts, order notifications and store policies.</li>
+  <li>Activate an eligible India payment provider from <strong>Settings → Payments</strong>. Verify the payment methods, refund handling and settlement offered to your account. Set up COD separately if your courier and serviceable destinations support it.</li>
+  <li>Have your accountant confirm correct tax and HSN treatment. Configure tax with that guidance. Use a GST invoicing app or service for compliant invoices and verify sample invoices before launch.</li>
+  <li>For local pickup, configure the Lucknow location and pickup rules. For PIN-code serviceability, courier rates, COD restrictions or tracking, connect an approved carrier integration if you need it.</li>
+</ul>
+<p><a href="../research/shopify-india-operations.md">India operations and integration guide</a> · <a href="https://help.shopify.com/en/manual/taxes/india-gst">Shopify India GST guidance</a></p>
+
+<h2 id="apps">4. Add only the apps you need</h2>
+<ul>
+  <li><strong>Search &amp; Discovery</strong> sets Shopify's storefront filters and product recommendations. Start with availability, price, product type and relevant options or metafields.</li>
+  <li><strong>Theme app blocks</strong> such as reviews go into supported product, collection or cart sections. Open the draft theme editor and choose <strong>Add block → Apps</strong>, or <strong>Add section → Apps</strong>. Switch on overlay integrations in <strong>App embeds</strong>. Recheck the selected theme after switching designs.</li>
+  <li><strong>Checkout and account extensions</strong> are configured in Shopify's checkout and accounts editor. Check the target and plan requirements before installing any checkout app.</li>
+  <li><strong>Back-office integrations</strong> such as invoicing, couriers, inventory and order management connect to Shopify admin. Use the app's settings for permissions and order sync. A custom API integration is optional and runs through a separate app or server. Keep Admin API credentials outside theme files.</li>
+</ul>
+<p><a href="https://help.shopify.com/en/manual/online-store/themes/customizing-themes/apps">Shopify app blocks and embeds</a> · <a href="https://shopify.dev/docs/api/admin-graphql">GraphQL Admin API</a> · <a href="https://shopify.dev/docs/apps/build/checkout/technologies">Checkout extension and plan guidance</a></p>
+
+<h2 id="test">5. Run one complete test order before publishing</h2>
+<ol>
+  <li>Preview the chosen draft on mobile and desktop. Open a department, search by product name, filter, choose a variant and check quantities, add a product to the bag, update it, and open checkout. Test a sold-out product and a multi-option product.</li>
+  <li>Under <strong>Settings → Customer accounts</strong>, enable sign-in links and use the current customer accounts. Sign in with a test customer on a phone and tablet, open <strong>My orders</strong>, and use <strong>Profile → Sign out</strong>. Check <strong>Recently viewed</strong> separately, including removing an item and clearing the history in your browser.</li>
+  <li>In a suitable Shopify test environment, place a test order, check the order in admin, and test fulfillment, cancellation and refund. Check notifications, payment, invoice, tax and shipping totals for a local Uttar Pradesh destination and an interstate destination. Test prepaid and COD if you offer both.</li>
+  <li>Verify connected app blocks, shipping and payment after any theme change. Once the chosen draft passes, publish it in <strong>Online Store → Themes</strong>. Keep the previous theme in drafts if you are replacing an existing storefront.</li>
+</ol>
+<p><a href="https://help.shopify.com/en/manual/checkout-settings/test-orders">Official Shopify test orders</a> · <a href="../validation/marketplaces/SHOPIFY-READINESS.md">Local validation evidence</a> · <a href="../validation/marketplaces/STOREFRONT-AND-ADMIN-AUDIT.md">Storefront and admin capability audit</a></p>
+
+<details>
+<summary>Optional product and theme settings</summary>
+<p>Define product metafields under <code>custom</code> for material, dimensions, included items, care and country of origin. The product section also accepts supported variant-specific values. For custom orders enable <code>personalization_enabled</code> for the relevant items and add <code>personalization_instructions</code>. The theme uses eligible Shopify accelerated payments, selling plans, pickup availability, gift cards, blogs and language selectors when your store supplies those features.</p>
+</details>
+</main></body></html>

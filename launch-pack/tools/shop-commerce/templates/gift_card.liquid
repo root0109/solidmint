@@ -1,0 +1,53 @@
+{% layout none %}
+<!doctype html>
+<html lang="{{ request.locale.iso_code | escape }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="referrer" content="no-referrer">
+  <title>{{ 'gift.title' | t }} · {{ shop.name | escape }}</title>
+  {% render 'store-favicon' %}
+  {{ content_for_header }}
+  {{ 'base.css' | asset_url | stylesheet_tag }}
+  {{ 'marketplace.css' | asset_url | stylesheet_tag }}
+  <style>
+    body{margin:0;background:#f4f1eb;color:#222}
+    main{max-width:34rem;margin:clamp(1rem,8vw,7rem) auto;padding:clamp(1rem,5vw,3rem);background:white}
+    main h1{font-size:clamp(1.75rem,6vw,3rem);margin:.35em 0}
+    dt{margin-top:1rem}dd{margin:.2rem 0;font-size:1.15rem}code{font-size:1.25em;overflow-wrap:anywhere}
+    @media print{body,main{background:white}main{margin:0}nav{display:none}}
+  </style>
+</head>
+<body>
+  <main>
+    {% render 'brand' %}
+    <h1>{{ 'gift.title' | t }}</h1>
+    {% if gift_card.message != blank %}<p>{{ gift_card.message | escape | newline_to_br }}</p>{% endif %}
+    <dl>
+      <dt>{{ 'gift.balance' | t }}</dt><dd>{{ gift_card.balance | money_with_currency }}</dd>
+      {% if gift_card.balance != gift_card.initial_value %}
+        <dt>{{ 'gift.original_value' | t }}</dt><dd>{{ gift_card.initial_value | money_with_currency }}</dd>
+      {% endif %}
+      {% if gift_card.expires_on %}
+        <dt>{{ 'gift.expiry' | t }}</dt><dd><time datetime="{{ gift_card.expires_on | date: '%Y-%m-%d' }}">{{ gift_card.expires_on | date: format: 'date' }}</time></dd>
+      {% endif %}
+      {% if gift_card.send_on %}
+        <dt>{{ 'gift.delivery_date' | t }}</dt><dd><time datetime="{{ gift_card.send_on | date: '%Y-%m-%d' }}">{{ gift_card.send_on | date: format: 'date' }}</time></dd>
+      {% endif %}
+    </dl>
+    {% if gift_card.expired %}
+      <p>{{ 'gift.expired' | t }}</p>
+    {% elsif gift_card.enabled == false %}
+      <p>{{ 'gift.disabled' | t }}</p>
+    {% elsif gift_card.balance == 0 %}
+      <p>{{ 'gift.spent' | t }}</p>
+    {% else %}
+      <p>{{ 'gift.redeem' | t }}</p>
+      <p><code dir="ltr">{{ gift_card.code | format_code | escape }}</code></p>
+      {% if gift_card.pass_url %}<p><a href="{{ gift_card.pass_url | escape }}">{{ 'gift.wallet' | t }}</a></p>{% endif %}
+    {% endif %}
+    <nav><a href="{{ routes.root_url }}">{{ 'cart.continue' | t }}</a></nav>
+  </main>
+</body>
+</html>

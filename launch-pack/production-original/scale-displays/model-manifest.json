@@ -1,0 +1,216 @@
+{
+  "family": "Courtyard Campus",
+  "created": "2026-11-23",
+  "description": "Imaginary heritage-inspired conceptual campus with four stepped pavilions, roofs and a central courtyard on a plinth.",
+  "designer": "Original procedural geometry created for this workspace",
+  "license": "Original work; no third-party source model used. No promise of exclusivity or freedom from similar prior works.",
+  "assembly": "Each STL includes common-coordinate placement. Orient individual parts on a bed, then assemble using a jig/adhesive as appropriate. No keys or locating pins are provided; assembly fit, support, stability and adhesion remain untested.",
+  "limits": "No real location claimed. No fine openings or functional windows; client-specific architecture requires commissioned source geometry. Components use shared assembly coordinates; no registered keys or joining hardware. Check tolerances, inter-part fit and print support.",
+  "components": [
+    {
+      "component": "site-plinth",
+      "path": "site-plinth.stl",
+      "sha256": "da37ff331efb4bdebc3174b39e51a6c546b686d1cbad157b8a84ebaf3c3059e1",
+      "dimensions_mm": [
+        210.0,
+        170.0,
+        8.0
+      ],
+      "volume_mm3": 285600.0,
+      "mass_g_at_1_24": 354.14,
+      "faces": 12,
+      "nonmanifold_edges": 0,
+      "inconsistent_oriented_edges": 0,
+      "degenerate_faces": 0,
+      "positive_signed_volume": true,
+      "within_245mm": true,
+      "self_intersection_checked": false,
+      "passed": true
+    },
+    {
+      "component": "west-pavilion",
+      "path": "west-pavilion.stl",
+      "sha256": "36a50fa175fd4b0acf4d98af643b8008c58a40bf4d287b863d1928c4a55fedc4",
+      "dimensions_mm": [
+        50.0,
+        47.0,
+        57.0
+      ],
+      "volume_mm3": 119512.44,
+      "mass_g_at_1_24": 148.2,
+      "faces": 320,
+      "nonmanifold_edges": 0,
+      "inconsistent_oriented_edges": 0,
+      "degenerate_faces": 0,
+      "positive_signed_volume": true,
+      "within_245mm": true,
+      "self_intersection_checked": false,
+      "passed": true
+    },
+    {
+      "component": "east-pavilion",
+      "path": "east-pavilion.stl",
+      "sha256": "1cdcc81bb978cb20302124e589e02f5253547bd82d24989bc201b5ee21cfbf21",
+      "dimensions_mm": [
+        50.0,
+        47.0,
+        57.0
+      ],
+      "volume_mm3": 119512.44,
+      "mass_g_at_1_24": 148.2,
+      "faces": 320,
+      "nonmanifold_edges": 0,
+      "inconsistent_oriented_edges": 0,
+      "degenerate_faces": 0,
+      "positive_signed_volume": true,
+      "within_245mm": true,
+      "self_intersection_checked": false,
+      "passed": true
+    },
+    {
+      "component": "north-west-tower",
+      "path": "north-west-tower.stl",
+      "sha256": "0a4219514fa9e948b2195aa95ca3b039c52fee5fefb415fb087768cf62aa575c",
+      "dimensions_mm": [
+        43.0,
+        43.0,
+        73.0
+      ],
+      "volume_mm3": 118149.32,
+      "mass_g_at_1_24": 146.51,
+      "faces": 320,
+      "nonmanifold_edges": 0,
+      "inconsistent_oriented_edges": 0,
+      "degenerate_faces": 0,
+      "positive_signed_volume": true,
+      "within_245mm": true,
+      "self_intersection_checked": false,
+      "passed": true
+    },
+    {
+      "component": "north-east-tower",
+      "path": "north-east-tower.stl",
+      "sha256": "895b80e2ba084df3ae440f8a75e6996ee3842975f91c78adb7193374ced3938d",
+      "dimensions_mm": [
+        43.0,
+        43.0,
+        73.0
+      ],
+      "volume_mm3": 118149.32,
+      "mass_g_at_1_24": 146.51,
+      "faces": 320,
+      "nonmanifold_edges": 0,
+      "inconsistent_oriented_edges": 0,
+      "degenerate_faces": 0,
+      "positive_signed_volume": true,
+      "within_245mm": true,
+      "self_intersection_checked": false,
+      "passed": true
+    },
+    {
+      "component": "west-pavilion-roof",
+      "path": "west-pavilion-roof.stl",
+      "sha256": "3751dbf0853573b3e33ee976c258dbb4f4ee9c88ea31f78ee37e60e288fc3d24",
+      "dimensions_mm": [
+        45.0,
+        42.0,
+        18.0
+      ],
+      "volume_mm3": 20167.24,
+      "mass_g_at_1_24": 25.01,
+      "faces": 256,
+      "nonmanifold_edges": 0,
+      "inconsistent_oriented_edges": 0,
+      "degenerate_faces": 0,
+      "positive_signed_volume": true,
+      "within_245mm": true,
+      "self_intersection_checked": false,
+      "passed": true
+    },
+    {
+      "component": "east-pavilion-roof",
+      "path": "east-pavilion-roof.stl",
+      "sha256": "3b6546006d447f55e54f59aa220360b7ebfc7f945ef52a817275c184d64a56e7",
+      "dimensions_mm": [
+        45.0,
+        42.0,
+        18.0
+      ],
+      "volume_mm3": 20167.24,
+      "mass_g_at_1_24": 25.01,
+      "faces": 256,
+      "nonmanifold_edges": 0,
+      "inconsistent_oriented_edges": 0,
+      "degenerate_faces": 0,
+      "positive_signed_volume": true,
+      "within_245mm": true,
+      "self_intersection_checked": false,
+      "passed": true
+    },
+    {
+      "component": "north-west-roof",
+      "path": "north-west-roof.stl",
+      "sha256": "448de32868aea1b853c382b8f05cf600abe01abb81e1cd869b848b0f0a91cbfc",
+      "dimensions_mm": [
+        37.0,
+        37.0,
+        23.0
+      ],
+      "volume_mm3": 18423.45,
+      "mass_g_at_1_24": 22.85,
+      "faces": 256,
+      "nonmanifold_edges": 0,
+      "inconsistent_oriented_edges": 0,
+      "degenerate_faces": 0,
+      "positive_signed_volume": true,
+      "within_245mm": true,
+      "self_intersection_checked": false,
+      "passed": true
+    },
+    {
+      "component": "north-east-roof",
+      "path": "north-east-roof.stl",
+      "sha256": "07bc70e9e4c5885e8a06e643948648c5ae2d869b15f190df99033fbcef125e83",
+      "dimensions_mm": [
+        37.0,
+        37.0,
+        23.0
+      ],
+      "volume_mm3": 18423.45,
+      "mass_g_at_1_24": 22.85,
+      "faces": 256,
+      "nonmanifold_edges": 0,
+      "inconsistent_oriented_edges": 0,
+      "degenerate_faces": 0,
+      "positive_signed_volume": true,
+      "within_245mm": true,
+      "self_intersection_checked": false,
+      "passed": true
+    },
+    {
+      "component": "courtyard-centrepiece",
+      "path": "courtyard-centrepiece.stl",
+      "sha256": "4fd41eadb2cecefee73540c5e84fbe0813ac55baa962e79515c362bd7d4ae8e4",
+      "dimensions_mm": [
+        40.0,
+        40.0,
+        6.0
+      ],
+      "volume_mm3": 7518.31,
+      "mass_g_at_1_24": 9.32,
+      "faces": 188,
+      "nonmanifold_edges": 0,
+      "inconsistent_oriented_edges": 0,
+      "degenerate_faces": 0,
+      "positive_signed_volume": true,
+      "within_245mm": true,
+      "self_intersection_checked": false,
+      "passed": true
+    }
+  ],
+  "preview": "assembly-cad-preview.png",
+  "preview_type": "exact generated triangle CAD preview, not a sample photo",
+  "all_component_topology_pass": true,
+  "physical_print_tested": false,
+  "self_intersections_checked": false
+}

@@ -1,0 +1,13 @@
+{
+ "reviewer":"independent model review",
+ "checked":"2026-11-23",
+ "scope":"research/expanded-market.json; independently sampled publisher pages, not a full 39-source audit",
+ "structural_checks":{"evidence_rows":39,"distinct_ids":39,"merchant_names":23,"departments":13,"missing_evidence_references":0,"empty_evidence_urls":0},
+ "spot_checks":[
+  {"id":"EX-16","result":"Seller page lists Rs 7,700 for nonmotorized WAP7/WAP7i display variant; page also displays sold out and made-to-order language. Not observed sales or a validated premium opportunity.","url":"https://precisionmodelworks.co.in/products/wap7-display-model-in-ho"},
+  {"id":"EX-22","result":"Seller category page displays Rs 50,500 for Alexandria chess combo with wooden board and LEATHERETTE coffer storage box. The research limits sentence originally said wooden board/case: correction requested. Price asks are not demand evidence.","url":"https://royalchessmall.in/collections/wooden-chess-set"},
+  {"id":"EX-29 and EX-30","result":"Crypt page offers set at Rs 1,499 and shows a related Easy Dungeon product at Rs 10,699. This is related-product price text, not verified contents or a checkout.","url":"https://duedoor.com/3d-printing-solution/products/crypt-terrain-set-dnd-d-d-pathfinder-terrain/"},
+  {"id":"EX-01","result":"Could not independently open this idol source in current web tool; no independent verification made of the individual range. The source entry should remain attributed to the researcher's own inspection and be checked again before commercial decisions.","url":"https://www.stutimandir.com/stuti-store/siddhi-vinayak-ganesha-3d-idol"}
+ ],
+ "assessment":"Research distinguishes asking prices from transactions and different materials from polymer; it explicitly states no measured demand, profit, inventory or manufacturing rights. Specific pilot suggestions are hypotheses, not proven high-ticket 3D printed product-market fit. Correct EX-22 packaging material; stock and price vary, research views may be cached, and independent source checks cover only the sample above."
+}

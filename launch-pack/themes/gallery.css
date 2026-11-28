@@ -1,0 +1,31 @@
+:root{color-scheme:light;background:#eeeae2;color:#191916;font-family:"Segoe UI",sans-serif}
+*{box-sizing:border-box}
+body{margin:0}
+main{max-width:1640px;margin:auto;padding:clamp(.9rem,3vw,3rem)}
+main>header{padding:.65rem 0 1.65rem;border-bottom:1px solid #9c9588}
+a{color:inherit;text-underline-offset:.24em}
+h1{font-size:clamp(2.6rem,5.4vw,6.25rem);font-weight:620;line-height:.96;letter-spacing:-.065em;margin:.55rem 0 .6rem}
+.intro{font-size:clamp(1rem,1.5vw,1.2rem);max-width:65ch;line-height:1.5;margin:.5rem 0}
+.toplinks{display:flex;gap:.65rem 1.15rem;flex-wrap:wrap;margin-top:.85rem;font-size:.92rem}
+.themes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(.75rem,2vw,1.65rem);padding-top:1.35rem}
+.theme-card{--gallery-accent:#172322;background:#fffcf5;border:1px solid #a9a293;border-top:6px solid var(--gallery-accent);min-width:0;overflow:hidden}
+.gallery-bazaar{--gallery-accent:#225141}
+.gallery-market{--gallery-accent:#7b153a}
+.gallery-atlas{--gallery-accent:#713725}
+.gallery-gridline{--gallery-accent:#245436}
+.gallery-exchange{--gallery-accent:#242424}
+.gallery-blockparty{--gallery-accent:#66319e}
+.gallery-gather{--gallery-accent:#652745}
+.gallery-switchyard{--gallery-accent:#164cc1}
+.mini{display:block;position:relative;aspect-ratio:1.76;overflow:hidden;background:#dbd9d0;border-bottom:1px solid #a9a293}
+.mini>img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
+.mini iframe{width:1440px;height:960px;border:0;transform:scale(.45);transform-origin:0 0;pointer-events:none}
+.theme-card-body{padding:clamp(.75rem,2vw,1.45rem)}
+.theme-card h2{font-size:clamp(1.6rem,2.9vw,2.75rem);line-height:1;letter-spacing:-.045em;margin:0}
+.theme-card p{line-height:1.52;min-height:2.7em;margin:.45rem 0 .75rem}
+.actions{display:flex;gap:.6rem 1.05rem;align-items:center;flex-wrap:wrap;font-size:.9rem}
+.primary{display:inline-flex;background:var(--gallery-accent);color:white;padding:.65rem .8rem;text-decoration:none;font-weight:650}
+a:focus-visible{outline:3px solid #123ca6;outline-offset:2px}
+@media(max-width:1050px){.mini iframe{transform:scale(.3)}}
+@media(max-width:720px){.themes{grid-template-columns:1fr}.theme-card p{min-height:0}.mini iframe{transform:scale(.42)}}
+@media(max-width:430px){.mini iframe{transform:scale(.27)}}

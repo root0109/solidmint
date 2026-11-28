@@ -1,0 +1,18 @@
+<section class="frame narrow page-space">
+  <h1 class="page-heading">{{ page.title | escape }}</h1>
+  <div class="richtext">{{ page.content }}</div>
+  {% form 'contact', class: 'contact-form' %}
+    {% if form.posted_successfully? %}<p role="status">{{ 'contact.success' | t }}</p>{% endif %}
+    {{ form.errors | default_errors }}
+    <label for="ContactName-{{ section.id }}">{{ 'contact.name' | t }}</label>
+    <input id="ContactName-{{ section.id }}" name="contact[name]" type="text" autocomplete="name" value="{{ form.name | default: customer.name | escape }}">
+    <label for="ContactEmail-{{ section.id }}">{{ 'contact.email' | t }}</label>
+    <input id="ContactEmail-{{ section.id }}" name="contact[email]" type="email" autocomplete="email" value="{{ form.email | default: customer.email | escape }}" required>
+    <label for="ContactBody-{{ section.id }}">{{ 'contact.message' | t }}</label>
+    <textarea id="ContactBody-{{ section.id }}" name="contact[body]" rows="7" required>{{ form.body | escape }}</textarea>
+    <button class="button" type="submit">{{ 'contact.send' | t }}</button>
+  {% endform %}
+</section>
+{% schema %}
+{"name":"Contact form"}
+{% endschema %}

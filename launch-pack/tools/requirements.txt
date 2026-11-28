@@ -1,0 +1,2 @@
+# The Shopify storefront build and its Python tests use the standard library.
+# Geometry and rendering tools use ../production-original/requirements.txt.

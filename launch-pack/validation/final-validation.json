@@ -1,0 +1,611 @@
+{
+  "date": "2026-11-25",
+  "status": "ORIGINAL-ONLY DIGITAL PREPARATION, NOT RELEASED PRODUCTS",
+  "checks": [
+    {
+      "check": "JSON",
+      "result": "passed",
+      "detail": "All emitted JSON parses"
+    },
+    {
+      "check": "Reference separation",
+      "result": "passed",
+      "detail": "Shared geometry and museum preview excluded from active package"
+    },
+    {
+      "check": "Breadth",
+      "result": "passed",
+      "detail": "240 concepts across twelve departments"
+    },
+    {
+      "check": "Original bindings",
+      "result": "passed",
+      "detail": "10 CAD candidates in 7 families / 59 original non-home meshes; 230 design briefs remain"
+    },
+    {
+      "check": "Release status",
+      "result": "passed",
+      "detail": "No approved retail prices or live stock"
+    },
+    {
+      "check": "Pilot identity",
+      "result": "passed",
+      "detail": "48 editorial candidates, not paid-demand ranking"
+    },
+    {
+      "check": "Original asset production-original/devotional/stl/FF-OG-DEV-001.stl",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/devotional/previews/FF-OG-DEV-001.png",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/devotional/model-manifest.json",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/devotional/generate.py",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/devotional/stl/FF-OG-DEV-002.stl",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/devotional/previews/FF-OG-DEV-002.png",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/devotional/model-manifest.json",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/devotional/generate.py",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/devotional/stl/FF-OG-DEV-003.stl",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/devotional/previews/FF-OG-DEV-003.png",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/devotional/model-manifest.json",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/devotional/generate.py",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/devotional/stl/FF-OG-DEV-004.stl",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/devotional/previews/FF-OG-DEV-004.png",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/devotional/model-manifest.json",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/devotional/generate.py",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/inert-props/display-plinth.stl",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/inert-props/left-leg.stl",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/inert-props/right-leg.stl",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/inert-props/torso.stl",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/inert-props/left-arm.stl",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/inert-props/right-arm.stl",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/inert-props/neck.stl",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/inert-props/head.stl",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/inert-props/left-eye.stl",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/inert-props/right-eye.stl",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/inert-props/chest-inset.stl",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/inert-props/antenna.stl",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/inert-props/assembly-cad-preview.png",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/inert-props/model-manifest.json",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/scale-displays/generate.py",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/games/stl/baoli-court/bishop.stl",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/games/stl/baoli-court/board-panel.stl",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/games/stl/baoli-court/board-tile.stl",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/games/stl/baoli-court/king.stl",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/games/stl/baoli-court/knight.stl",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/games/stl/baoli-court/pawn.stl",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/games/stl/baoli-court/queen.stl",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/games/stl/baoli-court/rook.stl",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/games/stl/shared-quadrant-bridge.stl",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/games/previews/baoli-court.png",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/games/games-manifest.json",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/games/build_games.py",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/games/stl/jali-court/bishop.stl",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/games/stl/jali-court/board-panel.stl",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/games/stl/jali-court/board-tile.stl",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/games/stl/jali-court/king.stl",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/games/stl/jali-court/knight.stl",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/games/stl/jali-court/pawn.stl",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/games/stl/jali-court/queen.stl",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/games/stl/jali-court/rook.stl",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/games/stl/shared-quadrant-bridge.stl",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/games/previews/jali-court.png",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/games/games-manifest.json",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/games/build_games.py",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/games/stl/monsoon-line/bishop.stl",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/games/stl/monsoon-line/board-panel.stl",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/games/stl/monsoon-line/board-tile.stl",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/games/stl/monsoon-line/king.stl",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/games/stl/monsoon-line/knight.stl",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/games/stl/monsoon-line/pawn.stl",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/games/stl/monsoon-line/queen.stl",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/games/stl/monsoon-line/rook.stl",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/games/stl/shared-quadrant-bridge.stl",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/games/previews/monsoon-line.png",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/games/games-manifest.json",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/games/build_games.py",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/games/stl/celestial-survey/bishop.stl",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/games/stl/celestial-survey/board-panel.stl",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/games/stl/celestial-survey/board-tile.stl",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/games/stl/celestial-survey/king.stl",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/games/stl/celestial-survey/knight.stl",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/games/stl/celestial-survey/pawn.stl",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/games/stl/celestial-survey/queen.stl",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/games/stl/celestial-survey/rook.stl",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/games/stl/shared-quadrant-bridge.stl",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/games/previews/celestial-survey.png",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/games/games-manifest.json",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/games/build_games.py",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/scale-displays/site-plinth.stl",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/scale-displays/west-pavilion.stl",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/scale-displays/east-pavilion.stl",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/scale-displays/north-west-tower.stl",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/scale-displays/north-east-tower.stl",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/scale-displays/west-pavilion-roof.stl",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/scale-displays/east-pavilion-roof.stl",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/scale-displays/north-west-roof.stl",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/scale-displays/north-east-roof.stl",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/scale-displays/courtyard-centrepiece.stl",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/scale-displays/assembly-cad-preview.png",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/scale-displays/model-manifest.json",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Original asset production-original/scale-displays/generate.py",
+      "result": "passed",
+      "detail": "Resolved inside original-production folder"
+    },
+    {
+      "check": "Draft seed",
+      "result": "passed",
+      "detail": "Unpriced, draft, unpublished, zero-stock, no overselling; missing price defaults zero and must never be activated as-is"
+    },
+    {
+      "check": "Market records",
+      "result": "passed",
+      "detail": "78 named asking-price observations, not paid sales, margins or permission to reproduce"
+    },
+    {
+      "check": "Serialized originals",
+      "result": "passed",
+      "detail": "All 1022 STLs passed finite, area, volume, coordinate-welded edge and orientation checks. No physical print or self-intersection test claimed."
+    },
+    {
+      "check": "Manifest hashes",
+      "result": "passed",
+      "detail": "Every original mesh hash matches actual bytes"
+    },
+    {
+      "check": "HTML links",
+      "result": "passed",
+      "detail": "27 HTML pages have unique IDs and resolved in-package links"
+    },
+    {
+      "check": "Owner JS",
+      "result": "passed",
+      "detail": "All emitted scripts parsed"
+    },
+    {
+      "check": "Official theme checker",
+      "result": "passed",
+      "detail": "Eight native themes, including two backups, have zero official Theme Check findings; Shopify runtime is pending"
+    },
+    {
+      "check": "Workbook arithmetic",
+      "result": "passed",
+      "detail": "Controlled fee, blank-input, failure and release guards checked; actual production costs absent"
+    }
+  ],
+  "market_observations": 78,
+  "catalog_briefs": 240,
+  "departments": 12,
+  "original_core_families": 7,
+  "linked_original_cad_candidates": 10,
+  "original_nonhome_stls": 59,
+  "original_home_component_stls": 960,
+  "references": "Shared scans and nonexclusive files are outside this package in a reference-only workspace folder.",
+  "model_reviews": [
+    "Astra market research reviewed by Terra and primary agent",
+    "Sol themes and original games reviewed by Terra/primary agent",
+    "Primary original devotional studies reviewed by Terra",
+    "Terra original campus/robot reviewed by primary agent",
+    "Primary catalog, workbook and UI reviewed by Astra/Sol",
+    "Astra exclusive commission brief reviewed against official sources by primary agent"
+  ],
+  "limits": [
+    "Original source records and local hashes do not prove worldwide legal novelty.",
+    "Four modern Ganesha forms are related basic studies; Traditional Devotional needs separate original detailed sculpting and expert review.",
+    "No physical samples, slicer costing, specialist approvals, certified toy release, final prices or real product photos.",
+    "240 concepts are not hundreds of sale-ready products per department.",
+    "Shopify account-side import, Liquid/cart/checkout, tax, payment/refund and contact tests remain pending."
+  ],
+  "detail_edition": {
+    "models": 3,
+    "print_tested": false,
+    "manifest": "production-original/detail-edition/manifest.json"
+  },
+  "theme_refresh": {
+    "themes": [
+      "bazaar",
+      "market",
+      "atlas",
+      "gridline",
+      "exchange",
+      "blockparty",
+      "gather",
+      "switchyard"
+    ],
+    "retained_themes": [
+      "bazaar",
+      "market",
+      "atlas"
+    ],
+    "preview_validation": "validation/marketplaces/browser-checks.json",
+    "shopify_package_audit": "validation/marketplaces/shopify-package-audit.json",
+    "native_purchase_checks": "validation/marketplaces/native-purchase-checks.json",
+    "footer_liquid_checks": "validation/marketplaces/footer-liquid-checks.json",
+    "native_responsive_checks": "validation/marketplaces/native-responsive-checks.json",
+    "native_webkit_checks": "validation/marketplaces/native-responsive-checks-webkit.json",
+    "preview_device_matrix": {
+      "chromium": "validation/marketplaces/storefront-viewports-chromium.json",
+      "webkit": "validation/marketplaces/storefront-viewports-webkit.json",
+      "firefox": "validation/marketplaces/storefront-viewports-firefox.json"
+    },
+    "storefront_seo_checks": "validation/marketplaces/storefront-seo-checks.json",
+    "storefront_admin_audit": "validation/marketplaces/STOREFRONT-AND-ADMIN-AUDIT.md",
+    "independent_audit_prompt": "validation/marketplaces/INDEPENDENT-AUDIT-PROMPT.md",
+    "store_pages_and_policies": "themes/site-content/publish.html",
+    "discovery_guide": "research/storefront-discovery.md",
+    "draft_product_import": "catalog/shopify-physical-product-drafts.csv",
+    "official_cli_version": "5.1.0",
+    "release_evidence": "validation/marketplaces/release-evidence.json",
+    "checked_source_digests": {
+      "bazaar": "9ea570cbf4d37e5643107c6fea908db4c976e26a11b93b8cfa55ec303fd7227a",
+      "market": "d165ca170597bb08550b25c9dfe393c16cefabb176de7c876fbecbaf0c35c516",
+      "atlas": "b6d37909f4245528b64780f99a9fdb8d6b5666c92280f67be8c01e5bd465fbf2",
+      "gridline": "411a2f3c44bf8791e872891651aa2a54dc9d5fc423fc00dd1443c7c02a9c83a8",
+      "exchange": "07edd90f1e88a1e840a74e50b958afe0f66d54ddc56141d6145f4f46b2340815",
+      "blockparty": "1a40da22e2f8b5808f2fe3ac295c2a4c24d7a0622f0a24f447758cd885c9402d",
+      "gather": "f5f58efeb8d505591e36123a5a144b4b830c57703aebbf09aa4ef827baad27a7",
+      "switchyard": "7e0d09fccc9d79588b5aebac8a7d54497a1e545da5ad52785ea0290c68d2bc3a"
+    },
+    "store_connected": false
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "designs": [
+    {
+      "id": "FF-DE-ARCH-001",
+      "name": "Lucknow lattice facade relief",
+      "source": "generate.py",
+      "source_sha256": "4a7bbf131e1846dd23082e846eb57a98cc3e37958e2c8b368d5ca7ab80339d8f",
+      "stl": "stl/FF-DE-ARCH-001.stl",
+      "stl_sha256": "3844ab8929dc1a594e8c10bb81f44c04ca978a67ff98626e822d97854ad0efc1",
+      "preview": "previews/FF-DE-ARCH-001.png",
+      "serialized_checks": {
+        "dimensions_mm": [
+          144.0,
+          184.0,
+          5.867
+        ],
+        "volume_mm3": 102287.66,
+        "mass_g_at_1_24": 126.84,
+        "faces": 295944,
+        "nonmanifold_edges": 0,
+        "inconsistent_oriented_edges": 0,
+        "degenerate_faces": 0,
+        "positive_signed_volume": true,
+        "within_245mm": true,
+        "self_intersection_checked": false,
+        "passed": true
+      },
+      "construction": "one connected heightfield solid on 3.4 mm minimum backing",
+      "print_tested": false,
+      "approved_for_sale": false
+    },
+    {
+      "id": "FF-DE-DEV-001",
+      "name": "Lotus torana shrine relief",
+      "source": "generate.py",
+      "source_sha256": "4a7bbf131e1846dd23082e846eb57a98cc3e37958e2c8b368d5ca7ab80339d8f",
+      "stl": "stl/FF-DE-DEV-001.stl",
+      "stl_sha256": "b889829cb2297e66d853f647f00873e1d356005f017b2c37bad6ba64edd23d70",
+      "preview": "previews/FF-DE-DEV-001.png",
+      "serialized_checks": {
+        "dimensions_mm": [
+          144.0,
+          184.0,
+          6.081
+        ],
+        "volume_mm3": 96301.28,
+        "mass_g_at_1_24": 119.41,
+        "faces": 295944,
+        "nonmanifold_edges": 0,
+        "inconsistent_oriented_edges": 0,
+        "degenerate_faces": 0,
+        "positive_signed_volume": true,
+        "within_245mm": true,
+        "self_intersection_checked": false,
+        "passed": true
+      },
+      "construction": "one connected heightfield solid on 3.4 mm minimum backing",
+      "print_tested": false,
+      "approved_for_sale": false
+    },
+    {
+      "id": "FF-DE-GAM-001",
+      "name": "Jaali Crown chess king",
+      "source": "crown.py",
+      "source_sha256": "00ac500ee38f02bf883317a84ddcbc54c99f758a5c00351b0d1d491b186d5b05",
+      "stl": "stl/FF-DE-GAM-001.stl",
+      "stl_sha256": "952eb196c784fc313b3e7c5a02c4ed1494b3c57635941ac1484809351c28e5e9",
+      "preview": "previews/FF-DE-GAM-001.png",
+      "serialized_checks": {
+        "dimensions_mm": [
+          39.6,
+          39.6,
+          82.0
+        ],
+        "volume_mm3": 40299.87,
+        "mass_g_at_1_24": 49.97,
+        "faces": 179712,
+        "nonmanifold_edges": 0,
+        "inconsistent_oriented_edges": 0,
+        "degenerate_faces": 0,
+        "positive_signed_volume": true,
+        "within_245mm": true,
+        "self_intersection_checked": false,
+        "passed": true
+      },
+      "construction": "One solid with a flat base, continuous crossed flutes, bead turns and nine crown ribs.",
+      "print_tested": false,
+      "approved_for_sale": false
+    }
+  ],
+  "limitations": "Original mathematically authored relief studies; no imported meshes, scans or image tracing. Local fingerprints are not global legal uniqueness. No physical print, iconographic, prior-art or commercial approval."
+}

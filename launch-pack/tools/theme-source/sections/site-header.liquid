@@ -1,0 +1,37 @@
+<header class="site-head">
+  <div class="site-head-inner frame">
+    {% render 'brand' %}
+    <nav class="desktop-nav" aria-label="{{ 'navigation.primary' | t }}">
+      {% if section.settings.show_departments %}<a href="{{ routes.collections_url }}">{{ 'collection.heading' | t }}</a>{% endif %}
+      {% for link in section.settings.menu.links %}
+        {% render 'nav-link', link: link %}
+      {% else %}
+        <a href="{{ routes.all_products_collection_url }}">{{ 'navigation.shop' | t }}</a>
+      {% endfor %}
+    </nav>
+    <div class="head-actions">
+      <a href="{{ routes.search_url }}">{{ 'navigation.search' | t }}</a>
+      <a href="{{ routes.cart_url }}">{{ 'navigation.cart' | t }} <span class="cart-count">{{ cart.item_count }}</span></a>
+      <details class="mobile-nav" data-close-on-escape>
+        <summary>{{ 'navigation.menu' | t }}</summary>
+        <nav aria-label="{{ 'navigation.primary' | t }}">
+          {% if section.settings.show_departments %}<a href="{{ routes.collections_url }}">{{ 'collection.heading' | t }}</a>{% endif %}
+          {% for link in section.settings.menu.links %}
+            {% render 'nav-link', link: link %}
+          {% else %}
+            <a href="{{ routes.all_products_collection_url }}">{{ 'navigation.shop' | t }}</a>
+          {% endfor %}
+        </nav>
+      </details>
+    </div>
+  </div>
+</header>
+{% schema %}
+{
+  "name": "Header",
+  "settings": [
+    {"type": "link_list", "id": "menu", "label": "Main menu", "default": "main-menu"},
+    {"type": "checkbox", "id": "show_departments", "label": "Show collections shortcut", "default": true}
+  ]
+}
+{% endschema %}

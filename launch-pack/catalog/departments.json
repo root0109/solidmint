@@ -1,0 +1,110 @@
+[
+  {
+    "id": "devotional",
+    "name": "Devotional idols & shrine art",
+    "code": "DEV",
+    "production_route": "Fine-detail resin master or outsourced finished resin; FDM for validated large segmented forms",
+    "buyer": "Devotees, housewarming buyers, family shrines and institutions",
+    "release_notes": "Sacred iconography review; commercial sculpt rights; finishing; stable base; transit test. No immersion, ritual suitability, metal or stone claim without supporting evidence.",
+    "briefs": 20
+  },
+  {
+    "id": "collector-figures",
+    "name": "Collector figures & dioramas",
+    "code": "COL",
+    "production_route": "Outsourced fine-detail resin or licensed resin print; FDM bases and scenery",
+    "buyer": "Adult collectors, art-object buyers and original character collectors",
+    "release_notes": "Original or explicitly licensed character IP; sculpt reproduction rights; paint master; joint and transit checks. A merchant STL licence alone does not grant franchise rights.",
+    "briefs": 20
+  },
+  {
+    "id": "toys-games",
+    "name": "Premium toys, games & puzzles",
+    "code": "GAM",
+    "production_route": "FDM assemblies with validated tolerances; resin only if appropriate and tested",
+    "buyer": "Board-game buyers, hobbyists and intended-age users after product classification",
+    "release_notes": "Determine intended use and age. Applicable toy BIS licence/testing, small-parts/chemical/mechanical checks, instructions and labels before sale. An adult label does not override actual intended play.",
+    "briefs": 20
+  },
+  {
+    "id": "cosplay-props",
+    "name": "Cosplay & nonfunctional props",
+    "code": "PRO",
+    "production_route": "Segmented FDM shell, assembled, filled, sanded and painted",
+    "buyer": "Cosplayers, stage productions, photographers and adult display collectors",
+    "release_notes": "Original or licensed visual design; exterior-only solid inert props. No firing, pressure, projectile, conversion or firearm components. Costume helmet is not protective equipment. Verify venue and carrier acceptance.",
+    "briefs": 20
+  },
+  {
+    "id": "architecture",
+    "name": "Architectural & heritage models",
+    "code": "ARC",
+    "production_route": "Segmented FDM, acrylic base and outsourced detailing by brief",
+    "buyer": "Architects, developers, home owners, institutions and exhibitions",
+    "release_notes": "Client-authorised CAD and image rights; approved scale/detail; confidentiality; transport crate; installation and acceptance scope. No generic STL can represent an unknown customer property.",
+    "briefs": 20
+  },
+  {
+    "id": "portraits",
+    "name": "Portraits, wedding & family commissions",
+    "code": "POR",
+    "production_route": "Consent-based sculpt; outsourced fine-detail resin and hand finishing",
+    "buyer": "Wedding buyers, families, pet owners and corporate recognition buyers",
+    "release_notes": "Consent from subject or authorised person; photo rights; privacy/retention; paid sculpt proof; revision limits; realistic likeness tolerance. No identical photo-to-sculpt guarantee.",
+    "briefs": 20
+  },
+  {
+    "id": "business-displays",
+    "name": "Business displays & branded commissions",
+    "code": "BIZ",
+    "production_route": "FDM mockup/replica with specialist finishing and outsourced signs as needed",
+    "buyer": "Indian brands, agencies, retailers, factories and corporate procurement",
+    "release_notes": "Client artwork and model rights; NDA; signed proof; setup fee; unit quantities; mounting/installation and no product-performance representation.",
+    "briefs": 20
+  },
+  {
+    "id": "scale-hobby",
+    "name": "Scale vehicles & hobby displays",
+    "code": "HOB",
+    "production_route": "FDM/resin mixed nonfunctional display model; specialist motors excluded by default",
+    "buyer": "Railway hobbyists, automotive collectors, model clubs and transport businesses",
+    "release_notes": "Model/brand reproduction permissions; scale accuracy; assembly fit; fragile parts and age classification. No safety-critical, flight-critical or road-use vehicle parts.",
+    "briefs": 20
+  },
+  {
+    "id": "education-exhibits",
+    "name": "Educational & museum displays",
+    "code": "EDU",
+    "production_route": "FDM/resin exhibit models; nonclinical demonstration only",
+    "buyer": "Schools, museums, training centres, universities and science exhibitions",
+    "release_notes": "Subject expert validation; intended age and applicable toy classification; durability, small-parts, finishes and factual labels. No medical diagnosis or patient-use claim.",
+    "briefs": 20
+  },
+  {
+    "id": "fashion-events",
+    "name": "Fashion, events & statement accessories",
+    "code": "FAS",
+    "production_route": "FDM components and finishing; skin contact and attachment reviewed",
+    "buyer": "Designers, photographers, wedding stylists, event agencies and stage artists",
+    "release_notes": "Original artwork; skin/edge/material checks; attachment and wear tests. No protective, medical, precious-metal or fine-jewellery material claim.",
+    "briefs": 20
+  },
+  {
+    "id": "interiors",
+    "name": "Home, lighting & interior systems",
+    "code": "INT",
+    "production_route": "FDM decorative components; electrical hardware by qualified supplier",
+    "buyer": "Home owners, interior designers, hospitality and commercial spaces",
+    "release_notes": "Truthful polymer specifications, stability, mounting and pack tests. Heat/electrical integration for lighting; no open flames or unverified fire/acoustic/outdoor claims.",
+    "briefs": 20
+  },
+  {
+    "id": "professional-mockups",
+    "name": "Professional prototypes & master patterns",
+    "code": "PRF",
+    "production_route": "FDM or outsourced specialist printing after engineering review",
+    "buyer": "Product teams, agencies, industrial designers, artists and manufacturers",
+    "release_notes": "Client-authorised CAD; stated tolerance and use; confidential files; paid proof and acceptance. No structural, medical, safety-critical or functional weapon components.",
+    "briefs": 20
+  }
+]

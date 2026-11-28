@@ -1,0 +1,6 @@
+{% if section.settings.eyebrow != blank %}<p class="eyebrow">{{ section.settings.eyebrow | escape }}</p>{% endif %}
+<h1>{{ section.settings.heading | escape }}</h1>
+{% if section.settings.copy != blank %}<div class="richtext">{{ section.settings.copy }}</div>{% endif %}
+{% if section.settings.cta != blank %}
+  <a class="button" href="{{ section.settings.link | default: routes.collections_url }}">{{ section.settings.cta | escape }}</a>
+{% endif %}

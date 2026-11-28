@@ -1,0 +1,19 @@
+{
+  "created": "2026-11-22",
+  "currency": "INR",
+  "fulfilment_origin": "Lucknow, Uttar Pradesh, India",
+  "working_brand": "FORM & FIELD",
+  "categories": 6,
+  "procedural_families": 240,
+  "sized_product_configurations": 720,
+  "finish_variants": 2160,
+  "pilot_candidates": 24,
+  "manufactured_samples": 0,
+  "approved_live_products": 0,
+  "disclosure": "40 procedural geometry families per category, each in 3 sizes and 3 proposed finishes; not 720 independently researched market products.",
+  "native_import_source": "https://help.shopify.com/en/manual/products/import-export/using-csv",
+  "prices": "Planning proposals only, inclusive/exclusive tax treatment must be configured after HSN/GST review.",
+  "image_import": "Local CAD previews supplied. Upload approved final images to Shopify Files; use HTTPS URLs in image-map-template.csv and rerun with --image-map. Base CSV intentionally omits image values.",
+  "weights": "Do not ship until packed weights entered; CSV omits unmeasured weights.",
+  "requirements": "All products draft, unpublished, zero inventory, deny overselling. Review taxability/HSN/GST with accountant before activation."
+}

@@ -1,0 +1,29 @@
+{% if predictive_search.performed %}
+  {% assign resources = predictive_search.resources %}
+  {% assign suggestion_count = resources.products.size | plus: resources.pages.size | plus: resources.collections.size | plus: resources.articles.size | plus: resources.queries.size %}
+  <div data-suggestion-content data-summary="{{ 'commerce.suggestion_count' | t: count: suggestion_count | escape }}">
+    {% for match in predictive_search.resources.products %}
+      <a href="{{ match.url | escape }}" role="option" aria-selected="false" tabindex="-1">
+        {% if match.featured_media.preview_image %}{{ match.featured_media.preview_image | image_url: width: 112 | image_tag: widths: '56,112', sizes: '48px', loading: 'lazy', alt: '' }}{% endif %}
+        <span><strong>{{ match.title | escape }}</strong><small>{% if match.price_varies %}{{ 'product.from' | t }} {% endif %}{{ match.price_min | money }}{% unless match.available %} · {{ 'product.sold_out' | t }}{% endunless %}</small></span>
+      </a>
+    {% endfor %}
+    {% assign groups = 'collections,pages,articles,queries' | split: ',' %}
+    {% for group in groups %}
+      {% case group %}
+        {% when 'collections' %}{% assign group_title = 'commerce.suggestion_collections' | t %}
+        {% when 'pages' %}{% assign group_title = 'commerce.suggestion_pages' | t %}
+        {% when 'articles' %}{% assign group_title = 'commerce.suggestion_articles' | t %}
+        {% when 'queries' %}{% assign group_title = 'commerce.suggestion_queries' | t %}
+      {% endcase %}
+      {% for match in resources[group] %}
+        <a href="{{ match.url | escape }}" role="option" aria-selected="false" tabindex="-1">
+          <span><strong>{{ match.title | default: match.text | escape }}</strong><small>{{ group_title | escape }}</small></span>
+        </a>
+      {% endfor %}
+    {% endfor %}
+  </div>
+{% endif %}
+{% schema %}
+{"name":"Search suggestions"}
+{% endschema %}

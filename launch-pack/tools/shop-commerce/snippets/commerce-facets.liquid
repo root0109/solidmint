@@ -1,0 +1,64 @@
+{% liquid
+  assign selected_sort = results.sort_by | default: results.default_sort_by
+  assign search_types = results.types | join: ','
+  assign active_count = 0
+%}
+{% capture reset_url %}{{ action_url | escape }}?sort_by={{ selected_sort | url_encode }}{% if is_search %}&amp;q={{ results.terms | url_encode }}&amp;type={{ search_types | url_encode }}&amp;options%5Bprefix%5D=last{% elsif scope_query != blank %}&amp;q={{ scope_query | url_encode }}{% endif %}{% endcapture %}
+<form method="get" action="{{ action_url | escape }}" id="{{ form_id }}" class="commerce-facets"{% if results.filters == empty %} hidden{% endif %}>
+  {% if is_search %}
+    <input type="hidden" name="q" value="{{ results.terms | escape }}">
+    <input type="hidden" name="type" value="{{ search_types | escape }}">
+    <input type="hidden" name="options[prefix]" value="last">
+  {% elsif scope_query != blank %}
+    <input type="hidden" name="q" value="{{ scope_query | escape }}">
+  {% endif %}
+  {% if results.filters.size > 0 %}
+    <details class="commerce-filter-panel" open>
+      <summary>{{ 'commerce.filters' | t }}</summary>
+      {% for filter in results.filters %}
+        {% assign active_count = active_count | plus: filter.active_values.size %}
+        <details class="commerce-filter"{% if forloop.index <= 3 or filter.active_values.size > 0 or filter.min_value.value or filter.max_value.value %} open{% endif %}>
+          <summary>{{ filter.label | escape }}</summary>
+          {% case filter.type %}
+            {% when 'list', 'boolean' %}
+              <div class="commerce-filter-values">
+                {% for value in filter.values %}
+                  <label>
+                    <input type="checkbox" name="{{ value.param_name | escape }}" value="{{ value.value | escape }}"{% if value.active %} checked{% elsif value.count == 0 %} disabled{% endif %}>
+                    {% render 'option-swatch', swatch: value.swatch %}
+                    <span>{{ value.label | escape }}</span> <small>({{ value.count }})</small>
+                  </label>
+                {% endfor %}
+              </div>
+            {% when 'price_range' %}
+              {% if filter.min_value.value or filter.max_value.value %}{% assign active_count = active_count | plus: 1 %}{% endif %}
+              <div class="commerce-price-range">
+                <label>{{ 'commerce.minimum' | t }} ({{ cart.currency.iso_code }})
+                  <input type="number" min="0" step="any" max="{{ filter.range_max | divided_by: 100.0 }}" inputmode="decimal" name="{{ filter.min_value.param_name | escape }}" value="{% if filter.min_value.value %}{{ filter.min_value.value | divided_by: 100.0 }}{% endif %}">
+                </label>
+                <label>{{ 'commerce.maximum' | t }} ({{ cart.currency.iso_code }})
+                  <input type="number" min="0" step="any" max="{{ filter.range_max | divided_by: 100.0 }}" inputmode="decimal" name="{{ filter.max_value.param_name | escape }}" value="{% if filter.max_value.value %}{{ filter.max_value.value | divided_by: 100.0 }}{% endif %}">
+                </label>
+              </div>
+          {% endcase %}
+        </details>
+      {% endfor %}
+      <button class="button" type="submit">{{ 'commerce.apply_filters' | t }}</button>
+    </details>
+    {% if active_count > 0 %}
+      <div class="commerce-active">
+        {% for filter in results.filters %}
+          {% for value in filter.active_values %}
+            <a href="{{ value.url_to_remove | escape }}" aria-label="{{ 'commerce.remove_filter' | t: filter: filter.label, value: value.label | escape }}">{{ value.label | escape }} <span aria-hidden="true">×</span></a>
+          {% endfor %}
+          {% if filter.type == 'price_range' %}
+            {% if filter.min_value.value or filter.max_value.value %}
+              <a href="{{ filter.url_to_remove | escape }}">{{ filter.min_value.value | default: 0 | money }} – {{ filter.max_value.value | default: filter.range_max | money }} <span aria-hidden="true">×</span></a>
+            {% endif %}
+          {% endif %}
+        {% endfor %}
+        <a href="{{ reset_url }}" class="commerce-clear">{{ 'commerce.clear' | t }}</a>
+      </div>
+    {% endif %}
+  {% endif %}
+</form>

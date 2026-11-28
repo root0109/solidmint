@@ -1,0 +1,15 @@
+<article class="frame page-space{% if page.handle == 'site-map' %} site-directory{% else %} narrow{% endif %}">
+  <h1 class="page-heading">{{ page.title | escape }}</h1>
+  <div class="richtext">{{ page.content }}</div>
+  {% case page.handle %}
+    {% when 'contact' %}
+      {% render 'store-contact-form', field_suffix: section.id %}
+    {% when 'site-map' %}
+      <nav class="footer-navigation" aria-label="{{ 'footer.directory' | t }}">
+        {% render 'site-link-columns', show_policies: true, show_site_map: false %}
+      </nav>
+  {% endcase %}
+</article>
+{% schema %}
+{"name":"Page content"}
+{% endschema %}

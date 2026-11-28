@@ -1,0 +1,11 @@
+{% form 'contact', class: 'contact-form' %}
+  {% if form.posted_successfully? %}<p role="status">{{ 'contact.success' | t }}</p>{% endif %}
+  {{ form.errors | default_errors }}
+  <label for="ContactName-{{ field_suffix }}">{{ 'contact.name' | t }}</label>
+  <input id="ContactName-{{ field_suffix }}" name="contact[name]" type="text" autocomplete="name" value="{{ form.name | default: customer.name | escape }}">
+  <label for="ContactEmail-{{ field_suffix }}">{{ 'contact.email' | t }}</label>
+  <input id="ContactEmail-{{ field_suffix }}" name="contact[email]" type="email" autocomplete="email" value="{{ form.email | default: customer.email | escape }}" required>
+  <label for="ContactBody-{{ field_suffix }}">{{ 'contact.message' | t }}</label>
+  <textarea id="ContactBody-{{ field_suffix }}" name="contact[body]" rows="7" required>{{ form.body | escape }}</textarea>
+  <button class="button" type="submit">{{ 'contact.send' | t }}</button>
+{% endform %}

@@ -1,0 +1,49 @@
+SOLIDMINT STOREFRONT REBUILD
+
+Prerequisites
+  Python 3.10 or newer, Node.js 22.12 or newer, npm and Git. The storefront
+  Python code uses the standard library. The separate production-original
+  requirements file is for geometry and rendering tools.
+
+From the workspace root, install the locked tools and Playwright browsers once
+
+  npm --prefix launch-pack/tools ci
+  npm --prefix launch-pack/tools run install:browsers
+
+On Linux, use the Playwright dependency installer from launch-pack/tools if
+your system is missing browser libraries
+
+  npx --no-install playwright-core install --with-deps chromium firefox webkit
+
+Build and verify the release with one command
+
+  python -B launch-pack/tools/theme_build.py
+
+The command builds the catalogue, all eight themes and previews, then runs
+tests, Shopify Theme Check, official package comparison, and every browser
+check. It records evidence for that exact build before replacing the Shopify
+theme bundle and full launch package. If a check fails, the old distribution
+ZIPs remain available. Individual theme ZIPs in themes/ are build outputs.
+
+Other modes
+  --verify-only    Run the same checks and do not write either bundle.
+  --previews-only  Refresh local HTML and the gallery from current built assets.
+                   Run the full build after editing shared CSS or JavaScript.
+
+Browser tests use Playwright's installed Chromium, Firefox and WebKit. The
+Chromium checks accept BROWSER_PATH as a local diagnostic override, and
+Playwright supports PLAYWRIGHT_BROWSERS_PATH for a shared browser cache.
+
+Source and deliverables
+  Edit shopping CSS and JavaScript in tools/marketplace.css and marketplace.js.
+  Previews and native ZIPs use the same generated copies under themes/source/.
+  Edit theme layouts in tools/marketplace_native.py, tools/marketplace_preview.py,
+  tools/design_refresh/ and tools/shop-commerce/.
+  Edit the page and policy kit in themes/site-content/content.json.
+  Edit draft product copy in catalog/physical-product-copy.json.
+  The existing launch-operations.xlsx workbook is an editable owner deliverable.
+  The storefront release does not regenerate that workbook or production models.
+
+GitHub Actions runs --verify-only on Linux and Windows. The full launch bundle
+requires the local manufacturing files. Keep private files and secrets out of
+Git. See themes/setup.html for Shopify upload and live-store acceptance.

@@ -1,0 +1,29 @@
+{% render 'store-breadcrumbs', current_title: blog.title %}
+<section class="frame page-space">
+  <h1 class="page-heading">{{ blog.title | escape }}</h1>
+  {% paginate blog.articles by 12 %}
+    <div class="product-grid">
+      {% for article in blog.articles %}
+        <article class="shop-tile">
+          {% if article.image %}
+            <a href="{{ article.url }}" tabindex="-1" aria-hidden="true">
+              {{ article.image | image_url: width: 720 | image_tag: widths: '320,480,720', sizes: '(max-width: 650px) 95vw, 25vw', alt: '', loading: 'lazy' }}
+            </a>
+          {% endif %}
+          <div class="shop-tile-copy">
+            <h2><a href="{{ article.url }}">{{ article.title | escape }}</a></h2>
+            <p><time datetime="{{ article.published_at | date: '%Y-%m-%d' }}">{{ article.published_at | date: format: 'date' }}</time></p>
+            {% if article.excerpt_or_content != blank %}<p>{{ article.excerpt_or_content | strip_html | truncatewords: 28 | escape }}</p>{% endif %}
+          </div>
+        </article>
+      {% else %}
+        <p>There are no articles yet.</p>
+      {% endfor %}
+    </div>
+    {% render 'pagination', paginate: paginate %}
+  {% endpaginate %}
+  {% for block in section.blocks %}{% render block %}{% endfor %}
+</section>
+{% schema %}
+{"name":"Blog","blocks":[{"type":"@app"}]}
+{% endschema %}

@@ -1,0 +1,18 @@
+<div class="hero-visual hero-departments">
+  {% if section.settings.image != blank %}
+    {{ section.settings.image | image_url: width: 1800 | image_tag: widths: '420,640,860,1100,1420,1800', sizes: '(max-width: 760px) 100vw, 64vw', loading: 'eager', fetchpriority: 'high' }}
+  {% else %}
+    <ul class="hero-department-list" role="list">
+      {% for block in section.blocks %}
+        <li class="hero-department" {{ block.shopify_attributes }}>
+          {% render 'department-icon', icon: block.settings.icon %}
+          {% if block.settings.collection != blank %}
+            <a href="{{ block.settings.collection.url }}">{{ block.settings.name | escape }}</a>
+          {% else %}
+            <span>{{ block.settings.name | escape }}</span>
+          {% endif %}
+        </li>
+      {% endfor %}
+    </ul>
+  {% endif %}
+</div>

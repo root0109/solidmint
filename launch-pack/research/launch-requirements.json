@@ -1,0 +1,281 @@
+{
+  "title": "India launch requirements · Lucknow manufacturing and dispatch",
+  "as_of": "2026-11-22",
+  "status": "Preparation only. The launch date, entity, addresses, tax registration, merchant account, certifications and working brand require owner confirmation. This checklist does not represent registration, compliance sign-off or product testing.",
+  "scope": "Own-inventory Shopify retail to Indian buyers plus separate B2B design/manufacturing quotes. Marketplace, export, imported goods and wired-luminaire obligations arise only when the actual activities trigger them.",
+  "gates": [
+    {
+      "id": "L01",
+      "topic": "Lucknow business and premises",
+      "timing": "Before opening operations",
+      "owner": "Founder and local adviser",
+      "action": "Establish legal seller name, entity type, Lucknow manufacturing/packing and dispatch addresses, business bank account and contact details. Use the UP Nivesh Mitra approvals finder with actual address, premises use, staff, equipment and materials. Confirm applicable local trade, establishment, building, fire or pollution approvals.",
+      "owner_decision": "Approve the legal entity, premises and any approvals applicable to that operation. Check the lease or occupancy permission if printing from residential premises.",
+      "release_evidence": "Recorded assessment for the actual site and relevant registrations or clear reasons for non-applicability.",
+      "sources": [
+        {
+          "label": "UP Nivesh Mitra",
+          "url": "https://niveshmitra.up.gov.in/"
+        },
+        {
+          "label": "UP urban trade licence procedure",
+          "url": "https://niveshmitra.up.nic.in/Documents/Dept_Process_Flow/DPF_107.pdf"
+        }
+      ]
+    },
+    {
+      "id": "L02",
+      "topic": "GST, invoicing and sales geography",
+      "timing": "Before enabling real payment or interstate dispatch",
+      "owner": "Founder and Indian chartered accountant",
+      "action": "Classify each product, kit, customization fee and separately sold design service. Identify HSN/SAC, current GST rates, place of supply, invoice fields and tax treatment of shipping and discounts. For a UP supplier, ₹40 lakh can apply to qualifying exclusive goods suppliers under Notification 10/2019, subject to exceptions. Section 24 generally requires registration for interstate taxable goods even below threshold, subject to specific exemptions. Additional taxable design services can affect the exclusive-goods threshold.",
+      "owner_decision": "Select registration and shipping scope with a CA before taking pan-India orders. The store owner selling their own goods through their website generally does not collect marketplace TCS on their own supplies. Notification 34/2023 is a conditional exemption for sales of goods through specified TCS operators: it requires in-state-only supply, one state or union territory, PAN, enrolment and other conditions.",
+      "release_evidence": "Signed-off classification sheet, registration decision, intra-UP and interstate test invoices, customer GSTIN capture where relevant, and e-way bill/e-invoice applicability review for transactions that meet the respective rules.",
+      "sources": [
+        {
+          "label": "CGST section 22",
+          "url": "https://taxinformation.cbic.gov.in/content-page/explore-act/1000291/1000001"
+        },
+        {
+          "label": "CGST section 24",
+          "url": "https://taxinformation.cbic.gov.in/content-page/explore-act/1000293/1000001"
+        },
+        {
+          "label": "Exclusive goods notification",
+          "url": "https://gstcouncil.gov.in/node/4096"
+        },
+        {
+          "label": "ECO registration notification",
+          "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/gst-ct-34-2023.pdf"
+        },
+        {
+          "label": "GST Council own website FAQ Q34",
+          "url": "https://www.gstcouncil.gov.in/sites/default/files/2024-02/final-gst-faq-edition.pdf"
+        }
+      ]
+    },
+    {
+      "id": "L03",
+      "topic": "Retail-pack declarations and packer registration",
+      "timing": "Before running labels and within applicable registration timelines",
+      "owner": "Packer and compliance lead",
+      "action": "Assess the retail package for each item, bundle and protective outer shipping box. A pre-packaged commodity has a predetermined quantity when packed without the customer present. For applicable retail packages record manufacturer/packer/importer names and addresses as relevant, generic name, quantity or count, month/year of manufacture, packing or import as applicable, tax-inclusive MRP, consumer-care contact, country of origin if imported, dimensions when relevant and unit sale price where required. Review the rule for outer retail packs and inner retail packages in gift sets.",
+      "owner_decision": "Determine if the Lucknow entity is manufacturer, packer or both. The Department FAQ specifies applying under Rule 27 within 90 days of beginning prepacking where applicable. Identify qualifying retail versus institutional/industrial supply with evidence; selling to a business alone does not establish an exception.",
+      "release_evidence": "Reviewed physical label and online product record per released SKU, packing and customer-care addresses, pack count and MRP control, and application evidence if required.",
+      "sources": [
+        {
+          "label": "Department overview",
+          "url": "https://consumeraffairs.gov.in/pages/legal-metrology-overview"
+        },
+        {
+          "label": "Department FAQ, Rules 6 and 27",
+          "url": "https://consumeraffairs.gov.in/public/upload/admin/cmsfiles/whatsnews/FAQs_on_Packaged_Commodities%2C_Rules_2011_whatsnews.pdf"
+        },
+        {
+          "label": "Department guidance on outer retail packs",
+          "url": "https://consumeraffairs.gov.in/public/upload/admin/cmsfiles/whatsnews/Declaration_of_mandatory_information_on_the_outer_retail_package_-_reg._whatsnews.pdf"
+        }
+      ]
+    },
+    {
+      "id": "L04",
+      "topic": "Online product declarations and future imported-goods filter",
+      "timing": "Before publishing listings and again before 1 July 2027 if selling imports",
+      "owner": "Catalogue owner",
+      "action": "Publish applicable Rule 6(1) declarations online, with the online exception for manufacturing/packing month and year described in the Department FAQ. Keep origin, dimensions, inclusions, contents, care restrictions and the total price accessible before checkout. For imported goods, check the physical and digital importer/origin requirements.",
+      "owner_decision": "Determine origin from the actual manufacturing arrangement and bills of material. The published 2026 amendment schedules a searchable and sortable country-of-origin filter for imported product listings from 1 July 2027; reassess if the assortment expands to imported finished products.",
+      "release_evidence": "Screenshots of real variant details and tax-inclusive MRP, approved labels and documented origin per SKU.",
+      "sources": [
+        {
+          "label": "Online declaration FAQ",
+          "url": "https://consumeraffairs.gov.in/public/upload/admin/cmsfiles/whatsnews/FAQs_on_Packaged_Commodities%2C_Rules_2011_whatsnews.pdf"
+        },
+        {
+          "label": "April 2026 filter amendment",
+          "url": "https://consumeraffairs.gov.in/public/upload/files/2026.4.27%20PCR%202nd%20COO%20from%201.7.2027_1777348681.pdf"
+        }
+      ]
+    },
+    {
+      "id": "L05",
+      "topic": "Inventory-store disclosures and grievance handling",
+      "timing": "Before launch under current rules",
+      "owner": "Founder and customer support lead",
+      "action": "For direct sales of own inventory, publish legal identity and contact details, principal and branch addresses as applicable, website details, customer care and named grievance contact. Describe payment methods and security/fees, delivery times, returns, exchange, warranty, return freight, complaint process, total price and breakdown of compulsory/optional charges. Provide a complaint tracking number. Acknowledge within 48 hours and redress within one month. Check the 2021 resident nodal officer requirement against the entity structure.",
+      "owner_decision": "Appoint the actual grievance officer, assign a monitored inbox and set a holiday escalation. Decide where support is hosted, who may approve refunds and how the customer tracks a complaint.",
+      "release_evidence": "Test complaint receipt, ticket, owner assignment and closure from a real monitored address. Review all policies before live sales.",
+      "sources": [
+        {
+          "label": "Consumer Protection (E-Commerce) Rules 2020, rules 4 and 7",
+          "url": "https://consumeraffairs.gov.in/public/upload/files/E%20commerce%20rules_1732703966.pdf"
+        },
+        {
+          "label": "2021 rule 4 amendment",
+          "url": "https://consumeraffairs.gov.in/public/upload/files/Consumer%20Protection%20%28E-Commerce%29%20%28Amendment%29%20Rules%2C%202021_1732704241.pdf"
+        }
+      ]
+    },
+    {
+      "id": "L06",
+      "topic": "Returns, cancellations and bespoke orders",
+      "timing": "Before accepting deposits or orders",
+      "owner": "Founder and customer support lead",
+      "action": "Write separate terms for voluntary change-of-mind, proof approval, production cut-off, defects, damage, mismatch, spurious supply and late delivery. Rule 7(4) sets statutory take-back/refund duties for specified failures, with a force-majeure exception for late delivery. Personalisation does not extinguish those rights. Apply cancellation charges consistent with the rule on reciprocal charges. Use affirmative consent and process accepted refunds within applicable timelines.",
+      "owner_decision": "Set truthful made-to-order schedules, proof deadlines, voluntary return window, return-shipping costs, damage remedies and refund method. Agree different B2B installation acceptance milestones in the contract.",
+      "release_evidence": "An approved policy, example defect case and change-of-mind case, plus end-to-end test refund and complaint tracking.",
+      "sources": [
+        {
+          "label": "Inventory store duties and exceptions",
+          "url": "https://consumeraffairs.gov.in/public/upload/files/E%20commerce%20rules_1732703966.pdf"
+        },
+        {
+          "label": "Cancellation charge rule",
+          "url": "https://consumeraffairs.gov.in/public/upload/files/E%20commerce%20rules_1732703966.pdf"
+        }
+      ]
+    },
+    {
+      "id": "L07",
+      "topic": "Changes taking effect 1 January 2027",
+      "timing": "Future change already notified; operationalise before effective date if launching later",
+      "owner": "Founder, finance and operations",
+      "action": "G.S.R. 789(E) introduces changes including sending a copy of the recorded complaint, joining the National Consumer Helpline convergence process, providing full country-of-origin details for imports, identifying sponsored listings, showing the lowest prior price from the preceding 30 days on announced reductions, seller name on invoices at the same font size as the entity name, and a yearly dark-pattern self-audit with a prominently displayed certificate. Extra marketplace-specific provisions depend on business model.",
+      "owner_decision": "Keep price history before announcing discounts. Review the complete amendment against the actual store and complete any required audit or NCH setup with documentary evidence. Publish a certificate only after completion of the real underlying audit.",
+      "release_evidence": "Dated operational review, eligibility and implementation record, tested invoice layout and complaint copy flow, evidence for actual promotions and completed audit.",
+      "sources": [
+        {
+          "label": "Department of Consumer Affairs, notified 2026 amendment",
+          "url": "https://consumeraffairs.gov.in/public/upload/files/E%20Commerce%20Amendment%20Rules%202026_1789128659.pdf"
+        }
+      ]
+    },
+    {
+      "id": "L08",
+      "topic": "Privacy, customer files and marketing consent",
+      "timing": "Before collecting customer data; recheck phased DPDP commencement for actual go-live",
+      "owner": "Founder and privacy lead",
+      "action": "Map data across Shopify, analytics, payment gateway, courier, email, CAD proofing and CRM. Collect the minimum for the purchase or inquiry, document access and retention, publish a real privacy policy, separate marketing consent from fulfilment and route customer requests. Review the existing IT/SPDI rules as applicable. The November 2025 DPDP commencement notification phases in the Act. Core processing and notice provisions are scheduled 18 months after Gazette publication, in May 2027, with selected provisions earlier. The Rules also have distinct immediate, one-year and 18-month tranches.",
+      "owner_decision": "Confirm processors, retention periods, marketing tools, security contacts, breach process, and which provisions are in force at launch. Limit sharing customer-uploaded logos, photographs and confidential architectural files to authorised staff and vendors.",
+      "release_evidence": "Approved data map, actual processor terms, tested rights/contact route, opt-in record, retention/deletion policy and restricted file store.",
+      "sources": [
+        {
+          "label": "2011 IT/SPDI Rules",
+          "url": "https://meity.gov.in/sites/upload_files/dit/files/GSR313E_10511%281%29.pdf"
+        },
+        {
+          "label": "DPDP Act commencement notification",
+          "url": "https://www.meity.gov.in/static/uploads/2025/11/c56ceae6c383460ca69577428d36828b.pdf"
+        },
+        {
+          "label": "DPDP Rules 2025, rule 1",
+          "url": "https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf?v=20261027115856"
+        }
+      ]
+    },
+    {
+      "id": "L09",
+      "topic": "Copyright, brand, trade marks and industrial design",
+      "timing": "Before public release, licensing or client production",
+      "owner": "Founder, designers and IP adviser",
+      "action": "Search FORM & FIELD and similar marks in relevant classes before packaging or domain investment. Retain dated original CAD sources, condition histories, assignments and author records. A downloaded STL needs a licence that expressly permits physical commercial sales; verify attribution, derivatives, volume and other limits. Obtain written rights to manufacture client logos and to show portfolio photographs. Consider design registration before public disclosure. Section 15 of the Copyright Act contains a special rule for industrially reproduced designs capable of registration.",
+      "owner_decision": "Choose the brand only after clearance, decide whether to register designs before disclosure, and sign client file and portfolio permissions. Keep motifs accurately described; Lucknow Chikan Craft is a registered GI.",
+      "release_evidence": "Rights ledger for CAD, images, marks and fonts with licence/assignment copies; signed commission authorisation and brand decision.",
+      "sources": [
+        {
+          "label": "IP India public search",
+          "url": "https://search.ipindia.gov.in/"
+        },
+        {
+          "label": "Design registration guidance",
+          "url": "https://ipindia.gov.in/writereaddata/Portal/Images/pdf/General-Info-Reg-of-Industrial-Designs.pdf"
+        },
+        {
+          "label": "Copyright Act section 15",
+          "url": "https://ipindia.gov.in/acts/copyright-act-1957/section-15-5"
+        },
+        {
+          "label": "Lucknow Chikan Craft registry",
+          "url": "https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/119"
+        }
+      ]
+    },
+    {
+      "id": "L10",
+      "topic": "Product safety and lighting scope",
+      "timing": "Before publishing the specific intended use",
+      "owner": "Product lead and competent compliance adviser or laboratory",
+      "action": "Use the precise bill of materials and intended use to check current product-specific BIS/QCO requirements. BIS lists fixed general-purpose LED luminaires and other electrical categories. A decorative shell, an assembled powered light, and a marketed kit need separate classification. Component markings alone do not establish certification of the assembled end product. For shells verify actual holder fit, retention, material behaviour and clearances with the exact intended LED combination. Test protrusions, tip risk, wall supports and carrying strength on relevant products.",
+      "owner_decision": "Decide the exact items supplied, use conditions and where objective test evidence is needed. Keep shades out of sale until there is product-specific fit and heat evidence. Make child-use, food-contact, outdoor, waterproof or electrical claims only with applicable evidence.",
+      "release_evidence": "Test record tied to revision, lot, nozzle, material and finish; approved instructions, batch traceability and any applicable third-party registrations or reports.",
+      "sources": [
+        {
+          "label": "BIS compulsory product categories",
+          "url": "https://www.crsbis.in/BIS/publicdashAction.do?hmode=Standard_table"
+        },
+        {
+          "label": "BIS LED luminaire revised standards implementation",
+          "url": "https://www.crsbis.in/BIS/app_srv/tdc/gl/docs/Guidelines_for_Implementation_of_Revised_Standards_for_LED_Luminaires.pdf"
+        },
+        {
+          "label": "Consumer Protection Act, Chapter VI",
+          "url": "https://www.indiacode.nic.in/bitstream/123456789/12808/1/the_consumer_protection_act%2C_2019_no._35_of_2019_date_09.08.2019.pdf"
+        }
+      ]
+    },
+    {
+      "id": "L11",
+      "topic": "Material, environmental and origin claims",
+      "timing": "Before advertising or applying labels",
+      "owner": "Founder and catalogue manager",
+      "action": "Substantiate any environmental claim with evidence describing the component, material, geography and end-of-life conditions. Conventional 3D printing by itself provides no proven emissions reduction. Use plain objective material descriptions on untested polymers. Maintain records behind domestic origin or recycled-content claims. Publish only authentic reviews and photos with the owner’s permission.",
+      "owner_decision": "Approve a claims register and separate physical-product photos from renders. Select packaging and determine the entity’s role under plastic packaging EPR with the current CPCB definitions and applicable exemptions.",
+      "release_evidence": "Supplier documents matching the actual filament lot, accurate pack materials, evidence of any EPR assessment, and dated approval for every performance or environmental claim.",
+      "sources": [
+        {
+          "label": "CCPA greenwashing guidelines",
+          "url": "https://consumeraffairs.gov.in/public/upload/admin/cmsfiles/whatsnews/The_Guidelines_for_Prevention_and_Regulation_of_Greenwashing_or_Misleading_Environmental_Claims%2C_2024_whatsnews.pdf"
+        },
+        {
+          "label": "CCPA corrigendum",
+          "url": "https://consumeraffairs.gov.in/public/upload/admin/cmsfiles/whatsnews/Corrigendum_to_the_Guidelines_for_Prevention_and_Regulation_of_Greenwashing_or_Misleading_Environmental_Claims%2C_2024_dated_16th_December_2024_whatsnews.pdf"
+        },
+        {
+          "label": "CPCB plastic packaging FAQ",
+          "url": "https://eprplastic.cpcb.gov.in/plastic/downloads/FAQs.pdf"
+        },
+        {
+          "label": "Inventory store advertising and reviews",
+          "url": "https://consumeraffairs.gov.in/public/upload/files/E%20commerce%20rules_1732703966.pdf"
+        }
+      ]
+    },
+    {
+      "id": "L12",
+      "topic": "Legally accurate production quotes and transport",
+      "timing": "Before a trade quote becomes binding",
+      "owner": "Owner, sales and production",
+      "action": "Set unit, quantity, artwork/scale, revisions, GST basis, optional installation, insured transit, site access, packaging, defect remedy and approved delivery window in writing. Obtain carrier acceptance for the actual packed dimensions, route and damage cover; identify the responsible party for installation.",
+      "owner_decision": "Confirm the ship-from PIN, customer’s delivery PIN, courier account, scope of custom work and viable dispatch schedule. Pick the authorised signatory for binding quotations.",
+      "release_evidence": "A reviewed line-item quote, approved artwork and proof, and a test transport invoice/claim procedure consistent with the customer-facing policy.",
+      "sources": [
+        {
+          "label": "Inventory store price and delivery disclosure",
+          "url": "https://consumeraffairs.gov.in/public/upload/files/E%20commerce%20rules_1732703966.pdf"
+        },
+        {
+          "label": "India Post domestic parcel offering",
+          "url": "https://www.indiapost.gov.in/mailproducts/domesticservices/indiapostparcel"
+        },
+        {
+          "label": "Carrier dimensional weight basis",
+          "url": "https://www.shiprocket.in/volumetric-weight-calculator/"
+        }
+      ]
+    }
+  ],
+  "brand_originality_requirement": {
+    "effective": "2026-11-23",
+    "action": "Only original brand-authored or exclusively commissioned product geometry and original images. Shared scans, CC0 and nonexclusive merchant libraries are reference-only. Keep source history, actual rights agreements, clearance and sample evidence.",
+    "brief": "../operations/exclusive-design-commissioning.html"
+  }
+}

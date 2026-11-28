@@ -1,0 +1,9 @@
+{% assign wordmark_name = settings.brand_name | default: shop.name %}
+<a class="wordmark" href="{{ routes.root_url }}" aria-label="{{ wordmark_name | escape }}">
+  {% if settings.logo != blank %}
+    {{ settings.logo | image_url: width: 420 | image_tag: widths: '160,220,320,420', sizes: '(max-width: 700px) 160px, 210px', alt: '' }}
+  {% else %}
+    {% if settings.use_solidmint_mark %}<img class="solidmint-mark" src="{{ 'solidmint-mark.svg' | asset_url }}" width="32" height="32" alt="">{% endif %}
+    <span>{{ wordmark_name | escape }}</span>
+  {% endif %}
+</a>

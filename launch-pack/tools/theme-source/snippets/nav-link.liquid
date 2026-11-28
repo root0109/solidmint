@@ -1,0 +1,16 @@
+{% if link.links.size > 0 %}
+  <details class="nav-submenu" data-close-on-escape>
+    <summary>{{ link.title | escape }}</summary>
+    <div class="nav-panel">
+      <a href="{{ link.url }}"{% if link.current %} aria-current="page"{% endif %}>{{ 'navigation.view_menu' | t: title: link.title | escape }}</a>
+      {% for child in link.links %}
+        <a href="{{ child.url }}"{% if child.current %} aria-current="page"{% endif %}>{{ child.title | escape }}</a>
+        {% for grandchild in child.links %}
+          <a class="nav-grandchild" href="{{ grandchild.url }}"{% if grandchild.current %} aria-current="page"{% endif %}>{{ grandchild.title | escape }}</a>
+        {% endfor %}
+      {% endfor %}
+    </div>
+  </details>
+{% else %}
+  <a href="{{ link.url }}"{% if link.current %} aria-current="page"{% endif %}>{{ link.title | escape }}</a>
+{% endif %}
