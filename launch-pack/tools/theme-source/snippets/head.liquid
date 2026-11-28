@@ -52,10 +52,12 @@
           "legalName": {{ settings.company_name | strip_html | json }}{% endif %}
           {%- assign store_logo = '' -%}
           {%- if settings.logo != blank -%}
-            {%- assign store_logo = settings.logo | image_url: width: 600 | prepend: 'https:' -%}
+            {%- assign store_logo = settings.logo | image_url: width: 600 -%}
           {%- elsif settings.use_solidmint_mark -%}
-            {%- assign store_logo = 'solidmint-mark.svg' | asset_url | prepend: 'https:' -%}
+            {%- assign store_logo = 'solidmint-mark.svg' | asset_url -%}
           {%- endif -%}
+          {%- assign logo_scheme = store_logo | slice: 0, 2 -%}
+          {%- if logo_scheme == '//' -%}{%- assign store_logo = store_logo | prepend: 'https:' -%}{%- endif -%}
           {%- if store_logo != blank -%},
           "logo": {{ store_logo | json }}{%- endif -%}
           {%- assign same_as = '' -%}

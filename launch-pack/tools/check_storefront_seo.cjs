@@ -46,7 +46,7 @@ async function run() {
     const home = await head('index');
     assert.deepEqual(structured(home)[0]['@graph'], [
       {'@type':'WebSite', name:'Solidmint', url:origin},
-      {'@type':'OnlineStore', name:'Solidmint', url:origin, legalName:'Zaprit Technologies'},
+      {'@type':'OnlineStore', name:'Solidmint', url:origin, legalName:'Zaprit Technologies', logo:'/assets/solidmint-mark.svg'},
     ]);
     assert.match(home, /<title>Sample page · Solidmint<\/title>/);
     const page2Url = origin + '/en-in/collections/home?page=2';
