@@ -28,6 +28,16 @@
     {% endif %}
     <div class="footer-bottom">
       <small>&copy; {{ 'now' | date: '%Y' }} {{ settings.company_name | default: shop.name | escape }}</small>
+      {% if section.settings.show_payment_icons and shop.enabled_payment_types.size > 0 %}
+        <div class="footer-payments">
+          <span class="sr-only">{{ 'footer.payment_methods' | t }}</span>
+          <ul class="footer-payment-icons">
+            {% for type in shop.enabled_payment_types %}
+              <li>{{ type | payment_type_svg_tag: class: 'footer-payment-icon' }}</li>
+            {% endfor %}
+          </ul>
+        </div>
+      {% endif %}
       {% if localization.available_languages.size > 1 or localization.available_countries.size > 1 %}
         {% form 'localization', id: 'FooterLocalization', class: 'footer-localization' %}
           {% if localization.available_countries.size > 1 %}
@@ -57,7 +67,8 @@
   "name": "Store footer",
   "settings": [
     {"type": "link_list", "id": "menu", "label": "Additional company links", "default": "footer", "info": "Optional. Add a menu for other links, such as privacy choices or social profiles."},
-    {"type": "checkbox", "id": "show_policies", "label": "Show Shopify policies", "default": true}
+    {"type": "checkbox", "id": "show_policies", "label": "Show Shopify policies", "default": true},
+    {"type": "checkbox", "id": "show_payment_icons", "label": "Show payment icons", "default": true, "info": "Shows the payment methods enabled in Settings → Payments."}
   ]
 }
 {% endschema %}
