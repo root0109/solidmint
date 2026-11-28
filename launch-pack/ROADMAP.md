@@ -61,6 +61,7 @@ Rules that keep the build green:
 |---|---|
 | 13 undefined CSS tokens caused unreadable buttons (1.2–2.4:1), borderless fields and invisible focus | `tools/theme-source/assets/base.css`, `tools/shop-commerce/assets/shop-commerce.css`, `tools/marketplace_native.py` (`on_colour`), test `tools/tests/test_css_tokens.py` |
 | Exchange/Blockparty blog and card grid collapsed (0–19 px text) | `tools/shop-commerce/assets/shop-commerce.css` (stack tiles ≤1199 px), checker `tools/check_native_responsive.cjs` (blog fixture plus "squeezed card" failure) |
+| Complementary products section (P1-5), WhatsApp footer link (P2-3), JSON-LD logo (P3-10) | `complementary-products.liquid`, `product.json`, `shop-commerce.js`, `site-footer.liquid`, `head.liquid`, `check_storefront_seo.cjs` |
 | Cart free-delivery bar (P1-4), cart gift message (P1-10), JSON-LD sameAs from social links (P3-10) | `shop-commerce/sections/main-cart.liquid`, `theme-source/snippets/head.liquid`, `shop-commerce.css`, locale |
 | Header departments default to stocked categories (P0-6), unique quick-add IDs (P3-8), noindex on tagged collections (P3-9), footer social links (P1-11) | `marketplace_native.py`, `head.liquid`, card callers, `site-footer.liquid`, `theme_validate.py` |
 | Footer payment icons (see P1-7) | `tools/shop-commerce/sections/site-footer.liquid`, `shop-commerce.css`, `locales/en.default.json` |
@@ -159,7 +160,10 @@ Original plan:
   `{% assign threshold = settings.free_shipping_threshold | times: 100 %}` (cents), `remaining = threshold | minus: cart.total_price`. Show "Add {{ remaining | money }} for free delivery" or "You've unlocked free delivery". Use a `<progress>` element with a label. Hide when the threshold is 0.
 - **Note**: the threshold must match the store's real shipping rate, which is set in Shopify Shipping, not the theme. Document that in `setup.html`.
 
-### P1-5 Cart and product upsell: complementary products (7/9)
+### P1-5 Cart and product upsell: complementary products (7/9). DONE on the product page
+- **Built**: `tools/shop-commerce/sections/complementary-products.liquid` ("Complete the set"), placed between main and related in `shop-commerce/templates/product.json`. It reuses `<shop-recommendations>` with `data-intent="complementary"` (`shop-commerce.js`). Stays empty until pairs are set in Search & Discovery. **Still open**: a cart upsell (needs P1-3).
+
+Original plan:
 - **Where**: `tools/shop-commerce/sections/related-products.liquid` (it already uses recommendations), new block in the cart drawer.
 - **Build**: on the product page, add a second recommendations call with `intent=complementary`: `{{ routes.product_recommendations_url }}?product_id={{ product.id }}&limit=4&intent=complementary&section_id={{ section.id }}`. Title it "Complete the set". In the cart, use the first line item's product id. Merchants configure the pairs in the **Shopify Search & Discovery** app.
 - **Docs**: [Product recommendations](https://shopify.dev/docs/storefronts/themes/product-merchandising/recommendations)
@@ -215,7 +219,7 @@ Original plan:
 |---|---|---|---|---|
 | P2-1 | Reviews and stars | 5/9 (Judge.me in India) | Judge.me | The product page already reads `product.metafields.reviews.rating`. Add the stars to cards (`card.liquid`) from the same metafield. Place the app block via P1-9 |
 | P2-2 | One-page checkout with COD | 6 of 8 Indian | GoKwik, Shiprocket Fastrr, Shopflo, Razorpay Magic | App embed and buy-button override. Re-test the pending-variant lock and cart drawer with the app on |
-| P2-3 | WhatsApp chat | 7/9 | Wati, Limechat, Gallabox | App embed. Make sure it doesn't overlap the sticky ATC (P1-8) |
+| P2-3 | WhatsApp chat (footer click-to-chat link DONE: Theme settings → Social media → WhatsApp chat link) | 7/9 | Wati, Limechat, Gallabox | App embed. Make sure it doesn't overlap the sticky ATC (P1-8) |
 | P2-4 | Pincode / delivery date / COD check | 3–5/9 | Shiprocket, Clickpost, or custom | App block slot on the product page (P1-9). If custom: serviceability API via an app proxy. **Never call a courier API with secrets from the theme** |
 | P2-5 | Back-in-stock alerts | some | Klaviyo, Notify Me | App block next to the sold-out button |
 | P2-6 | Email capture and popups | most (Klaviyo, Wigzo) | Klaviyo | App embed. Use the P1-11 newsletter section for a no-app option |
@@ -242,7 +246,7 @@ Rule for every app: install on the **draft** theme first, re-run the test order 
 | P3-7 | Alt-text fallback on the main product image. **DONE** | Audit finding L1 | `tools/theme-source/snippets/product-media.liquid` uses `media.alt`, falling back to `fallback_alt`, which `tools/shop-commerce/snippets/commerce-gallery.liquid` passes as `product.title` |
 | P3-8 | Quick-add form ID collision. **DONE** | Audit finding L2 (unverified live) | `card.liquid`: pass `section_id: section.id` into `render 'card'` from each caller and use it, instead of reading `section` inside the snippet |
 | P3-9 | Noindex tagged collection URLs. **DONE** | Audit finding L4 | `snippets/head.liquid`: add `current_tags != blank` to the noindex conditions |
-| P3-10 | Organisation structured data. **sameAs DONE** (social URLs); logo and contactPoint still open | Audit finding L5 | `head.liquid`: add `logo`, `contactPoint` (once support details exist) and a trailing slash on `url` |
+| P3-10 | Organisation structured data. **sameAs and logo DONE**; contactPoint still open (needs real support details) | Audit finding L5 | `head.liquid`: add `logo`, `contactPoint` (once support details exist) and a trailing slash on `url` |
 | P3-11 | Info-page H1 overlaps the link at 1440 px (previews only) | Audit finding | Preview CSS: raise the H1 line-height or add margin |
 | P3-12 | Stale doc | `validation/marketplaces/shopify-package-audit.json` said 2.3.0/77 files | Regenerated by the build. Check after the next release |
 | P3-13 | "Saved" list cap of 50 is undocumented, and `read()` can return stale data | Audit finding | `marketplace.js:29-38, 271`. Re-read storage on `storage` events |
