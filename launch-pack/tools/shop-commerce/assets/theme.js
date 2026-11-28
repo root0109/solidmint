@@ -153,7 +153,9 @@ document.addEventListener('change', async (event) => {
     const updated = fragment.querySelector('[data-product-section]');
     if (updated?.dataset.productSection !== section.dataset.productSection) throw new Error('Section response is incomplete');
     const areas = ['.product-gallery', '.product-price', '.variant-selects', '.buy-form', '.variant-facts'];
-    const replacements = areas.map((area) => [section.querySelector(area), updated.querySelector(area)]);
+    // Product blocks are optional, so an area absent from both versions is skipped.
+    const replacements = areas.map((area) => [section.querySelector(area), updated.querySelector(area)])
+      .filter(([original, replacement]) => original || replacement);
     if (replacements.some(([original, replacement]) => !original || !replacement)) throw new Error('Section response is incomplete');
 
     const oldQuantity = section.querySelector('input[name="quantity"]');

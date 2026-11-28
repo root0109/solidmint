@@ -146,3 +146,8 @@
 /* Rich text section */
 .rich-text-section__inner { max-width: 48rem; display: grid; gap: .9rem; justify-items: start; }
 .rich-text-section--center .rich-text-section__inner { margin-inline: auto; text-align: center; justify-items: center; }
+
+/* Product page blocks: trust points and text */
+.product-trust { list-style: none; margin: 0; padding: 0; display: grid; gap: .4rem; }
+.product-trust li { display: flex; gap: .5rem; align-items: baseline; }
+.product-trust li::before { content: '\2713'; font-weight: 700; color: var(--accent); }
