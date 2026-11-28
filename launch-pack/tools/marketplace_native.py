@@ -373,6 +373,9 @@ def build_native(slug, table):
                                         field("image_picker", "logo", "Store logo"), field("image_picker", "favicon", "Favicon")]},
         {"name": "Social media", "settings": [field("url", f"social_{key}", label) for key, label in SOCIAL_NETWORKS] + [
             field("url", "social_whatsapp", "WhatsApp chat link", info="Use a click-to-chat link such as https://wa.me/91XXXXXXXXXX. Shown in the footer only.")]},
+        {"name": "Product badges", "settings": [
+            field("number", "badge_new_days", "Show a New badge for this many days after publishing", 30,
+                  info="Set to 0 to turn off. Sale badges and badge:<label> product tags always show.")]},
     ])
     dump(stage / "config/settings_data.json", {"current": {}, "presets": {"Default": {}}})
     setup_navigation(stage, table)

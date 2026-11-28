@@ -1,13 +1,16 @@
 {%- liquid
   assign has_message = false
+  assign announcement_text = ''
   for block in section.blocks
     if block.settings.text != blank
       assign has_message = true
+      assign announcement_text = announcement_text | append: block.settings.text | append: '|'
     endif
   endfor
+  assign announcement_key = announcement_text | md5
 -%}
 {%- if has_message -%}
-  <div class="announcement-bar" role="region" aria-label="Announcements">
+  <div class="announcement-bar" role="region" aria-label="{{ 'announcement.label' | t }}" data-announcement="{{ announcement_key }}">
     <ul class="announcement-bar__list shop-width">
       {%- for block in section.blocks -%}
         {%- if block.settings.text != blank -%}
@@ -21,12 +24,36 @@
         {%- endif -%}
       {%- endfor -%}
     </ul>
+    {%- if section.settings.show_dismiss -%}
+      <button type="button" class="announcement-bar__dismiss" data-announcement-dismiss aria-label="{{ 'announcement.dismiss' | t }}"><span aria-hidden="true">&times;</span></button>
+    {%- endif -%}
   </div>
 {%- endif -%}
 
+{% javascript %}
+  (function () {
+    function setup(root) {
+      root.querySelectorAll('[data-announcement]').forEach(function (bar) {
+        var key = 'solidmint:announcement:' + bar.dataset.announcement;
+        try { if (sessionStorage.getItem(key)) bar.hidden = true; } catch (error) {}
+        var button = bar.querySelector('[data-announcement-dismiss]');
+        if (!button) return;
+        button.addEventListener('click', function () {
+          bar.hidden = true;
+          try { sessionStorage.setItem(key, '1'); } catch (error) {}
+        });
+      });
+    }
+    setup(document);
+    document.addEventListener('shopify:section:load', function (event) { setup(event.target); });
+  })();
+{% endjavascript %}
 {% stylesheet %}
-  .announcement-bar { background: var(--shop-header); color: #fff; font-size: .86rem; line-height: 1.35; }
-  .announcement-bar__list { list-style: none; margin: 0 auto; padding: .4rem 0; display: flex; flex-wrap: wrap; justify-content: center; gap: .2rem 2.25rem; text-align: center; }
+  .announcement-bar { position: relative; background: var(--shop-header); color: #fff; font-size: .86rem; line-height: 1.35; }
+  .announcement-bar[hidden] { display: none; }
+  .announcement-bar__dismiss { position: absolute; inset-inline-end: .25rem; top: 50%; transform: translateY(-50%); min-width: 2rem; min-height: 2rem; padding: 0; border: 0; background: none; color: inherit; font-size: 1.3rem; line-height: 1; cursor: pointer; }
+  .announcement-bar__dismiss:focus-visible { outline: 2px solid #fff; outline-offset: 1px; }
+  .announcement-bar__list { list-style: none; margin: 0 auto; padding: .4rem 2.25rem; display: flex; flex-wrap: wrap; justify-content: center; gap: .2rem 2.25rem; text-align: center; }
   .announcement-bar__item { min-width: 0; overflow-wrap: anywhere; }
   .announcement-bar a { color: inherit; text-decoration: underline; text-underline-offset: .18em; display: inline-block; padding-block: .2rem; }
   .announcement-bar a:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
@@ -41,6 +68,7 @@
   "class": "announcement-section",
   "enabled_on": { "groups": ["header"] },
   "max_blocks": 3,
+  "settings": [{ "type": "checkbox", "id": "show_dismiss", "label": "Let shoppers dismiss the bar", "default": true, "info": "Hidden for the rest of the browser session; shown again when the message changes." }],
   "blocks": [
     {
       "type": "announcement",

@@ -116,13 +116,14 @@ def verify_theme(slug):
     assert required <= files.keys(), f'{slug} missing {required - files.keys()}'
     assert 'templates/robots.txt.liquid' not in files, slug
     verify_native_commerce(files, slug)
-    info, brand, social = load_json(files['config/settings_schema.json'])
+    info, brand, social, badges = load_json(files['config/settings_schema.json'])
     assert info['theme_version'] == RELEASE and info['theme_name'].startswith(NAME + ' '), slug
     assert {entry['id']: entry['type'] for entry in brand['settings']} == {
         'brand_name': 'text', 'company_name': 'text', 'use_solidmint_mark': 'checkbox', 'logo': 'image_picker', 'favicon': 'image_picker'
     }, slug
     assert social['name'] == 'Social media' and all(
         entry['type'] == 'url' and entry['id'].startswith('social_') for entry in social['settings']), slug
+    assert badges['name'] == 'Product badges' and [(e['id'], e['type']) for e in badges['settings']] == [('badge_new_days', 'number')], slug
     assert files[f'assets/{MARK}'].read_bytes() == (THEMES / 'brand' / MARK).read_bytes(), slug
     for name in ('snippets/head.liquid', 'templates/gift_card.liquid'):
         assert "render 'store-favicon'" in files[name].read_text(encoding='utf-8'), name

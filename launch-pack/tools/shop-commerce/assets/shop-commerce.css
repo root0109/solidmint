@@ -143,3 +143,6 @@
   .image-with-text { grid-template-columns: minmax(0, 1fr); }
   .image-with-text--right .image-with-text__media { order: 0; }
 }
+/* Rich text section */
+.rich-text-section__inner { max-width: 48rem; display: grid; gap: .9rem; justify-items: start; }
+.rich-text-section--center .rich-text-section__inner { margin-inline: auto; text-align: center; justify-items: center; }
