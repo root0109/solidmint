@@ -5,16 +5,16 @@
       "blocks": {
         "title": {"type": "title", "settings": {}},
         "price": {"type": "price", "settings": {}},
-        "variant_picker": {"type": "variant_picker", "settings": {}},
-        "buy_buttons": {"type": "buy_buttons", "settings": {}},
+        "variantpicker": {"type": "variantpicker", "settings": {}},
+        "buybuttons": {"type": "buybuttons", "settings": {}},
         "trust": {"type": "trust", "settings": {}},
-        "shopping_tools": {"type": "shopping_tools", "settings": {}},
+        "shoppingtools": {"type": "shoppingtools", "settings": {}},
         "description": {"type": "description", "settings": {}},
-        "size_guide": {"type": "size_guide", "settings": {}},
+        "sizeguide": {"type": "sizeguide", "settings": {}},
         "details": {"type": "details", "settings": {}},
         "policies": {"type": "policies", "settings": {}}
       },
-      "block_order": ["title", "price", "variant_picker", "buy_buttons", "trust", "shopping_tools", "description", "size_guide", "details", "policies"],
+      "block_order": ["title", "price", "variantpicker", "buybuttons", "trust", "shoppingtools", "description", "sizeguide", "details", "policies"],
       "settings": {}
     },
     "complementary": {"type": "complementary-products", "settings": {}},
