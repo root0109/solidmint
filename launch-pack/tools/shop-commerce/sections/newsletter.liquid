@@ -1,0 +1,38 @@
+{%- assign newsletter_id = 'Newsletter-' | append: section.id -%}
+<section class="frame page-space newsletter-section">
+  <div class="newsletter-inner">
+    <h2>{{ section.settings.heading | escape }}</h2>
+    {% if section.settings.copy != blank %}<div class="richtext">{{ section.settings.copy }}</div>{% endif %}
+    {% form 'customer', id: newsletter_id, class: 'newsletter-form' %}
+      <input type="hidden" name="contact[tags]" value="newsletter">
+      {% if form.posted_successfully? %}
+        <p class="newsletter-success" role="status">{{ 'newsletter.success' | t }}</p>
+      {% else %}
+        {% if form.errors %}
+          <p class="newsletter-error" role="alert" id="{{ newsletter_id }}-error">{{ form.errors.translated_fields.email | capitalize }} {{ form.errors.messages.email }}</p>
+        {% endif %}
+        <label for="{{ newsletter_id }}-email">{{ 'newsletter.email' | t }}</label>
+        <div class="newsletter-row">
+          <input id="{{ newsletter_id }}-email" type="email" name="contact[email]" autocomplete="email" required value="{{ form.email | escape }}"{% if form.errors %} aria-invalid="true" aria-describedby="{{ newsletter_id }}-error"{% endif %}>
+          <button class="button" type="submit">{{ section.settings.button | escape }}</button>
+        </div>
+      {% endif %}
+      {% if shop.privacy_policy.url != blank %}
+        <p class="newsletter-consent">{{ 'newsletter.consent' | t }} <a href="{{ shop.privacy_policy.url }}">{{ shop.privacy_policy.title | escape }}</a></p>
+      {% endif %}
+    {% endform %}
+  </div>
+</section>
+{% schema %}
+{
+  "name":"Newsletter",
+  "settings":[
+    {"type":"text","id":"heading","label":"Heading","default":"Get new designs first"},
+    {"type":"richtext","id":"copy","label":"Description","default":"<p>Occasional emails about new pieces and festive collections. Unsubscribe any time.</p>"},
+    {"type":"text","id":"button","label":"Button label","default":"Subscribe"},
+    {"type":"paragraph","content":"Sign-ups are saved as customers with email marketing consent and the tag 'newsletter' in Shopify admin."}
+  ],
+  "presets":[{"name":"Newsletter"}],
+  "enabled_on":{"templates":["index","page","collection"]}
+}
+{% endschema %}

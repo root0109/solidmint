@@ -185,6 +185,13 @@
     <p class="variant-error" role="status" data-variant-error hidden>{{ 'product.variant_error' | t }}</p>
     {% render 'buyer-tools', product: product, current_product: true %}
     {% if product.description != blank %}<div class="richtext product-description">{{ product.description }}</div>{% endif %}
+    {% assign size_guide = product.metafields.custom.size_guide.value | default: section.settings.size_guide_page %}
+    {% if size_guide != blank and size_guide.content != blank %}
+      <details class="product-specs product-guide">
+        <summary>{{ section.settings.size_guide_label | default: size_guide.title | escape }}</summary>
+        <div class="richtext">{{ size_guide.content }}</div>
+      </details>
+    {% endif %}
     <div class="variant-facts">
       {% render 'product-details', product: product, variant: current_variant %}
       {% assign locations = current_variant.store_availabilities | where: 'pick_up_enabled', true %}
@@ -240,7 +247,7 @@
 {% schema %}
 {
   "name":"Product information",
-  "settings":[{"type":"checkbox","id":"show_accelerated_checkout","label":"Show accelerated checkout","default":true}],
+  "settings":[{"type":"checkbox","id":"show_accelerated_checkout","label":"Show accelerated checkout","default":true},{"type":"page","id":"size_guide_page","label":"Size and scale guide page","info":"Shown on every product page as a collapsible guide. A product metafield custom.size_guide (page reference) overrides it."},{"type":"text","id":"size_guide_label","label":"Size guide label","default":"Size and scale guide"}],
   "blocks":[{"type":"@app"}]
 }
 {% endschema %}
