@@ -61,6 +61,7 @@ Rules that keep the build green:
 |---|---|
 | 13 undefined CSS tokens caused unreadable buttons (1.2–2.4:1), borderless fields and invisible focus | `tools/theme-source/assets/base.css`, `tools/shop-commerce/assets/shop-commerce.css`, `tools/marketplace_native.py` (`on_colour`), test `tools/tests/test_css_tokens.py` |
 | Exchange/Blockparty blog and card grid collapsed (0–19 px text) | `tools/shop-commerce/assets/shop-commerce.css` (stack tiles ≤1199 px), checker `tools/check_native_responsive.cjs` (blog fixture plus "squeezed card" failure) |
+| Rich text section (P1-11), dismissible announcement bar (P1-1), automatic New badge (P1-2) | `rich-text.liquid`, `announcement-bar.liquid`, `product-badges.liquid`, `marketplace_native.py` (Product badges settings), `theme_validate.py` |
 | Testimonials, image with text and video sections (P1-11) | `shop-commerce/sections/testimonials.liquid`, `image-with-text.liquid`, `video.liquid`, `shop-commerce.css` |
 | Newsletter and FAQ sections (P1-11), product size guide (P3-4) | `shop-commerce/sections/newsletter.liquid`, `faq.liquid`, `main-product.liquid`, locale `newsletter.*` |
 | Complementary products section (P1-5), WhatsApp footer link (P2-3), JSON-LD logo (P3-10) | `complementary-products.liquid`, `product.json`, `shop-commerce.js`, `site-footer.liquid`, `head.liquid`, `check_storefront_seo.cjs` |
@@ -123,13 +124,13 @@ Peer evidence: 9 live Shopify stores (Ellementry, Chumbak, Nicobar, The Decor Ka
 ### P1-1 Announcement bar (9/9 peers). DONE in this session
 - **Where**: `tools/shop-commerce/sections/announcement-bar.liquid`, placed first in the header group by `setup_navigation()` in `tools/marketplace_native.py`.
 - **What it does**: up to 3 messages, each with an optional link. Messages show stacked on desktop and the first one on mobile. Colours follow the theme header tokens. The bar hides when no message has text.
-- **Next steps (optional)**: rotate messages every 5 s with pause on hover/focus and `prefers-reduced-motion` respected. Add a dismiss button that stores a `sessionStorage` flag.
+- **Dismiss DONE**: a section setting "Let shoppers dismiss the bar" (default on) shows a 32 px × button. Dismissal is stored in `sessionStorage`, keyed by an md5 of the message text, so a new message shows again. The region label now comes from the `announcement.*` locale. **Still optional**: rotating messages.
 
 ### P1-2 Product badges on cards and product page (8/9). DONE (sale and custom tag)
 - **Built**: `tools/shop-commerce/snippets/product-badges.liquid`, rendered in `CARD` (`marketplace_native.py`) and under the H1 in `tools/shop-commerce/sections/main-product.liquid`. Styles are at the end of `tools/shop-commerce/assets/shop-commerce.css`. Locale key `product.save_percent`.
   - "Save N%" shows when the product has a single price and `compare_at_price > price`.
   - Any tag `badge:<label>` (case-insensitive) shows as a badge.
-- **Still open**: a "New" badge (published within N days, needs a theme setting) and a variant-aware sale badge for products whose prices vary.
+- **New badge DONE**: Theme settings → Product badges → days (default 30, 0 turns it off), checked by `theme_validate.py`. **Still open**: a variant-aware sale badge for products whose prices vary.
 
 Original plan:
 - **Where**: `tools/marketplace_native.py` (`CARD` string → `snippets/card.liquid`), `tools/shop-commerce/sections/main-product.liquid`, CSS in `tools/marketplace.css`.
@@ -207,7 +208,7 @@ Original plan:
 ### P1-11 Homepage content sections (newsletter, FAQ, testimonials, image-with-text, video)
 - **Why**: the homepage has only 6 section types. Peers use FAQ (5/9), Instagram (9/9 link), newsletter (most, via app or theme).
 - **Build** (each a section in `tools/shop-commerce/sections/` with `presets` so it appears in "Add section"):
-  - **DONE** (available in "Add section", not placed by default): `newsletter.liquid` and `faq.liquid` (no FAQPage JSON-LD; Google limits FAQ rich results). Also **DONE**: `testimonials.liquid` (renders nothing until a real quote exists), `image-with-text.liquid` (image left or right, stacks ≤750 px), `video.liquid` (uploaded video, or YouTube via youtube-nocookie / Vimeo with dnt=1, lazy 16:9). Still open: a standalone rich-text section.
+  - **DONE** (available in "Add section", not placed by default): `newsletter.liquid` and `faq.liquid` (no FAQPage JSON-LD; Google limits FAQ rich results). Also **DONE**: `testimonials.liquid` (renders nothing until a real quote exists), `image-with-text.liquid` (image left or right, stacks ≤750 px), `video.liquid` (uploaded video, or YouTube via youtube-nocookie / Vimeo with dnt=1, lazy 16:9). `rich-text.liquid` **DONE** too (left or centre alignment, optional button).
   - `newsletter.liquid`: `{% form 'customer' %}` with `contact[tags]=newsletter`, email input, success and error states (`form.posted_successfully?`, `form.errors`). Consent text linking the privacy policy.
   - `faq.liquid`: blocks of question plus rich-text answer as `<details>`. Optional FAQPage JSON-LD (only when the answers are visible on the page).
   - `testimonials.liquid`: blocks with quote, name, city and an optional product link. **Use real customer quotes only.**
