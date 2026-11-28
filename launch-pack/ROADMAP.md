@@ -61,6 +61,7 @@ Rules that keep the build green:
 |---|---|
 | 13 undefined CSS tokens caused unreadable buttons (1.2–2.4:1), borderless fields and invisible focus | `tools/theme-source/assets/base.css`, `tools/shop-commerce/assets/shop-commerce.css`, `tools/marketplace_native.py` (`on_colour`), test `tools/tests/test_css_tokens.py` |
 | Exchange/Blockparty blog and card grid collapsed (0–19 px text) | `tools/shop-commerce/assets/shop-commerce.css` (stack tiles ≤1199 px), checker `tools/check_native_responsive.cjs` (blog fixture plus "squeezed card" failure) |
+| Block-based product page (P1-9) with Text, Collapsible tab and Trust points blocks | `shop-commerce/sections/main-product.liquid`, `templates/product.json`, `assets/theme.js`, `shop-commerce.css` |
 | Cart drawer (P1-3) | `cart-drawer.liquid`, `cart-free-shipping.liquid`, `theme-source/layout/theme.liquid`, `HEADER` in `marketplace_native.py`, locale `cart.*` |
 | Rich text section (P1-11), dismissible announcement bar (P1-1), automatic New badge (P1-2) | `rich-text.liquid`, `announcement-bar.liquid`, `product-badges.liquid`, `marketplace_native.py` (Product badges settings), `theme_validate.py` |
 | Testimonials, image with text and video sections (P1-11) | `shop-commerce/sections/testimonials.liquid`, `image-with-text.liquid`, `video.liquid`, `shop-commerce.css` |
@@ -191,7 +192,7 @@ Original plan:
 
 ### P1-7 Trust badges and payment icons (6/9). Footer icons DONE, trust block open
 - **Built**: `tools/shop-commerce/sections/site-footer.liquid` renders `shop.enabled_payment_types` with `payment_type_svg_tag` in the footer bottom row, with a visually hidden "Payment methods" label (`footer.payment_methods`). Footer setting **Show payment icons** (default on). CSS at the end of `shop-commerce.css`. Icons only appear once payment methods are enabled in Settings → Payments.
-- **Still open**: the product-page trust block (needs P1-9).
+- **Product trust block DONE** via P1-9 (Trust points block).
 
 Original plan:
 - **Where**: product page block (needs P1-9) and footer (`site-footer.liquid`).
@@ -205,7 +206,16 @@ Original plan:
 - **Build**: an `IntersectionObserver` on the main buy button. When it is out of view and the viewport is ≤ 750 px, show a fixed bottom bar with the title, price, selected variant and "Add to bag". The button submits the **same** product form (`form="{{ product_form_id }}"`), so the pending-variant lock still applies. Hide it when the buy form is visible or the item is sold out. Add `padding-bottom` to `body` so the footer isn't covered. Respect safe-area (`env(safe-area-inset-bottom)`).
 - **Done when**: no overlap with cookie or chat widgets (test with an app embed). The bar is never shown while a variant change is pending.
 
-### P1-9 Block-based product page (needed by P1-7, P2-1, P2-4)
+### P1-9 Block-based product page (needed by P1-7, P2-1, P2-4). DONE
+- **Built**: `tools/shop-commerce/sections/main-product.liquid` renders the product column from blocks.
+  - Core blocks, limit 1 each, with the original markup unchanged: `title`, `price`, `variant_picker`, `buy_buttons`, `shopping_tools`, `description`, `size_guide` (own page and label settings, with the section settings as default), `details`, `policies`.
+  - New blocks: `text`, `collapsible_tab` (rich text or a page), `trust` (3 points, the 3rd blank by default) and `@app`.
+  - `shop-commerce/templates/product.json` ships the old order plus Trust points after Buy buttons. Block IDs must be alphanumeric (`theme_validate.py`).
+  - With no blocks the section falls back to the old order.
+  - `theme.js` skips refresh areas absent from both the old and new markup, so removing Price or Details does not break variant changes.
+- **Unlocks**: P1-7 trust (DONE via the Trust points block), and app blocks for reviews (P2-1), pincode check (P2-4) and EMI (P2-7) can be placed anywhere in the column.
+
+Original plan:
 - **Why**: `main-product.liquid` only accepts `@app` blocks today, so merchants can't add or reorder trust, delivery, size-guide or text blocks.
 - **Build**: convert the right-hand info column to `{% for block in section.blocks %}{% case block.type %}…{% endcase %}{% endfor %}` with block types `title`, `price`, `variant_picker`, `quantity`, `buy_buttons`, `description`, `product_details` (metafields), `collapsible_tab` (heading plus rich text or page), `trust`, `text`, `share`, `@app`. Keep the existing order as the default `blocks`/`block_order` in `templates/product.json`. Keep the current JS hooks (`data-*` attributes) unchanged.
 - **Risk**: highest-effort item. Re-run `check_shopify_purchase.cjs` (pending-variant, selling plans, gift card) after the change.
