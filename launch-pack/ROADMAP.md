@@ -61,6 +61,7 @@ Rules that keep the build green:
 |---|---|
 | 13 undefined CSS tokens caused unreadable buttons (1.2–2.4:1), borderless fields and invisible focus | `tools/theme-source/assets/base.css`, `tools/shop-commerce/assets/shop-commerce.css`, `tools/marketplace_native.py` (`on_colour`), test `tools/tests/test_css_tokens.py` |
 | Exchange/Blockparty blog and card grid collapsed (0–19 px text) | `tools/shop-commerce/assets/shop-commerce.css` (stack tiles ≤1199 px), checker `tools/check_native_responsive.cjs` (blog fixture plus "squeezed card" failure) |
+| Header departments default to stocked categories (P0-6), unique quick-add IDs (P3-8), noindex on tagged collections (P3-9), footer social links (P1-11) | `marketplace_native.py`, `head.liquid`, card callers, `site-footer.liquid`, `theme_validate.py` |
 | Footer payment icons (see P1-7) | `tools/shop-commerce/sections/site-footer.liquid`, `shop-commerce.css`, `locales/en.default.json` |
 | Product badges: sale % and `badge:` tags (see P1-2) | `tools/shop-commerce/snippets/product-badges.liquid`, `marketplace_native.py` (`CARD`), `main-product.liquid`, `shop-commerce.css`, `locales/en.default.json` |
 | Product image alt-text fallback (see P3-7) | `tools/theme-source/snippets/product-media.liquid`, `tools/shop-commerce/snippets/commerce-gallery.liquid` |
@@ -95,7 +96,10 @@ Rules that keep the build green:
 - Entity and premises, GST plus HSN codes (with a CA), Legal Metrology packer registration, grievance officer, the 1 Jan 2027 e-commerce amendment, DPDP data map, trademark search for **Solidmint** (the docs still mention "FORM & FIELD"), BIS for toys, EPR.
 - **Build**: none in code. Track each in `operations/sku-release-register.csv` before activating a SKU.
 
-### P0-6 Header departments that lead nowhere
+### P0-6 Header departments that lead nowhere. DONE (header defaults)
+- **Built**: `setup_navigation(folder, table)` in `tools/marketplace_native.py` only adds department blocks for categories the 37 drafts stock (7 of 14). Merchants can add the rest back in the editor. **Still open**: the homepage lead and offline previews still list all 14 (`check_marketplaces.cjs` asserts 14). Change both together when the catalogue grows.
+
+Original note:
 - **Why**: 7 of the 14 default departments (cosplay-props, portraits, business-displays, scale-hobby, education-exhibits, fashion-events, professional-mockups) open an empty tag search.
 - **Build**: in `tools/marketplace_native.py`, `setup_navigation()`, either drop those blocks from the defaults or set `destination: "/pages/custom-orders"` for them. Better: render the block only when `collections[handle].products_count > 0` or a destination is set (`snippets/shop-department-links.liquid`).
 - **Done when**: no default header link returns 0 results.
@@ -194,7 +198,7 @@ Original plan:
   - `faq.liquid`: blocks of question plus rich-text answer as `<details>`. Optional FAQPage JSON-LD (only when the answers are visible on the page).
   - `testimonials.liquid`: blocks with quote, name, city and an optional product link. **Use real customer quotes only.**
   - `image-with-text.liquid`, `rich-text.liquid`, `video.liquid` (`video` setting plus `video_tag`, or `external_video_url` with lazy iframe).
-- **Also**: footer social links. Add `settings_schema.json` "Social" settings (instagram, facebook, youtube, pinterest, x, whatsapp URL) in `build_native()` and render the icons in `site-footer.liquid`.
+- **Also**: footer social links. **DONE**: Theme settings → Social media (Instagram, Facebook, YouTube, Pinterest, X, LinkedIn URLs) render as footer text links (`site-footer.liquid`). The `theme_validate.py` schema check covers the new group. Add `settings_schema.json` "Social" settings (instagram, facebook, youtube, pinterest, x, whatsapp URL) in `build_native()` and render the icons in `site-footer.liquid`.
 
 ---
 
@@ -229,8 +233,8 @@ Rule for every app: install on the **draft** theme first, re-run the test order 
 | P3-5 | Product video and 3D | Few peers; we already support `model_viewer` | Upload MP4 and GLB as product media. The theme already renders them |
 | P3-6 | Translate hard-coded strings | Audit finding | `CARD`, `HEADER`, `BUYER_TOOLS` strings in `marketplace_native.py`; `DIALOG` in `marketplace_preview.py`; `marketplace.js` (lines ~75–111, 145, 273); `shop-commerce/sections/main-article.liquid`, `main-blog.liquid`, `announcement-bar.liquid` (aria-label) → `tools/shop-commerce/locales/en.default.json` |
 | P3-7 | Alt-text fallback on the main product image. **DONE** | Audit finding L1 | `tools/theme-source/snippets/product-media.liquid` uses `media.alt`, falling back to `fallback_alt`, which `tools/shop-commerce/snippets/commerce-gallery.liquid` passes as `product.title` |
-| P3-8 | Quick-add form ID collision | Audit finding L2 (unverified live) | `card.liquid`: pass `section_id: section.id` into `render 'card'` from each caller and use it, instead of reading `section` inside the snippet |
-| P3-9 | Noindex tagged collection URLs | Audit finding L4 | `snippets/head.liquid`: add `current_tags != blank` to the noindex conditions |
+| P3-8 | Quick-add form ID collision. **DONE** | Audit finding L2 (unverified live) | `card.liquid`: pass `section_id: section.id` into `render 'card'` from each caller and use it, instead of reading `section` inside the snippet |
+| P3-9 | Noindex tagged collection URLs. **DONE** | Audit finding L4 | `snippets/head.liquid`: add `current_tags != blank` to the noindex conditions |
 | P3-10 | Organisation structured data | Audit finding L5 | `head.liquid`: add `logo`, `contactPoint` (once support details exist) and a trailing slash on `url` |
 | P3-11 | Info-page H1 overlaps the link at 1440 px (previews only) | Audit finding | Preview CSS: raise the H1 line-height or add margin |
 | P3-12 | Stale doc | `validation/marketplaces/shopify-package-audit.json` said 2.3.0/77 files | Regenerated by the build. Check after the next release |
