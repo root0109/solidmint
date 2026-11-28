@@ -61,6 +61,7 @@ Rules that keep the build green:
 |---|---|
 | 13 undefined CSS tokens caused unreadable buttons (1.2–2.4:1), borderless fields and invisible focus | `tools/theme-source/assets/base.css`, `tools/shop-commerce/assets/shop-commerce.css`, `tools/marketplace_native.py` (`on_colour`), test `tools/tests/test_css_tokens.py` |
 | Exchange/Blockparty blog and card grid collapsed (0–19 px text) | `tools/shop-commerce/assets/shop-commerce.css` (stack tiles ≤1199 px), checker `tools/check_native_responsive.cjs` (blog fixture plus "squeezed card" failure) |
+| Cart free-delivery bar (P1-4), cart gift message (P1-10), JSON-LD sameAs from social links (P3-10) | `shop-commerce/sections/main-cart.liquid`, `theme-source/snippets/head.liquid`, `shop-commerce.css`, locale |
 | Header departments default to stocked categories (P0-6), unique quick-add IDs (P3-8), noindex on tagged collections (P3-9), footer social links (P1-11) | `marketplace_native.py`, `head.liquid`, card callers, `site-footer.liquid`, `theme_validate.py` |
 | Footer payment icons (see P1-7) | `tools/shop-commerce/sections/site-footer.liquid`, `shop-commerce.css`, `locales/en.default.json` |
 | Product badges: sale % and `badge:` tags (see P1-2) | `tools/shop-commerce/snippets/product-badges.liquid`, `marketplace_native.py` (`CARD`), `main-product.liquid`, `shop-commerce.css`, `locales/en.default.json` |
@@ -149,7 +150,10 @@ Original plan:
 - **Docs**: [Cart AJAX API](https://shopify.dev/docs/api/ajax/reference/cart), [Section Rendering API](https://shopify.dev/docs/api/ajax/section-rendering)
 - **Done when**: add → drawer opens with the right line. Quantity and remove update the totals. Works at 320 px. No JS → falls back to the cart page.
 
-### P1-4 Free-shipping progress bar (4–6/9)
+### P1-4 Free-shipping progress bar (4–6/9). DONE on the cart page
+- **Built**: `tools/shop-commerce/sections/main-cart.liquid` section setting **Free delivery threshold** (store currency, 0 hides it). Shows "Add ₹X more for free delivery" or "qualifies", with a `<progress>` bar. Locale keys `cart.free_shipping_*`. **Still open**: show it in the cart drawer once P1-3 exists, and convert the threshold for other market currencies.
+
+Original plan:
 - **Where**: inside the cart drawer and `main-cart.liquid`.
 - **Build**: a theme setting `free_shipping_threshold` (number, rupees). Liquid:
   `{% assign threshold = settings.free_shipping_threshold | times: 100 %}` (cents), `remaining = threshold | minus: cart.total_price`. Show "Add {{ remaining | money }} for free delivery" or "You've unlocked free delivery". Use a `<progress>` element with a label. Hide when the threshold is 0.
@@ -187,7 +191,10 @@ Original plan:
 - **Build**: convert the right-hand info column to `{% for block in section.blocks %}{% case block.type %}…{% endcase %}{% endfor %}` with block types `title`, `price`, `variant_picker`, `quantity`, `buy_buttons`, `description`, `product_details` (metafields), `collapsible_tab` (heading plus rich text or page), `trust`, `text`, `share`, `@app`. Keep the existing order as the default `blocks`/`block_order` in `templates/product.json`. Keep the current JS hooks (`data-*` attributes) unchanged.
 - **Risk**: highest-effort item. Re-run `check_shopify_purchase.cjs` (pending-variant, selling plans, gift card) after the change.
 
-### P1-10 Cart discount code and gift wrap (5/9, 4/9)
+### P1-10 Cart discount code and gift wrap (5/9, 4/9). Gift message DONE
+- **Built**: cart section setting **Allow a gift message** (off by default) adds `attributes[Gift message]` (max 200 characters). Accelerated checkout hides until it is saved, like the order note. **Still open**: the discount code field and the gift-wrap product checkbox.
+
+Original plan:
 - **Discount**: Shopify supports `discount` on checkout via `/discount/CODE` or the cart `discount` param. Add an input that, on submit, applies `fetch(routes.cart_update_url + '.js', {method:'POST', body: JSON.stringify({discount: code})})` and re-renders. Show the applied codes (`cart.cart_level_discount_applications`). Otherwise leave it to checkout.
 - **Gift wrap**: a product "Gift wrap" (price set by the owner, hidden from search with `seo.hidden` metafield = 1). A cart checkbox adds or removes it. Plus a cart attribute `attributes[Gift message]` (textarea). Escape it on output.
 
@@ -235,7 +242,7 @@ Rule for every app: install on the **draft** theme first, re-run the test order 
 | P3-7 | Alt-text fallback on the main product image. **DONE** | Audit finding L1 | `tools/theme-source/snippets/product-media.liquid` uses `media.alt`, falling back to `fallback_alt`, which `tools/shop-commerce/snippets/commerce-gallery.liquid` passes as `product.title` |
 | P3-8 | Quick-add form ID collision. **DONE** | Audit finding L2 (unverified live) | `card.liquid`: pass `section_id: section.id` into `render 'card'` from each caller and use it, instead of reading `section` inside the snippet |
 | P3-9 | Noindex tagged collection URLs. **DONE** | Audit finding L4 | `snippets/head.liquid`: add `current_tags != blank` to the noindex conditions |
-| P3-10 | Organisation structured data | Audit finding L5 | `head.liquid`: add `logo`, `contactPoint` (once support details exist) and a trailing slash on `url` |
+| P3-10 | Organisation structured data. **sameAs DONE** (social URLs); logo and contactPoint still open | Audit finding L5 | `head.liquid`: add `logo`, `contactPoint` (once support details exist) and a trailing slash on `url` |
 | P3-11 | Info-page H1 overlaps the link at 1440 px (previews only) | Audit finding | Preview CSS: raise the H1 line-height or add margin |
 | P3-12 | Stale doc | `validation/marketplaces/shopify-package-audit.json` said 2.3.0/77 files | Regenerated by the build. Check after the next release |
 | P3-13 | "Saved" list cap of 50 is undocumented, and `read()` can return stale data | Audit finding | `marketplace.js:29-38, 271`. Re-read storage on `storage` events |
