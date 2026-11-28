@@ -61,6 +61,7 @@ Rules that keep the build green:
 |---|---|
 | 13 undefined CSS tokens caused unreadable buttons (1.2–2.4:1), borderless fields and invisible focus | `tools/theme-source/assets/base.css`, `tools/shop-commerce/assets/shop-commerce.css`, `tools/marketplace_native.py` (`on_colour`), test `tools/tests/test_css_tokens.py` |
 | Exchange/Blockparty blog and card grid collapsed (0–19 px text) | `tools/shop-commerce/assets/shop-commerce.css` (stack tiles ≤1199 px), checker `tools/check_native_responsive.cjs` (blog fixture plus "squeezed card" failure) |
+| Cart drawer (P1-3) | `cart-drawer.liquid`, `cart-free-shipping.liquid`, `theme-source/layout/theme.liquid`, `HEADER` in `marketplace_native.py`, locale `cart.*` |
 | Rich text section (P1-11), dismissible announcement bar (P1-1), automatic New badge (P1-2) | `rich-text.liquid`, `announcement-bar.liquid`, `product-badges.liquid`, `marketplace_native.py` (Product badges settings), `theme_validate.py` |
 | Testimonials, image with text and video sections (P1-11) | `shop-commerce/sections/testimonials.liquid`, `image-with-text.liquid`, `video.liquid`, `shop-commerce.css` |
 | Newsletter and FAQ sections (P1-11), product size guide (P3-4) | `shop-commerce/sections/newsletter.liquid`, `faq.liquid`, `main-product.liquid`, locale `newsletter.*` |
@@ -142,7 +143,18 @@ Original plan:
   - Render it on card media (absolutely positioned top-left) and next to the price on the product page. Use text, not colour only. Badge text needs ≥4.5:1 contrast (use `--accent`/`--on-accent`).
 - **Done when**: the badge shows for compare-at, sold-out and tagged products in fixtures. Add a fixture case to `check_native_responsive.cjs`.
 
-### P1-3 Cart drawer (7/9)
+### P1-3 Cart drawer (7/9). DONE
+- **Built**: `tools/shop-commerce/sections/cart-drawer.liquid` (static section in `theme-source/layout/theme.liquid`, settings: on/off and its own free-delivery threshold). It is a native `<dialog>` (focus trap, Esc, focus returns to the trigger).
+  - Add-to-bag forms post to `/cart/add.js` with `sections=cart-drawer`.
+  - Remove uses `/cart/change.js`.
+  - The header bag link (`data-cart-drawer-open` in `HEADER`) opens it.
+  - The submit listener sits on `window` and checks `[data-product-section][aria-busy]`, so the pending-variant lock in `theme.js` always wins.
+  - Errors (e.g. stock limits) show as `role="alert"` in the form.
+  - With no JS, or the drawer off, the native `/cart` flow is unchanged.
+  - The free-delivery bar is the shared snippet `cart-free-shipping.liquid`.
+- **Still open**: quantity steppers in the drawer (edit on the cart page for now), and a cart upsell inside the drawer.
+
+Original plan:
 - **Where**: new `tools/shop-commerce/sections/cart-drawer.liquid` (or a snippet rendered in `layout/theme.liquid`), JS in `tools/shop-commerce/assets/theme.js`.
 - **Build**:
   1. Markup: a `<dialog>` or `aside[role=dialog][aria-modal=true]` containing cart lines, quantity, remove, subtotal, the note link and a checkout button (`<form action="{{ routes.cart_url }}" method="post">` with `name="checkout"`).

@@ -597,14 +597,14 @@
     "official_cli_version": "5.1.0",
     "release_evidence": "validation/marketplaces/release-evidence.json",
     "checked_source_digests": {
-      "bazaar": "75b9e0c29bd5e2398d851ec88918c494e0824545f2be7b1217dc72bfb03d3707",
-      "market": "8e35deca441317a166ea86bb6de2ee6c0f39e1cc909891ba8ab00daa366a2bfb",
-      "atlas": "261f5a49f51a2396c5e0fce23d3b306fc00efd3b74625ea02bf997cf95e0ce29",
-      "gridline": "c931d0f8224961f4d921b31d3934276e0ffa6dbd81c567df2c975aa108df9ff0",
-      "exchange": "03283ed66ab7647f9ae2bf59b7ee54da57652b0e4e719ef67eb327a37e5b0a63",
-      "blockparty": "071eb8976d16d4f61f7ff9e59357cea34812575f812090c8960fdf256304a51a",
-      "gather": "f3d3c73389751da9df33318c99c68e252be06709eba915a9496ef43bc36b549b",
-      "switchyard": "48a6f19fb41ffffa45afbcf21b7af001dc68308d9701669a88ff307b2c6e2e98"
+      "bazaar": "544a3bce0a9bdc7d92ce69407468a57fb30c16422ac8c1875dd97bc0c496ea70",
+      "market": "24725fe1bbe1da66ec74970af47610f88497103d3af884d01b5c5da037bcafd3",
+      "atlas": "dc11dbfe6f915f90a2be8943c6e0d9d83231d025213b2b797c65a2f41e0aff04",
+      "gridline": "eb479e705152bf0cc0b173e4571846992bc568f0dec5a3a4203a4d0b0581f75d",
+      "exchange": "b7d45148ee3ce45da49ed496d553c9be2d4ce1f12a73b6cca5464cdae300975c",
+      "blockparty": "6b8e1af401d93d4e468f723664154ab35a8b3ffabdb0dd19468a438fac01bd1d",
+      "gather": "dffbabb17d9a19a1d44688f90104398fd2f909851c2abca6aa7f56806bff49b5",
+      "switchyard": "b0726ec2a1531aca598177e4102631301a6b24993d390e1304d2a4ecf3931dea"
     },
     "store_connected": false
   }
