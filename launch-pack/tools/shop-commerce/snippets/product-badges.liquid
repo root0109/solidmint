@@ -1,0 +1,37 @@
+{%- comment -%}
+  Product badges for cards and the product page.
+  - Sale: shown when every variant shares one price and compare_at_price is higher.
+  - Custom: any product tag starting with "badge:" (for example "badge:Bestseller").
+  Usage: {% render 'product-badges', product: product %}
+{%- endcomment -%}
+{%- liquid
+  assign sale_percent = 0
+  if product.price_varies == false and product.compare_at_price > product.price
+    assign saving = product.compare_at_price | minus: product.price | times: 100.0
+    assign sale_percent = saving | divided_by: product.compare_at_price | round
+  endif
+  assign has_badge = false
+  if sale_percent > 0
+    assign has_badge = true
+  endif
+  for tag in product.tags
+    assign prefix = tag | slice: 0, 6 | downcase
+    if prefix == 'badge:'
+      assign has_badge = true
+    endif
+  endfor
+-%}
+{%- if has_badge -%}
+  <ul class="product-badges">
+    {%- if sale_percent > 0 -%}
+      <li class="product-badge product-badge--sale">{{ 'product.save_percent' | t: percent: sale_percent }}</li>
+    {%- endif -%}
+    {%- for tag in product.tags -%}
+      {%- assign prefix = tag | slice: 0, 6 | downcase -%}
+      {%- if prefix == 'badge:' -%}
+        {%- assign label = tag | slice: 6, 40 | strip -%}
+        {%- if label != blank -%}<li class="product-badge">{{ label | escape }}</li>{%- endif -%}
+      {%- endif -%}
+    {%- endfor -%}
+  </ul>
+{%- endif -%}

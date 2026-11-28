@@ -29,6 +29,7 @@
   <div class="product-copy">
     {% if product.type != blank %}<p class="eyebrow">{{ product.type | escape }}</p>{% endif %}
     <h1>{{ product.title | escape }}</h1>
+    {% render 'product-badges', product: product %}
     {% if rating.rating != blank and rating_count > 0 %}
       <p class="commerce-rating"><span aria-hidden="true">★</span> {{ rating.rating }} / {{ rating.scale_max }} · {{ 'commerce.reviews' | t: count: rating_count }}</p>
     {% endif %}

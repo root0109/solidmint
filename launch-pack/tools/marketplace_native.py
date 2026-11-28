@@ -132,6 +132,7 @@ CARD = """
       {{ card_image | image_url: width: 720 | image_tag: widths: '240,360,540,720', sizes: '(max-width: 560px) 47vw, (max-width: 830px) 31vw, 23vw', alt: card_alt, loading: 'lazy' }}
   </a>{% endif %}
   <div class="shop-tile-copy">
+    {% render 'product-badges', product: item %}
     {% if item.type != blank %}<p>{{ item.type | escape }}</p>{% endif %}
     {% if heading_level == 2 %}
       <h2 class="shop-card-title"><a href="{{ item.url }}">{{ item.title | escape }}</a></h2>
