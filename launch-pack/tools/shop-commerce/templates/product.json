@@ -5,12 +5,12 @@
       "blocks": {
         "title": {"type": "title", "settings": {}},
         "price": {"type": "price", "settings": {}},
-        "variantpicker": {"type": "variantpicker", "settings": {}},
-        "buybuttons": {"type": "buybuttons", "settings": {}},
+        "variantpicker": {"type": "variant_picker", "settings": {}},
+        "buybuttons": {"type": "buy_buttons", "settings": {}},
         "trust": {"type": "trust", "settings": {}},
-        "shoppingtools": {"type": "shoppingtools", "settings": {}},
+        "shoppingtools": {"type": "shopping_tools", "settings": {}},
         "description": {"type": "description", "settings": {}},
-        "sizeguide": {"type": "sizeguide", "settings": {}},
+        "sizeguide": {"type": "size_guide", "settings": {}},
         "details": {"type": "details", "settings": {}},
         "policies": {"type": "policies", "settings": {}}
       },
