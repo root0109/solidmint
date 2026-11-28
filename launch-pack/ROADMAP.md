@@ -61,6 +61,7 @@ Rules that keep the build green:
 |---|---|
 | 13 undefined CSS tokens caused unreadable buttons (1.2–2.4:1), borderless fields and invisible focus | `tools/theme-source/assets/base.css`, `tools/shop-commerce/assets/shop-commerce.css`, `tools/marketplace_native.py` (`on_colour`), test `tools/tests/test_css_tokens.py` |
 | Exchange/Blockparty blog and card grid collapsed (0–19 px text) | `tools/shop-commerce/assets/shop-commerce.css` (stack tiles ≤1199 px), checker `tools/check_native_responsive.cjs` (blog fixture plus "squeezed card" failure) |
+| Footer payment icons (see P1-7) | `tools/shop-commerce/sections/site-footer.liquid`, `shop-commerce.css`, `locales/en.default.json` |
 | Product badges: sale % and `badge:` tags (see P1-2) | `tools/shop-commerce/snippets/product-badges.liquid`, `marketplace_native.py` (`CARD`), `main-product.liquid`, `shop-commerce.css`, `locales/en.default.json` |
 | Product image alt-text fallback (see P3-7) | `tools/theme-source/snippets/product-media.liquid`, `tools/shop-commerce/snippets/commerce-gallery.liquid` |
 | Announcement bar section (see P1-1) | `tools/shop-commerce/sections/announcement-bar.liquid`, `tools/marketplace_native.py` (header group) |
@@ -161,7 +162,11 @@ Original plan:
 - **Build**: a header setting `main_menu` (`link_list`, default `main-menu`). Render up to 3 levels: `link.links` → `childlink.links`. Desktop: a `<details>` per top-level item with a multi-column panel and an optional featured image (per-link `link.object.featured_image` when the link points to a collection). Mobile: an accordion inside the existing departments drawer. Keep keyboard support (`Esc` closes, as the `data-close-on-escape` pattern already does).
 - **Done when**: a 3-level test menu renders and works by keyboard and touch. No overflow at 320 px.
 
-### P1-7 Trust badges and payment icons (6/9)
+### P1-7 Trust badges and payment icons (6/9). Footer icons DONE, trust block open
+- **Built**: `tools/shop-commerce/sections/site-footer.liquid` renders `shop.enabled_payment_types` with `payment_type_svg_tag` in the footer bottom row, with a visually hidden "Payment methods" label (`footer.payment_methods`). Footer setting **Show payment icons** (default on). CSS at the end of `shop-commerce.css`. Icons only appear once payment methods are enabled in Settings → Payments.
+- **Still open**: the product-page trust block (needs P1-9).
+
+Original plan:
 - **Where**: product page block (needs P1-9) and footer (`site-footer.liquid`).
 - **Build**:
   - **Footer**: `{% for type in shop.enabled_payment_types %}{{ type | payment_type_svg_tag: class: 'payment-icon' }}{% endfor %}`.
