@@ -90,6 +90,35 @@ HEADER = """
       <summary>Departments</summary>
       <ul>{% render 'shop-department-links', entries: section.blocks %}</ul>
     </details>
+    {%- if section.settings.main_menu != blank -%}
+      {%- for link in section.settings.main_menu.links -%}
+        {%- if link.links.size > 0 -%}
+          {%- assign menu_title = link.title | escape -%}
+          <details class="shop-mega" data-shop-mega data-close-on-escape>
+            <summary>{{ menu_title }}</summary>
+            <div class="shop-mega__panel">
+              <a class="shop-mega__all" href="{{ link.url }}">{{ 'navigation.view_menu' | t: title: menu_title }}</a>
+              <div class="shop-mega__columns">
+                {%- for child in link.links -%}
+                  <div class="shop-mega__column">
+                    <a class="shop-mega__heading" href="{{ child.url }}"{% if child.current %} aria-current="page"{% endif %}>{{ child.title | escape }}</a>
+                    {%- if child.links.size > 0 -%}
+                      <ul>
+                        {%- for grandchild in child.links -%}
+                          <li><a href="{{ grandchild.url }}"{% if grandchild.current %} aria-current="page"{% endif %}>{{ grandchild.title | escape }}</a></li>
+                        {%- endfor -%}
+                      </ul>
+                    {%- endif -%}
+                  </div>
+                {%- endfor -%}
+              </div>
+            </div>
+          </details>
+        {%- else -%}
+          <a href="{{ link.url }}"{% if link.current %} aria-current="page"{% endif %}>{{ link.title | escape }}</a>
+        {%- endif -%}
+      {%- endfor -%}
+    {%- endif -%}
     <a href="{{ routes.all_products_collection_url }}">Shop all</a>
     <button class="shop-nav-button" type="button" data-shop-open="recent">Recently viewed</button>
     {% if shop.shipping_policy.url != blank %}<a href="{{ shop.shipping_policy.url }}">Delivery</a>{% endif %}
@@ -174,7 +203,8 @@ def header_settings():
 def setup_navigation(folder, table):
     section(folder / "sections/site-header.liquid", HEADER, {
         "name": "Marketplace header", "max_blocks": 14, "blocks": header_settings(),
-        "settings": [field("link_list", "customer_account_menu", "Customer account menu", "customer-account-main-menu")],
+        "settings": [field("link_list", "customer_account_menu", "Customer account menu", "customer-account-main-menu"),
+                     field("link_list", "main_menu", "Main menu", info="Optional. Top-level links appear in the navigation bar. Links with child links open a panel with up to three levels.")],
     })
     write(folder / "snippets/shop-department-links.liquid", DEPARTMENT_LINKS)
     # Only default to departments that the draft catalogue actually stocks, so no header

@@ -79,6 +79,19 @@ document.addEventListener('submit', (event) => {
   if (event.target.closest('[data-product-section][aria-busy="true"]')) event.preventDefault();
 });
 
+// Navigation panels: keep one open at a time and close on outside clicks.
+const navPanels = 'details[data-shop-mega], details.shop-departments';
+document.addEventListener('toggle', (event) => {
+  const panel = event.target;
+  if (!(panel instanceof HTMLDetailsElement) || !panel.open || !panel.matches(navPanels)) return;
+  document.querySelectorAll(`${navPanels}[open]`).forEach((other) => { if (other !== panel) other.open = false; });
+}, true);
+document.addEventListener('click', (event) => {
+  document.querySelectorAll('details[data-shop-mega][open]').forEach((panel) => {
+    if (!panel.contains(event.target)) panel.open = false;
+  });
+});
+
 document.addEventListener('change', async (event) => {
   if (event.target.matches('select[name="selling_plan"]')) {
     const section = event.target.closest('[data-product-section]');

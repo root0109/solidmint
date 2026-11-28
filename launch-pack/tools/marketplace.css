@@ -268,3 +268,12 @@ body{background:var(--shop-bg);color:var(--shop-ink);font-family:Inter,"Segoe UI
 .shop-dialog-list li.shop-list-text{grid-template-columns:minmax(0,1fr) auto}
 .shop-cart-draft li.shop-list-text{grid-template-columns:minmax(0,1fr) auto auto}
 [data-shop-demo] .shop-tile>.shop-tile-copy:only-child,.shop-tile>.shop-tile-copy:only-child{grid-column:1/-1}
+
+.shop-mega{position:static;z-index:4}
+.shop-mega summary{cursor:pointer;font-weight:700}
+.shop-mega__panel{position:absolute;left:0;right:0;top:100%;z-index:6;padding:1rem;background:white;color:var(--shop-ink);border:1px solid var(--shop-line);box-shadow:0 10px 30px #0004;border-radius:.4rem;max-height:70dvh;overflow:auto}
+.shop-mega__columns{display:grid;grid-template-columns:repeat(auto-fill,minmax(11rem,1fr));gap:.9rem 1.5rem;margin-top:.6rem}
+.shop-nav .shop-mega .shop-mega__panel a{display:inline-block;color:var(--shop-ink);white-space:normal;padding:.35rem 0;font-size:.94rem}
+.shop-nav .shop-mega .shop-mega__panel .shop-mega__heading{font-weight:750}
+.shop-nav .shop-mega .shop-mega__panel .shop-mega__all{font-weight:700;text-decoration:underline}
+.shop-mega__panel ul{list-style:none;margin:.15rem 0 0;padding:0}
