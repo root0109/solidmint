@@ -167,15 +167,20 @@ def header_settings():
     return [{"name": "Department", "type": "department", "settings": settings}]
 
 
-def setup_navigation(folder):
+def setup_navigation(folder, table):
     section(folder / "sections/site-header.liquid", HEADER, {
         "name": "Marketplace header", "max_blocks": 14, "blocks": header_settings(),
         "settings": [field("link_list", "customer_account_menu", "Customer account menu", "customer-account-main-menu")],
     })
     write(folder / "snippets/shop-department-links.liquid", DEPARTMENT_LINKS)
+    # Only default to departments that the draft catalogue actually stocks, so no header
+    # link opens an empty search. Merchants can add the others back in the theme editor.
+    stocked = {row["category"] for row in table}
+    if any(category.endswith("-devotional") for category in stocked):
+        stocked.add("devotional")
     blocks = {key.replace("-", ""): {
         "type": "department", "settings": {"title": name, "handle": key}
-    } for key, name in DEPARTMENTS.items()}
+    } for key, name in DEPARTMENTS.items() if key in stocked}
     dump(folder / "sections/header-group.json", {
         "name": "Header", "type": "header",
         "sections": {
@@ -364,7 +369,7 @@ def build_native(slug, table):
                                         field("image_picker", "logo", "Store logo"), field("image_picker", "favicon", "Favicon")]},
     ])
     dump(stage / "config/settings_data.json", {"current": {}, "presets": {"Default": {}}})
-    setup_navigation(stage)
+    setup_navigation(stage, table)
     write(stage / "snippets/shop-icon.liquid", liquid_icons())
     home_contents(stage, slug, spec, table)
     write(stage / "snippets/buyer-tools.liquid", BUYER_TOOLS)
