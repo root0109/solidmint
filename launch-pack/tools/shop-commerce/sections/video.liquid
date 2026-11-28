@@ -1,0 +1,31 @@
+{%- assign video_title = section.settings.heading | default: shop.name -%}
+{%- if section.settings.video != blank or section.settings.video_url != blank -%}
+<section class="frame page-space video-section">
+  {% if section.settings.heading != blank %}<h2>{{ section.settings.heading | escape }}</h2>{% endif %}
+  <div class="video-section__frame">
+    {% if section.settings.video != blank %}
+      {{ section.settings.video | video_tag: controls: true, preload: 'metadata', playsinline: true, image_size: '1600x' }}
+    {% elsif section.settings.video_url.type == 'youtube' %}
+      <iframe src="https://www.youtube-nocookie.com/embed/{{ section.settings.video_url.id | escape }}" title="{{ video_title | escape }}" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+    {% elsif section.settings.video_url.type == 'vimeo' %}
+      <iframe src="https://player.vimeo.com/video/{{ section.settings.video_url.id | escape }}?dnt=1" title="{{ video_title | escape }}" loading="lazy" allow="picture-in-picture" allowfullscreen></iframe>
+    {% endif %}
+  </div>
+  {% if section.settings.caption != blank %}<p class="video-section__caption">{{ section.settings.caption | escape }}</p>{% endif %}
+</section>
+{%- elsif request.design_mode -%}
+<section class="frame page-space"><p class="editor-hint">Upload a video or paste a YouTube or Vimeo link.</p></section>
+{%- endif -%}
+{% schema %}
+{
+  "name":"Video",
+  "settings":[
+    {"type":"text","id":"heading","label":"Heading"},
+    {"type":"video","id":"video","label":"Uploaded video"},
+    {"type":"video_url","id":"video_url","label":"Or YouTube / Vimeo link","accept":["youtube","vimeo"]},
+    {"type":"text","id":"caption","label":"Caption"}
+  ],
+  "presets":[{"name":"Video"}],
+  "enabled_on":{"templates":["index","page","product","collection"]}
+}
+{% endschema %}

@@ -1,0 +1,44 @@
+{%- comment -%}
+  Customer testimonials. Use real, attributable customer words only; never invent reviews.
+{%- endcomment -%}
+{%- if section.blocks.size > 0 -%}
+<section class="frame page-space testimonials-section">
+  {% if section.settings.heading != blank %}<h2>{{ section.settings.heading | escape }}</h2>{% endif %}
+  <div class="testimonials-grid">
+    {% for block in section.blocks %}
+      {% if block.settings.quote != blank %}
+        <figure class="testimonial" {{ block.shopify_attributes }}>
+          <blockquote><p>{{ block.settings.quote | escape | newline_to_br }}</p></blockquote>
+          <figcaption>
+            {% if block.settings.name != blank %}<strong>{{ block.settings.name | escape }}</strong>{% endif %}
+            {% if block.settings.location != blank %}<span>{{ block.settings.location | escape }}</span>{% endif %}
+            {% if block.settings.product != blank %}<a href="{{ block.settings.product.url }}">{{ block.settings.product.title | escape }}</a>{% endif %}
+          </figcaption>
+        </figure>
+      {% endif %}
+    {% endfor %}
+  </div>
+</section>
+{%- elsif request.design_mode -%}
+<section class="frame page-space"><p class="editor-hint">Add a testimonial block with a real customer quote.</p></section>
+{%- endif -%}
+{% schema %}
+{
+  "name":"Testimonials",
+  "settings":[
+    {"type":"text","id":"heading","label":"Heading","default":"What customers say"},
+    {"type":"paragraph","content":"Only publish genuine customer words with their permission."}
+  ],
+  "max_blocks":12,
+  "blocks":[
+    {"type":"testimonial","name":"Testimonial","settings":[
+      {"type":"textarea","id":"quote","label":"Quote"},
+      {"type":"text","id":"name","label":"Customer name"},
+      {"type":"text","id":"location","label":"City"},
+      {"type":"product","id":"product","label":"Product (optional)"}
+    ]}
+  ],
+  "presets":[{"name":"Testimonials"}],
+  "enabled_on":{"templates":["index","page","product","collection"]}
+}
+{% endschema %}
