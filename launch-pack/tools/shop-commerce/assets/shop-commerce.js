@@ -151,7 +151,7 @@
       url.searchParams.set('section_id', this.dataset.section);
       url.searchParams.set('product_id', this.dataset.product);
       url.searchParams.set('limit', this.dataset.limit);
-      url.searchParams.set('intent', 'related');
+      url.searchParams.set('intent', this.dataset.intent === 'complementary' ? 'complementary' : 'related');
       const request = new AbortController();
       this.request = request;
       try {

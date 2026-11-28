@@ -12,6 +12,7 @@
           {% if settings.social_pinterest != blank %}<li><a href="{{ settings.social_pinterest }}" rel="me noopener">Pinterest</a></li>{% endif %}
           {% if settings.social_x != blank %}<li><a href="{{ settings.social_x }}" rel="me noopener">X</a></li>{% endif %}
           {% if settings.social_linkedin != blank %}<li><a href="{{ settings.social_linkedin }}" rel="me noopener">LinkedIn</a></li>{% endif %}
+          {% if settings.social_whatsapp != blank %}<li><a href="{{ settings.social_whatsapp }}" rel="noopener">{{ 'footer.whatsapp' | t }}</a></li>{% endif %}
         {% endcapture %}
         {% if social_links != blank %}
           <ul class="footer-social" aria-label="{{ 'footer.social' | t }}">{{ social_links }}</ul>

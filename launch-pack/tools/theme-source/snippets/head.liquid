@@ -50,6 +50,14 @@
           "name": {{ website_name | json }},
           "url": {{ shop.url | json }}{% if settings.company_name != blank %},
           "legalName": {{ settings.company_name | strip_html | json }}{% endif %}
+          {%- assign store_logo = '' -%}
+          {%- if settings.logo != blank -%}
+            {%- assign store_logo = settings.logo | image_url: width: 600 | prepend: 'https:' -%}
+          {%- elsif settings.use_solidmint_mark -%}
+            {%- assign store_logo = 'solidmint-mark.svg' | asset_url | prepend: 'https:' -%}
+          {%- endif -%}
+          {%- if store_logo != blank -%},
+          "logo": {{ store_logo | json }}{%- endif -%}
           {%- assign same_as = '' -%}
           {%- assign social_networks = 'instagram,facebook,youtube,pinterest,x,linkedin' | split: ',' -%}
           {%- for network in social_networks -%}

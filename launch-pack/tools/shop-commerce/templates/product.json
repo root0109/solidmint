@@ -1,7 +1,8 @@
 {
   "sections": {
     "main": {"type": "main-product", "settings": {}},
+    "complementary": {"type": "complementary-products", "settings": {}},
     "related": {"type": "related-products", "settings": {}}
   },
-  "order": ["main", "related"]
+  "order": ["main", "complementary", "related"]
 }
