@@ -7,11 +7,11 @@
         <div id="Media-{{ gallery_id }}-{{ media.id }}" data-gallery-panel{% if primary %} data-primary{% endif %}>
           {% if media.media_type == 'image' %}
             <a class="commerce-zoom" href="{{ media.preview_image | image_url: width: 2600 }}" aria-label="{{ 'commerce.enlarge' | t: number: forloop.index | escape }}">
-              {% render 'product-media', media: media, primary: primary %}
+              {% render 'product-media', media: media, primary: primary, fallback_alt: product.title %}
               <span aria-hidden="true">⊕</span>
             </a>
           {% else %}
-            {% render 'product-media', media: media, primary: primary %}
+            {% render 'product-media', media: media, primary: primary, fallback_alt: product.title %}
           {% endif %}
         </div>
       {% endfor %}

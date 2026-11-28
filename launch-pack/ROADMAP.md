@@ -61,6 +61,7 @@ Rules that keep the build green:
 |---|---|
 | 13 undefined CSS tokens caused unreadable buttons (1.2–2.4:1), borderless fields and invisible focus | `tools/theme-source/assets/base.css`, `tools/shop-commerce/assets/shop-commerce.css`, `tools/marketplace_native.py` (`on_colour`), test `tools/tests/test_css_tokens.py` |
 | Exchange/Blockparty blog and card grid collapsed (0–19 px text) | `tools/shop-commerce/assets/shop-commerce.css` (stack tiles ≤1199 px), checker `tools/check_native_responsive.cjs` (blog fixture plus "squeezed card" failure) |
+| Product image alt-text fallback (see P3-7) | `tools/theme-source/snippets/product-media.liquid`, `tools/shop-commerce/snippets/commerce-gallery.liquid` |
 | Announcement bar section (see P1-1) | `tools/shop-commerce/sections/announcement-bar.liquid`, `tools/marketplace_native.py` (header group) |
 | Cleanup: duplicate CLIs and QA caches in `.runtime`, empty `references/` (in Recycle Bin) | n/a |
 
@@ -215,7 +216,7 @@ Rule for every app: install on the **draft** theme first, re-run the test order 
 | P3-4 | Size/scale guide | Dimensions matter for idols and decor (6/9) | `collapsible_tab` block (P1-9) sourcing a page or `custom.size_guide` metafield. Add a "scale against hand/A4" image |
 | P3-5 | Product video and 3D | Few peers; we already support `model_viewer` | Upload MP4 and GLB as product media. The theme already renders them |
 | P3-6 | Translate hard-coded strings | Audit finding | `CARD`, `HEADER`, `BUYER_TOOLS` strings in `marketplace_native.py`; `DIALOG` in `marketplace_preview.py`; `marketplace.js` (lines ~75–111, 145, 273); `shop-commerce/sections/main-article.liquid`, `main-blog.liquid`, `announcement-bar.liquid` (aria-label) → `tools/shop-commerce/locales/en.default.json` |
-| P3-7 | Alt-text fallback on the main product image | Audit finding L1 | `tools/theme-source/snippets/product-media.liquid:5`: `image_tag: alt: media.alt \| default: product.title` |
+| P3-7 | Alt-text fallback on the main product image. **DONE** | Audit finding L1 | `tools/theme-source/snippets/product-media.liquid` uses `media.alt`, falling back to `fallback_alt`, which `tools/shop-commerce/snippets/commerce-gallery.liquid` passes as `product.title` |
 | P3-8 | Quick-add form ID collision | Audit finding L2 (unverified live) | `card.liquid`: pass `section_id: section.id` into `render 'card'` from each caller and use it, instead of reading `section` inside the snippet |
 | P3-9 | Noindex tagged collection URLs | Audit finding L4 | `snippets/head.liquid`: add `current_tags != blank` to the noindex conditions |
 | P3-10 | Organisation structured data | Audit finding L5 | `head.liquid`: add `logo`, `contactPoint` (once support details exist) and a trailing slash on `url` |

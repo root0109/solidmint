@@ -2,7 +2,8 @@
   {% if media.media_type == 'image' %}
     {% assign loading = 'lazy' %}
     {% if primary %}{% assign loading = 'eager' %}{% endif %}
-    {{ media.preview_image | image_url: width: 1600 | image_tag: widths: '420,680,840,1100,1600', sizes: '(max-width: 790px) 100vw, 56vw', loading: loading }}
+    {% assign media_alt = media.alt | default: fallback_alt | default: '' %}
+    {{ media.preview_image | image_url: width: 1600 | image_tag: widths: '420,680,840,1100,1600', sizes: '(max-width: 790px) 100vw, 56vw', loading: loading, alt: media_alt }}
   {% else %}
     {{ media | media_tag: image_size: '1000x', controls: true }}
   {% endif %}
