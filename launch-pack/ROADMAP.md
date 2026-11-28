@@ -61,6 +61,7 @@ Rules that keep the build green:
 |---|---|
 | 13 undefined CSS tokens caused unreadable buttons (1.2–2.4:1), borderless fields and invisible focus | `tools/theme-source/assets/base.css`, `tools/shop-commerce/assets/shop-commerce.css`, `tools/marketplace_native.py` (`on_colour`), test `tools/tests/test_css_tokens.py` |
 | Exchange/Blockparty blog and card grid collapsed (0–19 px text) | `tools/shop-commerce/assets/shop-commerce.css` (stack tiles ≤1199 px), checker `tools/check_native_responsive.cjs` (blog fixture plus "squeezed card" failure) |
+| Newsletter and FAQ sections (P1-11), product size guide (P3-4) | `shop-commerce/sections/newsletter.liquid`, `faq.liquid`, `main-product.liquid`, locale `newsletter.*` |
 | Complementary products section (P1-5), WhatsApp footer link (P2-3), JSON-LD logo (P3-10) | `complementary-products.liquid`, `product.json`, `shop-commerce.js`, `site-footer.liquid`, `head.liquid`, `check_storefront_seo.cjs` |
 | Cart free-delivery bar (P1-4), cart gift message (P1-10), JSON-LD sameAs from social links (P3-10) | `shop-commerce/sections/main-cart.liquid`, `theme-source/snippets/head.liquid`, `shop-commerce.css`, locale |
 | Header departments default to stocked categories (P0-6), unique quick-add IDs (P3-8), noindex on tagged collections (P3-9), footer social links (P1-11) | `marketplace_native.py`, `head.liquid`, card callers, `site-footer.liquid`, `theme_validate.py` |
@@ -205,6 +206,7 @@ Original plan:
 ### P1-11 Homepage content sections (newsletter, FAQ, testimonials, image-with-text, video)
 - **Why**: the homepage has only 6 section types. Peers use FAQ (5/9), Instagram (9/9 link), newsletter (most, via app or theme).
 - **Build** (each a section in `tools/shop-commerce/sections/` with `presets` so it appears in "Add section"):
+  - **DONE** (available in "Add section", not placed by default): `newsletter.liquid` and `faq.liquid` (no FAQPage JSON-LD; Google limits FAQ rich results). Still open: testimonials, image-with-text, rich-text, video.
   - `newsletter.liquid`: `{% form 'customer' %}` with `contact[tags]=newsletter`, email input, success and error states (`form.posted_successfully?`, `form.errors`). Consent text linking the privacy policy.
   - `faq.liquid`: blocks of question plus rich-text answer as `<details>`. Optional FAQPage JSON-LD (only when the answers are visible on the page).
   - `testimonials.liquid`: blocks with quote, name, city and an optional product link. **Use real customer quotes only.**
@@ -240,7 +242,7 @@ Rule for every app: install on the **draft** theme first, re-run the test order 
 | P3-1 | Hindi storefront | 0/9 peers offer it, which is an opening | Add `locales/hi.json`. Move hard-coded strings to locale keys first (P3-6). Enable Hindi in Settings → Languages. Translate products with Translate & Adapt |
 | P3-2 | Gift message on the product page | 0/9 peers | Line item property `properties[Gift message]` (textarea, max 200). Follow the existing personalisation fields in `tools/shop-commerce/sections/main-product.liquid` (~line 107) |
 | P3-3 | Corporate / bulk gifting landing page | 7/9 peers have one | `templates/page.corporate.json` using `project-inquiry` plus FAQ plus logos sections. Link it in the header and footer |
-| P3-4 | Size/scale guide | Dimensions matter for idols and decor (6/9) | `collapsible_tab` block (P1-9) sourcing a page or `custom.size_guide` metafield. Add a "scale against hand/A4" image |
+| P3-4 | Size/scale guide. **DONE**: product section setting "Size and scale guide page", overridable per product with the `custom.size_guide` page-reference metafield. Renders as a collapsible guide | Dimensions matter for idols and decor (6/9) | `collapsible_tab` block (P1-9) sourcing a page or `custom.size_guide` metafield. Add a "scale against hand/A4" image |
 | P3-5 | Product video and 3D | Few peers; we already support `model_viewer` | Upload MP4 and GLB as product media. The theme already renders them |
 | P3-6 | Translate hard-coded strings | Audit finding | `CARD`, `HEADER`, `BUYER_TOOLS` strings in `marketplace_native.py`; `DIALOG` in `marketplace_preview.py`; `marketplace.js` (lines ~75–111, 145, 273); `shop-commerce/sections/main-article.liquid`, `main-blog.liquid`, `announcement-bar.liquid` (aria-label) → `tools/shop-commerce/locales/en.default.json` |
 | P3-7 | Alt-text fallback on the main product image. **DONE** | Audit finding L1 | `tools/theme-source/snippets/product-media.liquid` uses `media.alt`, falling back to `fallback_alt`, which `tools/shop-commerce/snippets/commerce-gallery.liquid` passes as `product.title` |
