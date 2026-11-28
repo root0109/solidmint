@@ -82,7 +82,7 @@ HEADER = """
         <shopify-account menu="{{ section.settings.customer_account_menu.handle | default: 'customer-account-main-menu' | escape }}"></shopify-account>
         <noscript><a class="shop-tool" href="{{ routes.account_url }}">{% render 'shop-icon', name: 'account' %}<span class="shop-tool-label">Account</span></a></noscript>
       {% endif %}
-      <a class="shop-tool" href="{{ routes.cart_url }}">{% render 'shop-icon', name: 'bag' %}<span class="shop-tool-label">Bag</span> <span class="shop-bag-count">{{ cart.item_count }}</span></a>
+      <a class="shop-tool" href="{{ routes.cart_url }}" data-cart-drawer-open>{% render 'shop-icon', name: 'bag' %}<span class="shop-tool-label">Bag</span> <span class="shop-bag-count">{{ cart.item_count }}</span></a>
     </nav>
   </div>
   <nav class="shop-nav" aria-label="Shop"><div class="shop-width">
