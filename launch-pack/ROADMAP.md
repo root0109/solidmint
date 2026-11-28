@@ -61,6 +61,7 @@ Rules that keep the build green:
 |---|---|
 | 13 undefined CSS tokens caused unreadable buttons (1.2–2.4:1), borderless fields and invisible focus | `tools/theme-source/assets/base.css`, `tools/shop-commerce/assets/shop-commerce.css`, `tools/marketplace_native.py` (`on_colour`), test `tools/tests/test_css_tokens.py` |
 | Exchange/Blockparty blog and card grid collapsed (0–19 px text) | `tools/shop-commerce/assets/shop-commerce.css` (stack tiles ≤1199 px), checker `tools/check_native_responsive.cjs` (blog fixture plus "squeezed card" failure) |
+| Testimonials, image with text and video sections (P1-11) | `shop-commerce/sections/testimonials.liquid`, `image-with-text.liquid`, `video.liquid`, `shop-commerce.css` |
 | Newsletter and FAQ sections (P1-11), product size guide (P3-4) | `shop-commerce/sections/newsletter.liquid`, `faq.liquid`, `main-product.liquid`, locale `newsletter.*` |
 | Complementary products section (P1-5), WhatsApp footer link (P2-3), JSON-LD logo (P3-10) | `complementary-products.liquid`, `product.json`, `shop-commerce.js`, `site-footer.liquid`, `head.liquid`, `check_storefront_seo.cjs` |
 | Cart free-delivery bar (P1-4), cart gift message (P1-10), JSON-LD sameAs from social links (P3-10) | `shop-commerce/sections/main-cart.liquid`, `theme-source/snippets/head.liquid`, `shop-commerce.css`, locale |
@@ -206,7 +207,7 @@ Original plan:
 ### P1-11 Homepage content sections (newsletter, FAQ, testimonials, image-with-text, video)
 - **Why**: the homepage has only 6 section types. Peers use FAQ (5/9), Instagram (9/9 link), newsletter (most, via app or theme).
 - **Build** (each a section in `tools/shop-commerce/sections/` with `presets` so it appears in "Add section"):
-  - **DONE** (available in "Add section", not placed by default): `newsletter.liquid` and `faq.liquid` (no FAQPage JSON-LD; Google limits FAQ rich results). Still open: testimonials, image-with-text, rich-text, video.
+  - **DONE** (available in "Add section", not placed by default): `newsletter.liquid` and `faq.liquid` (no FAQPage JSON-LD; Google limits FAQ rich results). Also **DONE**: `testimonials.liquid` (renders nothing until a real quote exists), `image-with-text.liquid` (image left or right, stacks ≤750 px), `video.liquid` (uploaded video, or YouTube via youtube-nocookie / Vimeo with dnt=1, lazy 16:9). Still open: a standalone rich-text section.
   - `newsletter.liquid`: `{% form 'customer' %}` with `contact[tags]=newsletter`, email input, success and error states (`form.posted_successfully?`, `form.errors`). Consent text linking the privacy policy.
   - `faq.liquid`: blocks of question plus rich-text answer as `<details>`. Optional FAQPage JSON-LD (only when the answers are visible on the page).
   - `testimonials.liquid`: blocks with quote, name, city and an optional product link. **Use real customer quotes only.**
