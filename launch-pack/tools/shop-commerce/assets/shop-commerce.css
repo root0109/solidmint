@@ -112,3 +112,8 @@
 /* Footer social links (sections/site-footer.liquid, Theme settings > Social media) */
 .footer-social { list-style: none; margin: .7rem 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: .35rem 1.1rem; }
 .footer-social a { display: inline-block; padding-block: .3rem; text-decoration: underline; text-underline-offset: .18em; }
+
+/* Cart free-delivery progress (sections/main-cart.liquid) */
+.cart-free-shipping { display: grid; gap: .35rem; }
+.cart-free-shipping p { margin: 0; font-weight: 600; }
+.cart-free-shipping progress { width: 100%; height: .55rem; accent-color: var(--accent); }

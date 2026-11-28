@@ -33,9 +33,27 @@
         {% endfor %}
       </ul>
       <div class="cart-summary">
+        {% assign free_threshold = section.settings.free_shipping_threshold | times: 100 %}
+        {% if free_threshold > 0 and cart.requires_shipping %}
+          {% assign free_remaining = free_threshold | minus: cart.total_price %}
+          {% assign free_progress = cart.total_price | at_most: free_threshold %}
+          <div class="cart-free-shipping">
+            {% if free_remaining > 0 %}
+              {% assign free_remaining_money = free_remaining | money %}
+              <p>{{ 'cart.free_shipping_remaining' | t: amount: free_remaining_money }}</p>
+            {% else %}
+              <p>{{ 'cart.free_shipping_unlocked' | t }}</p>
+            {% endif %}
+            <progress max="{{ free_threshold }}" value="{{ free_progress }}" aria-label="{{ 'cart.free_shipping_progress' | t }}"></progress>
+          </div>
+        {% endif %}
         {% if section.settings.show_notes %}
           <label for="CartNote-{{ section.id }}">{{ 'cart.order_note' | t }}</label>
           <textarea id="CartNote-{{ section.id }}" name="note" rows="3">{{ cart.note | escape }}</textarea>
+        {% endif %}
+        {% if section.settings.show_gift_message %}
+          <label for="CartGift-{{ section.id }}">{{ 'cart.gift_message' | t }}</label>
+          <textarea id="CartGift-{{ section.id }}" name="attributes[Gift message]" rows="2" maxlength="200">{{ cart.attributes['Gift message'] | escape }}</textarea>
         {% endif %}
         {% for discount in cart.cart_level_discount_applications %}<p>{{ discount.title | escape }} (−{{ discount.total_allocated_amount | money }})</p>{% endfor %}
         <p class="cart-total">{{ 'cart.total' | t }} <strong>{{ cart.total_price | money_with_currency }}</strong></p>
@@ -58,11 +76,11 @@
 </section>
 {% javascript %}
   function updateCartWallets(event) {
-    if (!event.target.matches('textarea[name="note"], input[name="updates[]"]')) return;
+    if (!event.target.matches('textarea[name="note"], textarea[name="attributes[Gift message]"], input[name="updates[]"]')) return;
     const form = event.target.form;
     const wallets = form?.querySelector('[data-cart-wallets]');
     if (!wallets) return;
-    const fields = form.querySelectorAll('textarea[name="note"], input[name="updates[]"]');
+    const fields = form.querySelectorAll('textarea[name="note"], textarea[name="attributes[Gift message]"], input[name="updates[]"]');
     wallets.hidden = Array.from(fields).some(field => field.value !== field.defaultValue);
   }
   document.addEventListener('input', updateCartWallets);
@@ -73,7 +91,9 @@
   "name":"Shopping cart",
   "settings":[
     {"type":"checkbox","id":"show_notes","label":"Allow order notes","default":true},
-    {"type":"checkbox","id":"show_accelerated_checkout","label":"Show accelerated checkout","default":true}
+    {"type":"checkbox","id":"show_accelerated_checkout","label":"Show accelerated checkout","default":true},
+    {"type":"number","id":"free_shipping_threshold","label":"Free delivery threshold","info":"Order value in your store currency that qualifies for free delivery. Match your Shopify shipping rates. Leave empty or 0 to hide the progress bar.","default":0},
+    {"type":"checkbox","id":"show_gift_message","label":"Allow a gift message","default":false,"info":"Saved as the order attribute 'Gift message'. Only enable it if you include messages with orders."}
   ],
   "blocks":[{"type":"@app"}]
 }

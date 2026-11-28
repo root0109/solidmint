@@ -50,6 +50,14 @@
           "name": {{ website_name | json }},
           "url": {{ shop.url | json }}{% if settings.company_name != blank %},
           "legalName": {{ settings.company_name | strip_html | json }}{% endif %}
+          {%- assign same_as = '' -%}
+          {%- assign social_networks = 'instagram,facebook,youtube,pinterest,x,linkedin' | split: ',' -%}
+          {%- for network in social_networks -%}
+            {%- assign setting_key = 'social_' | append: network -%}
+            {%- if settings[setting_key] != blank -%}{%- assign same_as = same_as | append: settings[setting_key] | append: '|' -%}{%- endif -%}
+          {%- endfor -%}
+          {%- if same_as != blank -%},
+          "sameAs": {{ same_as | split: '|' | json }}{%- endif %}
         }
       ]
     }
