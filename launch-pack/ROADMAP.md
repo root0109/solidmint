@@ -61,6 +61,7 @@ Rules that keep the build green:
 |---|---|
 | 13 undefined CSS tokens caused unreadable buttons (1.2–2.4:1), borderless fields and invisible focus | `tools/theme-source/assets/base.css`, `tools/shop-commerce/assets/shop-commerce.css`, `tools/marketplace_native.py` (`on_colour`), test `tools/tests/test_css_tokens.py` |
 | Exchange/Blockparty blog and card grid collapsed (0–19 px text) | `tools/shop-commerce/assets/shop-commerce.css` (stack tiles ≤1199 px), checker `tools/check_native_responsive.cjs` (blog fixture plus "squeezed card" failure) |
+| Product badges: sale % and `badge:` tags (see P1-2) | `tools/shop-commerce/snippets/product-badges.liquid`, `marketplace_native.py` (`CARD`), `main-product.liquid`, `shop-commerce.css`, `locales/en.default.json` |
 | Product image alt-text fallback (see P3-7) | `tools/theme-source/snippets/product-media.liquid`, `tools/shop-commerce/snippets/commerce-gallery.liquid` |
 | Announcement bar section (see P1-1) | `tools/shop-commerce/sections/announcement-bar.liquid`, `tools/marketplace_native.py` (header group) |
 | Cleanup: duplicate CLIs and QA caches in `.runtime`, empty `references/` (in Recycle Bin) | n/a |
@@ -115,7 +116,13 @@ Peer evidence: 9 live Shopify stores (Ellementry, Chumbak, Nicobar, The Decor Ka
 - **What it does**: up to 3 messages, each with an optional link. Messages show stacked on desktop and the first one on mobile. Colours follow the theme header tokens. The bar hides when no message has text.
 - **Next steps (optional)**: rotate messages every 5 s with pause on hover/focus and `prefers-reduced-motion` respected. Add a dismiss button that stores a `sessionStorage` flag.
 
-### P1-2 Product badges on cards and product page (8/9)
+### P1-2 Product badges on cards and product page (8/9). DONE (sale and custom tag)
+- **Built**: `tools/shop-commerce/snippets/product-badges.liquid`, rendered in `CARD` (`marketplace_native.py`) and under the H1 in `tools/shop-commerce/sections/main-product.liquid`. Styles are at the end of `tools/shop-commerce/assets/shop-commerce.css`. Locale key `product.save_percent`.
+  - "Save N%" shows when the product has a single price and `compare_at_price > price`.
+  - Any tag `badge:<label>` (case-insensitive) shows as a badge.
+- **Still open**: a "New" badge (published within N days, needs a theme setting) and a variant-aware sale badge for products whose prices vary.
+
+Original plan:
 - **Where**: `tools/marketplace_native.py` (`CARD` string → `snippets/card.liquid`), `tools/shop-commerce/sections/main-product.liquid`, CSS in `tools/marketplace.css`.
 - **Build**: a new snippet `snippets/product-badges.liquid`, given `product`:
   - **Sale**: `product.compare_at_price > product.price` → `Save {{ percent }}%`, where percent = `(compare_at - price) * 100 / compare_at | round`.
