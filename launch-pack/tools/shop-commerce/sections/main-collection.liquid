@@ -15,7 +15,7 @@
       <div class="commerce-results">
         {% render 'commerce-sort', results: collection, count: collection.products_count, form_id: form_id %}
         {% if collection.products_count > 0 %}
-          <div class="product-grid">{% for item in collection.products %}{% render 'card', item: item, heading_level: 2 %}{% endfor %}</div>
+          <div class="product-grid">{% for item in collection.products %}{% render 'card', item: item, heading_level: 2, section_id: section.id %}{% endfor %}</div>
           {% render 'pagination', paginate: paginate %}
         {% else %}
           <p>{{ 'commerce.no_products' | t }}</p>

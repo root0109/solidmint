@@ -108,3 +108,7 @@
 /* Footer payment icons (sections/site-footer.liquid) */
 .footer-payment-icons { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .4rem; }
 .footer-payment-icon { display: block; width: auto; height: 1.5rem; }
+
+/* Footer social links (sections/site-footer.liquid, Theme settings > Social media) */
+.footer-social { list-style: none; margin: .7rem 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: .35rem 1.1rem; }
+.footer-social a { display: inline-block; padding-block: .3rem; text-decoration: underline; text-underline-offset: .18em; }

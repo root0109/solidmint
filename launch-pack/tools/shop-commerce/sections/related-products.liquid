@@ -2,7 +2,7 @@
   {% if recommendations.performed and recommendations.products_count > 0 %}
     <section class="frame commerce-related" data-recommended-products>
       <h2>{{ section.settings.heading | escape }}</h2>
-      <div class="product-grid">{% for item in recommendations.products %}{% render 'card', item: item %}{% endfor %}</div>
+      <div class="product-grid">{% for item in recommendations.products %}{% render 'card', item: item, section_id: section.id %}{% endfor %}</div>
     </section>
   {% endif %}
 </shop-recommendations>

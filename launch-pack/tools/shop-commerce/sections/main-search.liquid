@@ -15,7 +15,7 @@
             <div class="product-grid">
               {% for item in search.results %}
                 {% if item.object_type == 'product' %}
-                  {% render 'card', item: item, heading_level: 2 %}
+                  {% render 'card', item: item, heading_level: 2, section_id: section.id %}
                 {% else %}
                   <article class="search-result"><h2><a href="{{ item.url | escape }}">{{ item.title | escape }}</a></h2>
                     <p>{{ item.content | strip_html | truncatewords: 22 | escape }}</p></article>

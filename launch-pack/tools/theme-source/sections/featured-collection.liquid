@@ -7,7 +7,7 @@
       {% if featured.products_count > 0 %}<a class="text-link" href="{{ featured.url }}">{{ 'collection.view' | t }}</a>{% endif %}
     </header>
     <div class="product-grid">
-      {% for product in featured.products limit: section.settings.limit %}{% render 'card', item: product %}{% else %}<p>{{ 'collection.editor_hint' | t }}</p>{% endfor %}
+      {% for product in featured.products limit: section.settings.limit %}{% render 'card', item: product, section_id: section.id %}{% else %}<p>{{ 'collection.editor_hint' | t }}</p>{% endfor %}
     </div>
   </section>
 {% endif %}

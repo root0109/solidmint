@@ -5,6 +5,17 @@
         {% render 'brand' %}
         {% if settings.company_name != blank %}<p>{{ 'footer.operated_by' | t: company: settings.company_name | escape }}</p>{% endif %}
         <p>{{ 'footer.dispatch' | t }}</p>
+        {% capture social_links %}
+          {% if settings.social_instagram != blank %}<li><a href="{{ settings.social_instagram }}" rel="me noopener">Instagram</a></li>{% endif %}
+          {% if settings.social_facebook != blank %}<li><a href="{{ settings.social_facebook }}" rel="me noopener">Facebook</a></li>{% endif %}
+          {% if settings.social_youtube != blank %}<li><a href="{{ settings.social_youtube }}" rel="me noopener">YouTube</a></li>{% endif %}
+          {% if settings.social_pinterest != blank %}<li><a href="{{ settings.social_pinterest }}" rel="me noopener">Pinterest</a></li>{% endif %}
+          {% if settings.social_x != blank %}<li><a href="{{ settings.social_x }}" rel="me noopener">X</a></li>{% endif %}
+          {% if settings.social_linkedin != blank %}<li><a href="{{ settings.social_linkedin }}" rel="me noopener">LinkedIn</a></li>{% endif %}
+        {% endcapture %}
+        {% if social_links != blank %}
+          <ul class="footer-social" aria-label="{{ 'footer.social' | t }}">{{ social_links }}</ul>
+        {% endif %}
       </div>
       <nav class="footer-navigation" aria-label="{{ 'navigation.footer' | t }}">
         {% render 'site-link-columns', extra_menu: section.settings.menu, show_policies: section.settings.show_policies, show_site_map: true %}

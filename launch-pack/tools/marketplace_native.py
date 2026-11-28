@@ -23,6 +23,10 @@ TEMPLATES = {
 }
 
 
+SOCIAL_NETWORKS = (("instagram", "Instagram"), ("facebook", "Facebook"), ("youtube", "YouTube"),
+                   ("pinterest", "Pinterest"), ("x", "X"), ("linkedin", "LinkedIn"))
+
+
 def dump(path, data):
     write(path, json.dumps(data, indent=2, ensure_ascii=False) + "\n")
 
@@ -144,7 +148,7 @@ CARD = """
     </p>
     <div class="shop-card-cta">
       {% if item.available and item.gift_card? == false and item.has_only_default_variant and item.requires_selling_plan == false and chosen.quantity_rule.min == 1 and chosen.quantity_rule.increment == 1 and item.metafields.custom.personalization_enabled.value != true %}
-        {% assign quick_form_id = 'QuickAdd-' | append: section.id | append: '-' | append: item.id %}
+        {% assign quick_form_id = 'QuickAdd-' | append: section_id | append: '-' | append: item.id %}
         {% form 'product', item, id: quick_form_id %}
           <input type="hidden" name="id" value="{{ chosen.id }}">
           <input type="hidden" name="quantity" value="1">
@@ -227,12 +231,12 @@ SHELF = """
 {% capture starter_query %}tag:"{{ starter_tag }}"{% endcapture %}
 {% capture shelf_cards %}
   {% if stock_collection != blank %}
-    {% for item in stock_collection.products limit: section.settings.maximum %}{% render 'card', item: item %}{% endfor %}
+    {% for item in stock_collection.products limit: section.settings.maximum %}{% render 'card', item: item, section_id: section.id %}{% endfor %}
   {% else %}
     {% assign shown = 0 %}
     {% for item in collections.all.products limit: 50 %}
       {% if item.tags contains starter_tag %}
-        {% render 'card', item: item %}
+        {% render 'card', item: item, section_id: section.id %}
         {% assign shown = shown | plus: 1 %}
         {% if shown >= section.settings.maximum %}{% break %}{% endif %}
       {% endif %}
@@ -367,6 +371,7 @@ def build_native(slug, table):
                                         field("text", "company_name", "Operating company", COMPANY),
                                         field("checkbox", "use_solidmint_mark", "Use the default Solidmint mark", True),
                                         field("image_picker", "logo", "Store logo"), field("image_picker", "favicon", "Favicon")]},
+        {"name": "Social media", "settings": [field("url", f"social_{key}", label) for key, label in SOCIAL_NETWORKS]},
     ])
     dump(stage / "config/settings_data.json", {"current": {}, "presets": {"Default": {}}})
     setup_navigation(stage, table)

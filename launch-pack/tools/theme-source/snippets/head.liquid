@@ -8,6 +8,7 @@
   {% when 'search', 'cart', 'password', '404' %}{% assign hide_from_search = true %}
   {% when 'collection' %}
     {% if collection.all_products_count == 0 %}{% assign hide_from_search = true %}{% endif %}
+    {% if current_tags != blank %}{% assign hide_from_search = true %}{% endif %}
     {% if collection.sort_by != blank and collection.sort_by != collection.default_sort_by %}{% assign hide_from_search = true %}{% endif %}
     {% for filter in collection.filters %}
       {% if filter.active_values.size > 0 or filter.min_value.value != nil or filter.max_value.value != nil %}
