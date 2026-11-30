@@ -13,6 +13,8 @@ const sizes = {compact: [168, 84], standard: [192, 96], roomy: [208, 100]};
 const routes = ['/', '/shop/', '/product-category/games-and-collectibles/', '/?s=DUMMY&post_type=product'];
 const captures = path.resolve(__dirname, '../.runtime/preview/cards');
 const mods = ['solidmint_card_size', 'solidmint_card_image_fit', 'solidmint_color_palette'];
+const argumentsList = process.argv.slice(2);
+const mobileToolbarOnly = argumentsList.includes('--mobile-toolbar');
 
 function docker(args, timeout = 60000) {
   return execFileSync('docker', args, {encoding: 'utf8', timeout, stdio: ['ignore', 'pipe', 'pipe']}).trim();
@@ -52,6 +54,15 @@ async function measure(browser, edition, size, route, width, fit, palette) {
     assert.ok(report.every(card => !card.mediaHeight || (card.fit === fit && card.imageClass.includes(fit === 'contain' ? 'size-medium' : 'size-woocommerce_thumbnail'))), `Incorrect image fitting on ${route}`);
     assert.ok(report.some((card, index) => index && Math.abs(card.top - report[index - 1].top) < 2), `Expected at least two cards per row on ${route} at ${width}px`);
     assert.ok(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth <= 2), `Horizontal overflow on ${route}`);
+    if (route === '/' && width === 320) {
+      const labelLines = await page.locator('.shop-toolbar label').evaluateAll(labels => labels.map(label => {
+        const text = [...label.childNodes].find(child => child.nodeType === Node.TEXT_NODE && child.textContent.trim());
+        const range = document.createRange();
+        range.selectNodeContents(text);
+        return [...range.getClientRects()].filter(rect => rect.width > 0).length;
+      }));
+      assert.deepEqual(labelLines, [1, 1], 'Toolbar labels should stay on one line at 320px');
+    }
     assert.equal(await page.getByRole('navigation', {name: 'Footer'}).getByRole('link', {name: 'Returns and refunds', exact: true}).count(), 1);
     const first = page.locator('main li.shop-tile').first();
     await first.getByRole('button', {name: 'Save', exact: true}).waitFor();
@@ -134,7 +145,7 @@ async function checkCustomizer(browser, credentials) {
   const results = [];
   let browser;
   let customizer = false;
-  const only = process.argv.slice(2);
+  const only = argumentsList.filter(argument => argument !== '--mobile-toolbar');
   assert.ok(only.every(edition => editions.includes(edition)));
   try {
     browser = await chromium.launch(process.env.SOLIDMINT_CHROMIUM ? {executablePath: process.env.SOLIDMINT_CHROMIUM} : {});
@@ -150,12 +161,12 @@ async function checkCustomizer(browser, credentials) {
           wp('theme', 'mod', 'set', mods[0], size);
           const fit = size === 'roomy' ? 'cover' : 'contain';
           wp('theme', 'mod', 'set', mods[1], fit);
-          const cases = routes.flatMap(route => widths.map(width => ({route, width})));
+          const cases = mobileToolbarOnly ? [{route: '/', width: 320}] : routes.flatMap(route => widths.map(width => ({route, width})));
           for (let offset = 0; offset < cases.length; offset += 6) {
             measurements.push(...await Promise.all(cases.slice(offset, offset + 6).map(({route, width}) =>
               measure(browser, edition, size, route, width, fit, palette))));
           }
-          if (edition === 'gridline' && size === 'roomy') {
+          if (!mobileToolbarOnly && edition === 'gridline' && size === 'roomy') {
             measurements.push(await measure(browser, edition, size, '/', 500, fit, palette));
             measurements.push(await measure(browser, edition, size, '/shop/', 1440, fit, palette));
           }
@@ -179,7 +190,8 @@ async function checkCustomizer(browser, credentials) {
       results.push({edition, zip, sha256: hash, measurements});
       console.log(`${edition}: ${measurements.length} catalog layout checks passed`);
     }
-    fs.writeFileSync(path.join(__dirname, 'card-density-v1.4.0.json'), JSON.stringify({customizer, themes: results}, null, 2) + '\n');
+    const report = mobileToolbarOnly ? 'card-density-toolbar-v1.4.0.json' : 'card-density-v1.4.0.json';
+    fs.writeFileSync(path.join(__dirname, report), JSON.stringify({customizer, themes: results}, null, 2) + '\n');
   } finally {
     try { await browser?.close(); wp('theme', 'activate', previous); }
     finally { docker(['rm', '--force', container]); }

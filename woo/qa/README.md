@@ -17,6 +17,8 @@ Run theme activations and page-mode changes between tests so all results refer t
 
 Run `node card-density.cjs` after seeding products and publishing the local page fixtures. It checks three card sizes on homepage shelves, Shop, a product category and product search in all eight installable themes at 320, 768 and 1280 px. Gridline adds 500 and 1440 px checks, a script-free Quick look link, and Customizer preview and publishing when `SOLIDMINT_QA_ADMIN` is set. The test restores active theme settings and writes `card-density-v1.4.0.json`. Pass an edition slug to run only that edition during development.
 
+Add `--mobile-toolbar` to exercise the three settings on the narrow homepage only and record the results separately. This is the focused regression for the last mobile filter adjustment.
+
 For the current footer release, run `docker compose run --rm cli eval-file /qa/verify-store-pages.php` and `node footer-pages.cjs` after the local page fixtures are loaded. The PHP check rolls back its changes. The browser check installs and activates each ZIP, opens the actual footer destinations and restores the original active edition. Its report records each ZIP's hash and verified routes.
 
 ## Visual parity fixtures and evidence

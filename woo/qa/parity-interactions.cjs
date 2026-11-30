@@ -68,7 +68,10 @@ async function mobilePurchase(page) {
   await policy.scrollIntoViewIfNeeded();
   await sticky.getByRole('button', {name: 'Add to bag'}).waitFor();
   assert.ok(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth <= 1));
-  await sticky.getByRole('button', {name: 'Add to bag'}).click();
+  await Promise.all([
+    page.waitForNavigation({waitUntil: 'domcontentloaded'}),
+    sticky.getByRole('button', {name: 'Add to bag'}).click(),
+  ]);
   await page.goto(`${origin}/cart/`);
   await page.locator('main').getByText(productTitle, {exact: true}).first().waitFor();
 

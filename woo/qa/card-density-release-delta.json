@@ -1,0 +1,66 @@
+[
+  {
+    "zip": "solidmint-bazaar.zip",
+    "matrix_sha256": "40fbed42bdfef20b554cf0573e6227d9e34baff1219d267e556500ab7543ffcc",
+    "release_sha256": "c16d7e9322b2f836b1e38e9edd6cffb05935d988c9572c5cc458b6d769bbdbe1",
+    "changed": [
+      "assets/home.css"
+    ]
+  },
+  {
+    "zip": "solidmint-market.zip",
+    "matrix_sha256": "8c89243311555ce7f9501cedcc205296aaf9042fe635708aaa382d07624ce70f",
+    "release_sha256": "e1d1a011d99c0727df86dcb29e488cbd58e27d5471d2b74f28c53d2b5d4acf6c",
+    "changed": [
+      "assets/home.css"
+    ]
+  },
+  {
+    "zip": "solidmint-atlas.zip",
+    "matrix_sha256": "5e5567d87a75fde0b2cf17471edd26861e37281818c3ed2384ade92a290cf1e7",
+    "release_sha256": "25121133ef5272efcd0eb433256155d44dece8bb73b6cccad9c58b12aa34ded7",
+    "changed": [
+      "assets/home.css"
+    ]
+  },
+  {
+    "zip": "solidmint-gridline.zip",
+    "matrix_sha256": "555c30fe15a6411a36cedbcda11abd96009823561177b5bc695f5143aa82292d",
+    "release_sha256": "b0085b6e9a421cebaa3c081fa36f08d5d804e87b7269e8aacababf6fb9cdafef",
+    "changed": [
+      "assets/home.css"
+    ]
+  },
+  {
+    "zip": "solidmint-exchange.zip",
+    "matrix_sha256": "ef5277de02c1870faab094978ac798170e9a6dc11a0e25f56fbf5f2a3c08c101",
+    "release_sha256": "2eaea6580787bd4156860c30640f9c2cb048a3ba70569dbd3bbddd0a80fc9f2e",
+    "changed": [
+      "assets/home.css"
+    ]
+  },
+  {
+    "zip": "solidmint-blockparty.zip",
+    "matrix_sha256": "c7ca388db4b8972d95ff09c6afa77f960ff3b4a0c264d4db915b1bafaff7c48f",
+    "release_sha256": "812c030ba05eb1626d06952cbc184402e8372c55482a11099ff4088353d95c8c",
+    "changed": [
+      "assets/home.css"
+    ]
+  },
+  {
+    "zip": "solidmint-gather.zip",
+    "matrix_sha256": "231a36a3c73059ff335013fee43bf41bcb286ce695036c13f4c7fcf18e2db619",
+    "release_sha256": "f7d4d98575102d88cbcfa77f7ee2bc7fca7b9195f4a29588a97de2cf5c54804f",
+    "changed": [
+      "assets/home.css"
+    ]
+  },
+  {
+    "zip": "solidmint-switchyard.zip",
+    "matrix_sha256": "86709f17de405157f3d39d430f74724555c68a9f120c021b1b8ae2cb18b8f577",
+    "release_sha256": "2e10b5418f087f50ba1e29a635c4f3edc5f3417e7a666ddab3ea1f2c13a49a57",
+    "changed": [
+      "assets/home.css"
+    ]
+  }
+]

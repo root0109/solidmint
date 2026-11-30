@@ -1,0 +1,34 @@
+[
+  {
+    "label": "card actions (Chromium)",
+    "passed": true
+  },
+  {
+    "label": "card actions (WebKit)",
+    "passed": true
+  },
+  {
+    "label": "account and shopping tools",
+    "passed": true
+  },
+  {
+    "label": "catalog facets without JavaScript",
+    "passed": true
+  },
+  {
+    "label": "order-help form and privacy",
+    "passed": true
+  },
+  {
+    "label": "classic prepaid checkout",
+    "passed": true
+  },
+  {
+    "label": "test payment confirmation and offline refund",
+    "passed": true
+  },
+  {
+    "label": "block prepaid checkout on phone and desktop",
+    "passed": true
+  }
+]

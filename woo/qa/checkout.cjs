@@ -7,12 +7,19 @@ const base = 'http://localhost:18080';
   try {
     await page.goto(base + '/product/qa-colour-choice/');
     await page.selectOption('[name="attribute_colour"]', 'Red');
-    await page.locator('.single_add_to_cart_button').click();
-    await page.waitForLoadState('domcontentloaded');
+    await page.waitForFunction(() => Number(document.querySelector('form.cart input.variation_id')?.value) > 0);
+    await Promise.all([
+      page.waitForNavigation({waitUntil: 'domcontentloaded'}),
+      page.locator('.single_add_to_cart_button:not(.disabled)').click(),
+    ]);
     await page.goto(base + '/product/qa-decorative-object/');
-    await page.locator('.single_add_to_cart_button').click();
-    await page.waitForLoadState('domcontentloaded');
+    await Promise.all([
+      page.waitForNavigation({waitUntil: 'domcontentloaded'}),
+      page.locator('.single_add_to_cart_button').click(),
+    ]);
     await page.goto(base + '/cart/');
+    await page.locator('main').getByRole('link', {name: /^QA Colour Choice/}).first().waitFor();
+    await page.locator('main').getByRole('link', {name: 'QA Decorative Object', exact: true}).first().waitFor();
     await page.locator('#coupon_code').fill('qa10');
     await page.locator('[name="apply_coupon"]').click();
     await page.waitForTimeout(2000);

@@ -1,0 +1,325 @@
+{
+  "customizer": true,
+  "themes": [
+    {
+      "edition": "bazaar",
+      "zip": "solidmint-bazaar.zip",
+      "sha256": "c16d7e9322b2f836b1e38e9edd6cffb05935d988c9572c5cc458b6d769bbdbe1",
+      "measurements": [
+        {
+          "size": "compact",
+          "route": "/",
+          "width": 320,
+          "fit": "contain",
+          "palette": "ocean",
+          "cards": 8,
+          "widest": 148,
+          "tallest": 271.390625,
+          "tallestImage": 84
+        },
+        {
+          "size": "standard",
+          "route": "/",
+          "width": 320,
+          "fit": "contain",
+          "palette": "ocean",
+          "cards": 8,
+          "widest": 146.8125,
+          "tallest": 283.390625,
+          "tallestImage": 96
+        },
+        {
+          "size": "roomy",
+          "route": "/",
+          "width": 320,
+          "fit": "cover",
+          "palette": "ocean",
+          "cards": 8,
+          "widest": 146,
+          "tallest": 287.390625,
+          "tallestImage": 100
+        }
+      ]
+    },
+    {
+      "edition": "market",
+      "zip": "solidmint-market.zip",
+      "sha256": "e1d1a011d99c0727df86dcb29e488cbd58e27d5471d2b74f28c53d2b5d4acf6c",
+      "measurements": [
+        {
+          "size": "compact",
+          "route": "/",
+          "width": 320,
+          "fit": "contain",
+          "palette": "ocean",
+          "cards": 8,
+          "widest": 148,
+          "tallest": 265.3125,
+          "tallestImage": 84
+        },
+        {
+          "size": "standard",
+          "route": "/",
+          "width": 320,
+          "fit": "contain",
+          "palette": "ocean",
+          "cards": 8,
+          "widest": 146.8125,
+          "tallest": 277.3125,
+          "tallestImage": 96
+        },
+        {
+          "size": "roomy",
+          "route": "/",
+          "width": 320,
+          "fit": "cover",
+          "palette": "ocean",
+          "cards": 8,
+          "widest": 146,
+          "tallest": 281.3125,
+          "tallestImage": 100
+        }
+      ]
+    },
+    {
+      "edition": "atlas",
+      "zip": "solidmint-atlas.zip",
+      "sha256": "25121133ef5272efcd0eb433256155d44dece8bb73b6cccad9c58b12aa34ded7",
+      "measurements": [
+        {
+          "size": "compact",
+          "route": "/",
+          "width": 320,
+          "fit": "contain",
+          "palette": "ocean",
+          "cards": 8,
+          "widest": 148,
+          "tallest": 272.5,
+          "tallestImage": 84
+        },
+        {
+          "size": "standard",
+          "route": "/",
+          "width": 320,
+          "fit": "contain",
+          "palette": "ocean",
+          "cards": 8,
+          "widest": 146.8125,
+          "tallest": 284.5,
+          "tallestImage": 96
+        },
+        {
+          "size": "roomy",
+          "route": "/",
+          "width": 320,
+          "fit": "cover",
+          "palette": "ocean",
+          "cards": 8,
+          "widest": 146,
+          "tallest": 288.5,
+          "tallestImage": 100
+        }
+      ]
+    },
+    {
+      "edition": "gridline",
+      "zip": "solidmint-gridline.zip",
+      "sha256": "b0085b6e9a421cebaa3c081fa36f08d5d804e87b7269e8aacababf6fb9cdafef",
+      "measurements": [
+        {
+          "size": "compact",
+          "route": "/",
+          "width": 320,
+          "fit": "contain",
+          "palette": "retail-blue",
+          "cards": 8,
+          "widest": 148,
+          "tallest": 262.890625,
+          "tallestImage": 84
+        },
+        {
+          "size": "standard",
+          "route": "/",
+          "width": 320,
+          "fit": "contain",
+          "palette": "retail-blue",
+          "cards": 8,
+          "widest": 146.8125,
+          "tallest": 274.890625,
+          "tallestImage": 96
+        },
+        {
+          "size": "roomy",
+          "route": "/",
+          "width": 320,
+          "fit": "cover",
+          "palette": "retail-blue",
+          "cards": 8,
+          "widest": 146,
+          "tallest": 278.890625,
+          "tallestImage": 100
+        }
+      ]
+    },
+    {
+      "edition": "exchange",
+      "zip": "solidmint-exchange.zip",
+      "sha256": "2eaea6580787bd4156860c30640f9c2cb048a3ba70569dbd3bbddd0a80fc9f2e",
+      "measurements": [
+        {
+          "size": "compact",
+          "route": "/",
+          "width": 320,
+          "fit": "contain",
+          "palette": "ocean",
+          "cards": 8,
+          "widest": 148,
+          "tallest": 265.3125,
+          "tallestImage": 84
+        },
+        {
+          "size": "standard",
+          "route": "/",
+          "width": 320,
+          "fit": "contain",
+          "palette": "ocean",
+          "cards": 8,
+          "widest": 146.8125,
+          "tallest": 277.3125,
+          "tallestImage": 96
+        },
+        {
+          "size": "roomy",
+          "route": "/",
+          "width": 320,
+          "fit": "cover",
+          "palette": "ocean",
+          "cards": 8,
+          "widest": 146,
+          "tallest": 281.3125,
+          "tallestImage": 100
+        }
+      ]
+    },
+    {
+      "edition": "blockparty",
+      "zip": "solidmint-blockparty.zip",
+      "sha256": "812c030ba05eb1626d06952cbc184402e8372c55482a11099ff4088353d95c8c",
+      "measurements": [
+        {
+          "size": "compact",
+          "route": "/",
+          "width": 320,
+          "fit": "contain",
+          "palette": "ocean",
+          "cards": 8,
+          "widest": 148,
+          "tallest": 262.890625,
+          "tallestImage": 84
+        },
+        {
+          "size": "standard",
+          "route": "/",
+          "width": 320,
+          "fit": "contain",
+          "palette": "ocean",
+          "cards": 8,
+          "widest": 146.8125,
+          "tallest": 274.890625,
+          "tallestImage": 96
+        },
+        {
+          "size": "roomy",
+          "route": "/",
+          "width": 320,
+          "fit": "cover",
+          "palette": "ocean",
+          "cards": 8,
+          "widest": 146,
+          "tallest": 278.890625,
+          "tallestImage": 100
+        }
+      ]
+    },
+    {
+      "edition": "gather",
+      "zip": "solidmint-gather.zip",
+      "sha256": "f7d4d98575102d88cbcfa77f7ee2bc7fca7b9195f4a29588a97de2cf5c54804f",
+      "measurements": [
+        {
+          "size": "compact",
+          "route": "/",
+          "width": 320,
+          "fit": "contain",
+          "palette": "ocean",
+          "cards": 8,
+          "widest": 148,
+          "tallest": 265.3125,
+          "tallestImage": 84
+        },
+        {
+          "size": "standard",
+          "route": "/",
+          "width": 320,
+          "fit": "contain",
+          "palette": "ocean",
+          "cards": 8,
+          "widest": 146.8125,
+          "tallest": 277.3125,
+          "tallestImage": 96
+        },
+        {
+          "size": "roomy",
+          "route": "/",
+          "width": 320,
+          "fit": "cover",
+          "palette": "ocean",
+          "cards": 8,
+          "widest": 146,
+          "tallest": 281.3125,
+          "tallestImage": 100
+        }
+      ]
+    },
+    {
+      "edition": "switchyard",
+      "zip": "solidmint-switchyard.zip",
+      "sha256": "2e10b5418f087f50ba1e29a635c4f3edc5f3417e7a666ddab3ea1f2c13a49a57",
+      "measurements": [
+        {
+          "size": "compact",
+          "route": "/",
+          "width": 320,
+          "fit": "contain",
+          "palette": "ocean",
+          "cards": 8,
+          "widest": 137.40625,
+          "tallest": 262.890625,
+          "tallestImage": 84
+        },
+        {
+          "size": "standard",
+          "route": "/",
+          "width": 320,
+          "fit": "contain",
+          "palette": "ocean",
+          "cards": 8,
+          "widest": 136.21875,
+          "tallest": 274.890625,
+          "tallestImage": 96
+        },
+        {
+          "size": "roomy",
+          "route": "/",
+          "width": 320,
+          "fit": "cover",
+          "palette": "ocean",
+          "cards": 8,
+          "widest": 135.40625,
+          "tallest": 278.890625,
+          "tallestImage": 100
+        }
+      ]
+    }
+  ]
+}
