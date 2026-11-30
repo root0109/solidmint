@@ -1,0 +1,27 @@
+name: Solidmint WooCommerce theme packages
+
+on:
+  push:
+    paths:
+      - 'woo/**'
+      - '.github/workflows/woocommerce.yml'
+  pull_request:
+    paths:
+      - 'woo/**'
+      - '.github/workflows/woocommerce.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  packages:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - run: python3 -B woo/build.py
+      - run: find woo/theme -type f -name '*.php' -print0 | xargs -0 -n1 php -l
+      - run: find woo/theme woo/qa -type f \( -name '*.js' -o -name '*.cjs' \) -not -path '*/node_modules/*' -print0 | xargs -0 -n1 node --check

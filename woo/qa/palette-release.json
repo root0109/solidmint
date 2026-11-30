@@ -1,0 +1,1461 @@
+{
+  "customizer": true,
+  "editions": [
+    {
+      "edition": "bazaar",
+      "zip": "solidmint-bazaar.zip",
+      "sha256": "fb94a99c48f7ff2d177639cb6da0ee4f5e58f53230bac4742e38c4e6eda3cc0d",
+      "cases": [
+        {
+          "profile": "original",
+          "route": "/cart/",
+          "width": 320
+        },
+        {
+          "profile": "original",
+          "route": "/returns/",
+          "width": 1440
+        },
+        {
+          "profile": "original",
+          "route": "/shop/",
+          "width": 768
+        },
+        {
+          "profile": "original",
+          "route": "/",
+          "width": 320
+        },
+        {
+          "profile": "original",
+          "route": "/my-account/",
+          "width": 320
+        },
+        {
+          "profile": "original",
+          "route": "/product/dummy-devotional-study/",
+          "width": 1440
+        },
+        {
+          "profile": "original",
+          "route": "/checkout/",
+          "width": 768
+        },
+        {
+          "profile": "ocean",
+          "route": "/product/dummy-devotional-study/",
+          "width": 320
+        },
+        {
+          "profile": "ocean",
+          "route": "/returns/",
+          "width": 320
+        },
+        {
+          "profile": "ocean",
+          "route": "/my-account/",
+          "width": 768
+        },
+        {
+          "profile": "ocean",
+          "route": "/",
+          "width": 768
+        },
+        {
+          "profile": "ocean",
+          "route": "/shop/",
+          "width": 1440
+        },
+        {
+          "profile": "ocean",
+          "route": "/checkout/",
+          "width": 1440
+        },
+        {
+          "profile": "ocean",
+          "route": "/cart/",
+          "width": 768
+        },
+        {
+          "profile": "forest",
+          "route": "/shop/",
+          "width": 320
+        },
+        {
+          "profile": "forest",
+          "route": "/returns/",
+          "width": 768
+        },
+        {
+          "profile": "forest",
+          "route": "/product/dummy-devotional-study/",
+          "width": 768
+        },
+        {
+          "profile": "forest",
+          "route": "/my-account/",
+          "width": 1440
+        },
+        {
+          "profile": "forest",
+          "route": "/",
+          "width": 1440
+        },
+        {
+          "profile": "forest",
+          "route": "/checkout/",
+          "width": 320
+        },
+        {
+          "profile": "forest",
+          "route": "/cart/",
+          "width": 1440
+        },
+        {
+          "profile": "plum",
+          "route": "/shop/",
+          "width": 768
+        },
+        {
+          "profile": "plum",
+          "route": "/",
+          "width": 320
+        },
+        {
+          "profile": "plum",
+          "route": "/returns/",
+          "width": 1440
+        },
+        {
+          "profile": "plum",
+          "route": "/product/dummy-devotional-study/",
+          "width": 1440
+        },
+        {
+          "profile": "plum",
+          "route": "/my-account/",
+          "width": 320
+        },
+        {
+          "profile": "plum",
+          "route": "/cart/",
+          "width": 320
+        },
+        {
+          "profile": "plum",
+          "route": "/checkout/",
+          "width": 768
+        },
+        {
+          "profile": "terracotta",
+          "route": "/shop/",
+          "width": 1440
+        },
+        {
+          "profile": "terracotta",
+          "route": "/my-account/",
+          "width": 768
+        },
+        {
+          "profile": "terracotta",
+          "route": "/",
+          "width": 768
+        },
+        {
+          "profile": "terracotta",
+          "route": "/returns/",
+          "width": 320
+        },
+        {
+          "profile": "terracotta",
+          "route": "/product/dummy-devotional-study/",
+          "width": 320
+        },
+        {
+          "profile": "terracotta",
+          "route": "/checkout/",
+          "width": 1440
+        },
+        {
+          "profile": "terracotta",
+          "route": "/cart/",
+          "width": 768
+        }
+      ]
+    },
+    {
+      "edition": "market",
+      "zip": "solidmint-market.zip",
+      "sha256": "67e142bc9b00cfbe31a4035a80c2975ccfe72d37bd475bbe5c6c25c257c70501",
+      "cases": [
+        {
+          "profile": "original",
+          "route": "/shop/",
+          "width": 768
+        },
+        {
+          "profile": "original",
+          "route": "/",
+          "width": 320
+        },
+        {
+          "profile": "original",
+          "route": "/product/dummy-devotional-study/",
+          "width": 1440
+        },
+        {
+          "profile": "original",
+          "route": "/returns/",
+          "width": 1440
+        },
+        {
+          "profile": "original",
+          "route": "/my-account/",
+          "width": 320
+        },
+        {
+          "profile": "original",
+          "route": "/cart/",
+          "width": 320
+        },
+        {
+          "profile": "original",
+          "route": "/checkout/",
+          "width": 768
+        },
+        {
+          "profile": "ocean",
+          "route": "/returns/",
+          "width": 320
+        },
+        {
+          "profile": "ocean",
+          "route": "/",
+          "width": 768
+        },
+        {
+          "profile": "ocean",
+          "route": "/my-account/",
+          "width": 768
+        },
+        {
+          "profile": "ocean",
+          "route": "/shop/",
+          "width": 1440
+        },
+        {
+          "profile": "ocean",
+          "route": "/product/dummy-devotional-study/",
+          "width": 320
+        },
+        {
+          "profile": "ocean",
+          "route": "/cart/",
+          "width": 768
+        },
+        {
+          "profile": "ocean",
+          "route": "/checkout/",
+          "width": 1440
+        },
+        {
+          "profile": "forest",
+          "route": "/shop/",
+          "width": 320
+        },
+        {
+          "profile": "forest",
+          "route": "/my-account/",
+          "width": 1440
+        },
+        {
+          "profile": "forest",
+          "route": "/",
+          "width": 1440
+        },
+        {
+          "profile": "forest",
+          "route": "/returns/",
+          "width": 768
+        },
+        {
+          "profile": "forest",
+          "route": "/product/dummy-devotional-study/",
+          "width": 768
+        },
+        {
+          "profile": "forest",
+          "route": "/cart/",
+          "width": 1440
+        },
+        {
+          "profile": "forest",
+          "route": "/checkout/",
+          "width": 320
+        },
+        {
+          "profile": "plum",
+          "route": "/shop/",
+          "width": 768
+        },
+        {
+          "profile": "plum",
+          "route": "/my-account/",
+          "width": 320
+        },
+        {
+          "profile": "plum",
+          "route": "/",
+          "width": 320
+        },
+        {
+          "profile": "plum",
+          "route": "/product/dummy-devotional-study/",
+          "width": 1440
+        },
+        {
+          "profile": "plum",
+          "route": "/returns/",
+          "width": 1440
+        },
+        {
+          "profile": "plum",
+          "route": "/cart/",
+          "width": 320
+        },
+        {
+          "profile": "plum",
+          "route": "/checkout/",
+          "width": 768
+        },
+        {
+          "profile": "terracotta",
+          "route": "/shop/",
+          "width": 1440
+        },
+        {
+          "profile": "terracotta",
+          "route": "/",
+          "width": 768
+        },
+        {
+          "profile": "terracotta",
+          "route": "/my-account/",
+          "width": 768
+        },
+        {
+          "profile": "terracotta",
+          "route": "/returns/",
+          "width": 320
+        },
+        {
+          "profile": "terracotta",
+          "route": "/product/dummy-devotional-study/",
+          "width": 320
+        },
+        {
+          "profile": "terracotta",
+          "route": "/cart/",
+          "width": 768
+        },
+        {
+          "profile": "terracotta",
+          "route": "/checkout/",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "edition": "atlas",
+      "zip": "solidmint-atlas.zip",
+      "sha256": "6c06fe8e7dd755c02f5c44ab2e54f74f3ea931a80f2987a72249e1641943b979",
+      "cases": [
+        {
+          "profile": "original",
+          "route": "/shop/",
+          "width": 768
+        },
+        {
+          "profile": "original",
+          "route": "/",
+          "width": 320
+        },
+        {
+          "profile": "original",
+          "route": "/returns/",
+          "width": 1440
+        },
+        {
+          "profile": "original",
+          "route": "/product/dummy-devotional-study/",
+          "width": 1440
+        },
+        {
+          "profile": "original",
+          "route": "/my-account/",
+          "width": 320
+        },
+        {
+          "profile": "original",
+          "route": "/cart/",
+          "width": 320
+        },
+        {
+          "profile": "original",
+          "route": "/checkout/",
+          "width": 768
+        },
+        {
+          "profile": "ocean",
+          "route": "/shop/",
+          "width": 1440
+        },
+        {
+          "profile": "ocean",
+          "route": "/",
+          "width": 768
+        },
+        {
+          "profile": "ocean",
+          "route": "/returns/",
+          "width": 320
+        },
+        {
+          "profile": "ocean",
+          "route": "/product/dummy-devotional-study/",
+          "width": 320
+        },
+        {
+          "profile": "ocean",
+          "route": "/my-account/",
+          "width": 768
+        },
+        {
+          "profile": "ocean",
+          "route": "/cart/",
+          "width": 768
+        },
+        {
+          "profile": "ocean",
+          "route": "/checkout/",
+          "width": 1440
+        },
+        {
+          "profile": "forest",
+          "route": "/",
+          "width": 1440
+        },
+        {
+          "profile": "forest",
+          "route": "/product/dummy-devotional-study/",
+          "width": 768
+        },
+        {
+          "profile": "forest",
+          "route": "/my-account/",
+          "width": 1440
+        },
+        {
+          "profile": "forest",
+          "route": "/shop/",
+          "width": 320
+        },
+        {
+          "profile": "forest",
+          "route": "/returns/",
+          "width": 768
+        },
+        {
+          "profile": "forest",
+          "route": "/cart/",
+          "width": 1440
+        },
+        {
+          "profile": "forest",
+          "route": "/checkout/",
+          "width": 320
+        },
+        {
+          "profile": "plum",
+          "route": "/shop/",
+          "width": 768
+        },
+        {
+          "profile": "plum",
+          "route": "/product/dummy-devotional-study/",
+          "width": 1440
+        },
+        {
+          "profile": "plum",
+          "route": "/returns/",
+          "width": 1440
+        },
+        {
+          "profile": "plum",
+          "route": "/",
+          "width": 320
+        },
+        {
+          "profile": "plum",
+          "route": "/my-account/",
+          "width": 320
+        },
+        {
+          "profile": "plum",
+          "route": "/checkout/",
+          "width": 768
+        },
+        {
+          "profile": "plum",
+          "route": "/cart/",
+          "width": 320
+        },
+        {
+          "profile": "terracotta",
+          "route": "/",
+          "width": 768
+        },
+        {
+          "profile": "terracotta",
+          "route": "/product/dummy-devotional-study/",
+          "width": 320
+        },
+        {
+          "profile": "terracotta",
+          "route": "/shop/",
+          "width": 1440
+        },
+        {
+          "profile": "terracotta",
+          "route": "/returns/",
+          "width": 320
+        },
+        {
+          "profile": "terracotta",
+          "route": "/my-account/",
+          "width": 768
+        },
+        {
+          "profile": "terracotta",
+          "route": "/cart/",
+          "width": 768
+        },
+        {
+          "profile": "terracotta",
+          "route": "/checkout/",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "edition": "gridline",
+      "zip": "solidmint-gridline.zip",
+      "sha256": "9c77d94ec29487bd55d0c70ab308dbf609d28fa6f70b2a7d8898d6d0b0e6f9c5",
+      "cases": [
+        {
+          "profile": "original",
+          "route": "/shop/",
+          "width": 768
+        },
+        {
+          "profile": "original",
+          "route": "/product/dummy-devotional-study/",
+          "width": 1440
+        },
+        {
+          "profile": "original",
+          "route": "/",
+          "width": 320
+        },
+        {
+          "profile": "original",
+          "route": "/returns/",
+          "width": 1440
+        },
+        {
+          "profile": "original",
+          "route": "/my-account/",
+          "width": 320
+        },
+        {
+          "profile": "original",
+          "route": "/cart/",
+          "width": 320
+        },
+        {
+          "profile": "original",
+          "route": "/checkout/",
+          "width": 768
+        },
+        {
+          "profile": "ocean",
+          "route": "/my-account/",
+          "width": 768
+        },
+        {
+          "profile": "ocean",
+          "route": "/",
+          "width": 768
+        },
+        {
+          "profile": "ocean",
+          "route": "/shop/",
+          "width": 1440
+        },
+        {
+          "profile": "ocean",
+          "route": "/cart/",
+          "width": 768
+        },
+        {
+          "profile": "ocean",
+          "route": "/returns/",
+          "width": 320
+        },
+        {
+          "profile": "ocean",
+          "route": "/product/dummy-devotional-study/",
+          "width": 320
+        },
+        {
+          "profile": "ocean",
+          "route": "/checkout/",
+          "width": 1440
+        },
+        {
+          "profile": "forest",
+          "route": "/returns/",
+          "width": 768
+        },
+        {
+          "profile": "forest",
+          "route": "/product/dummy-devotional-study/",
+          "width": 768
+        },
+        {
+          "profile": "forest",
+          "route": "/my-account/",
+          "width": 1440
+        },
+        {
+          "profile": "forest",
+          "route": "/",
+          "width": 1440
+        },
+        {
+          "profile": "forest",
+          "route": "/shop/",
+          "width": 320
+        },
+        {
+          "profile": "forest",
+          "route": "/cart/",
+          "width": 1440
+        },
+        {
+          "profile": "forest",
+          "route": "/checkout/",
+          "width": 320
+        },
+        {
+          "profile": "plum",
+          "route": "/shop/",
+          "width": 768
+        },
+        {
+          "profile": "plum",
+          "route": "/",
+          "width": 320
+        },
+        {
+          "profile": "plum",
+          "route": "/my-account/",
+          "width": 320
+        },
+        {
+          "profile": "plum",
+          "route": "/product/dummy-devotional-study/",
+          "width": 1440
+        },
+        {
+          "profile": "plum",
+          "route": "/returns/",
+          "width": 1440
+        },
+        {
+          "profile": "plum",
+          "route": "/cart/",
+          "width": 320
+        },
+        {
+          "profile": "plum",
+          "route": "/checkout/",
+          "width": 768
+        },
+        {
+          "profile": "terracotta",
+          "route": "/shop/",
+          "width": 1440
+        },
+        {
+          "profile": "terracotta",
+          "route": "/",
+          "width": 768
+        },
+        {
+          "profile": "terracotta",
+          "route": "/returns/",
+          "width": 320
+        },
+        {
+          "profile": "terracotta",
+          "route": "/my-account/",
+          "width": 768
+        },
+        {
+          "profile": "terracotta",
+          "route": "/product/dummy-devotional-study/",
+          "width": 320
+        },
+        {
+          "profile": "terracotta",
+          "route": "/cart/",
+          "width": 768
+        },
+        {
+          "profile": "terracotta",
+          "route": "/checkout/",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "edition": "exchange",
+      "zip": "solidmint-exchange.zip",
+      "sha256": "ee3630e65d913076bb23febda2a993401ee4e960a289d64da786ef4de4a5baef",
+      "cases": [
+        {
+          "profile": "original",
+          "route": "/returns/",
+          "width": 1440
+        },
+        {
+          "profile": "original",
+          "route": "/",
+          "width": 320
+        },
+        {
+          "profile": "original",
+          "route": "/my-account/",
+          "width": 320
+        },
+        {
+          "profile": "original",
+          "route": "/shop/",
+          "width": 768
+        },
+        {
+          "profile": "original",
+          "route": "/product/dummy-devotional-study/",
+          "width": 1440
+        },
+        {
+          "profile": "original",
+          "route": "/checkout/",
+          "width": 768
+        },
+        {
+          "profile": "original",
+          "route": "/cart/",
+          "width": 320
+        },
+        {
+          "profile": "ocean",
+          "route": "/",
+          "width": 768
+        },
+        {
+          "profile": "ocean",
+          "route": "/product/dummy-devotional-study/",
+          "width": 320
+        },
+        {
+          "profile": "ocean",
+          "route": "/my-account/",
+          "width": 768
+        },
+        {
+          "profile": "ocean",
+          "route": "/shop/",
+          "width": 1440
+        },
+        {
+          "profile": "ocean",
+          "route": "/returns/",
+          "width": 320
+        },
+        {
+          "profile": "ocean",
+          "route": "/cart/",
+          "width": 768
+        },
+        {
+          "profile": "ocean",
+          "route": "/checkout/",
+          "width": 1440
+        },
+        {
+          "profile": "forest",
+          "route": "/returns/",
+          "width": 768
+        },
+        {
+          "profile": "forest",
+          "route": "/",
+          "width": 1440
+        },
+        {
+          "profile": "forest",
+          "route": "/shop/",
+          "width": 320
+        },
+        {
+          "profile": "forest",
+          "route": "/product/dummy-devotional-study/",
+          "width": 768
+        },
+        {
+          "profile": "forest",
+          "route": "/my-account/",
+          "width": 1440
+        },
+        {
+          "profile": "forest",
+          "route": "/cart/",
+          "width": 1440
+        },
+        {
+          "profile": "forest",
+          "route": "/checkout/",
+          "width": 320
+        },
+        {
+          "profile": "plum",
+          "route": "/",
+          "width": 320
+        },
+        {
+          "profile": "plum",
+          "route": "/shop/",
+          "width": 768
+        },
+        {
+          "profile": "plum",
+          "route": "/returns/",
+          "width": 1440
+        },
+        {
+          "profile": "plum",
+          "route": "/product/dummy-devotional-study/",
+          "width": 1440
+        },
+        {
+          "profile": "plum",
+          "route": "/my-account/",
+          "width": 320
+        },
+        {
+          "profile": "plum",
+          "route": "/checkout/",
+          "width": 768
+        },
+        {
+          "profile": "plum",
+          "route": "/cart/",
+          "width": 320
+        },
+        {
+          "profile": "terracotta",
+          "route": "/shop/",
+          "width": 1440
+        },
+        {
+          "profile": "terracotta",
+          "route": "/",
+          "width": 768
+        },
+        {
+          "profile": "terracotta",
+          "route": "/returns/",
+          "width": 320
+        },
+        {
+          "profile": "terracotta",
+          "route": "/my-account/",
+          "width": 768
+        },
+        {
+          "profile": "terracotta",
+          "route": "/product/dummy-devotional-study/",
+          "width": 320
+        },
+        {
+          "profile": "terracotta",
+          "route": "/checkout/",
+          "width": 1440
+        },
+        {
+          "profile": "terracotta",
+          "route": "/cart/",
+          "width": 768
+        }
+      ]
+    },
+    {
+      "edition": "blockparty",
+      "zip": "solidmint-blockparty.zip",
+      "sha256": "ba48ddc21d86d30f6f514300ada341d5863d9e95ebc71202791371016b5508b0",
+      "cases": [
+        {
+          "profile": "original",
+          "route": "/",
+          "width": 320
+        },
+        {
+          "profile": "original",
+          "route": "/my-account/",
+          "width": 320
+        },
+        {
+          "profile": "original",
+          "route": "/product/dummy-devotional-study/",
+          "width": 1440
+        },
+        {
+          "profile": "original",
+          "route": "/returns/",
+          "width": 1440
+        },
+        {
+          "profile": "original",
+          "route": "/shop/",
+          "width": 768
+        },
+        {
+          "profile": "original",
+          "route": "/cart/",
+          "width": 320
+        },
+        {
+          "profile": "original",
+          "route": "/checkout/",
+          "width": 768
+        },
+        {
+          "profile": "ocean",
+          "route": "/shop/",
+          "width": 1440
+        },
+        {
+          "profile": "ocean",
+          "route": "/",
+          "width": 768
+        },
+        {
+          "profile": "ocean",
+          "route": "/returns/",
+          "width": 320
+        },
+        {
+          "profile": "ocean",
+          "route": "/product/dummy-devotional-study/",
+          "width": 320
+        },
+        {
+          "profile": "ocean",
+          "route": "/my-account/",
+          "width": 768
+        },
+        {
+          "profile": "ocean",
+          "route": "/cart/",
+          "width": 768
+        },
+        {
+          "profile": "ocean",
+          "route": "/checkout/",
+          "width": 1440
+        },
+        {
+          "profile": "forest",
+          "route": "/returns/",
+          "width": 768
+        },
+        {
+          "profile": "forest",
+          "route": "/product/dummy-devotional-study/",
+          "width": 768
+        },
+        {
+          "profile": "forest",
+          "route": "/",
+          "width": 1440
+        },
+        {
+          "profile": "forest",
+          "route": "/my-account/",
+          "width": 1440
+        },
+        {
+          "profile": "forest",
+          "route": "/shop/",
+          "width": 320
+        },
+        {
+          "profile": "forest",
+          "route": "/cart/",
+          "width": 1440
+        },
+        {
+          "profile": "forest",
+          "route": "/checkout/",
+          "width": 320
+        },
+        {
+          "profile": "plum",
+          "route": "/shop/",
+          "width": 768
+        },
+        {
+          "profile": "plum",
+          "route": "/my-account/",
+          "width": 320
+        },
+        {
+          "profile": "plum",
+          "route": "/",
+          "width": 320
+        },
+        {
+          "profile": "plum",
+          "route": "/returns/",
+          "width": 1440
+        },
+        {
+          "profile": "plum",
+          "route": "/product/dummy-devotional-study/",
+          "width": 1440
+        },
+        {
+          "profile": "plum",
+          "route": "/checkout/",
+          "width": 768
+        },
+        {
+          "profile": "plum",
+          "route": "/cart/",
+          "width": 320
+        },
+        {
+          "profile": "terracotta",
+          "route": "/product/dummy-devotional-study/",
+          "width": 320
+        },
+        {
+          "profile": "terracotta",
+          "route": "/",
+          "width": 768
+        },
+        {
+          "profile": "terracotta",
+          "route": "/returns/",
+          "width": 320
+        },
+        {
+          "profile": "terracotta",
+          "route": "/my-account/",
+          "width": 768
+        },
+        {
+          "profile": "terracotta",
+          "route": "/shop/",
+          "width": 1440
+        },
+        {
+          "profile": "terracotta",
+          "route": "/cart/",
+          "width": 768
+        },
+        {
+          "profile": "terracotta",
+          "route": "/checkout/",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "edition": "gather",
+      "zip": "solidmint-gather.zip",
+      "sha256": "6b8ab3ca9b040230f43852ac523d8aa1a4da7bfb3e0583f97b0acd933283db45",
+      "cases": [
+        {
+          "profile": "original",
+          "route": "/",
+          "width": 320
+        },
+        {
+          "profile": "original",
+          "route": "/returns/",
+          "width": 1440
+        },
+        {
+          "profile": "original",
+          "route": "/product/dummy-devotional-study/",
+          "width": 1440
+        },
+        {
+          "profile": "original",
+          "route": "/shop/",
+          "width": 768
+        },
+        {
+          "profile": "original",
+          "route": "/my-account/",
+          "width": 320
+        },
+        {
+          "profile": "original",
+          "route": "/checkout/",
+          "width": 768
+        },
+        {
+          "profile": "original",
+          "route": "/cart/",
+          "width": 320
+        },
+        {
+          "profile": "ocean",
+          "route": "/product/dummy-devotional-study/",
+          "width": 320
+        },
+        {
+          "profile": "ocean",
+          "route": "/",
+          "width": 768
+        },
+        {
+          "profile": "ocean",
+          "route": "/my-account/",
+          "width": 768
+        },
+        {
+          "profile": "ocean",
+          "route": "/shop/",
+          "width": 1440
+        },
+        {
+          "profile": "ocean",
+          "route": "/returns/",
+          "width": 320
+        },
+        {
+          "profile": "ocean",
+          "route": "/cart/",
+          "width": 768
+        },
+        {
+          "profile": "ocean",
+          "route": "/checkout/",
+          "width": 1440
+        },
+        {
+          "profile": "forest",
+          "route": "/shop/",
+          "width": 320
+        },
+        {
+          "profile": "forest",
+          "route": "/",
+          "width": 1440
+        },
+        {
+          "profile": "forest",
+          "route": "/returns/",
+          "width": 768
+        },
+        {
+          "profile": "forest",
+          "route": "/my-account/",
+          "width": 1440
+        },
+        {
+          "profile": "forest",
+          "route": "/product/dummy-devotional-study/",
+          "width": 768
+        },
+        {
+          "profile": "forest",
+          "route": "/cart/",
+          "width": 1440
+        },
+        {
+          "profile": "forest",
+          "route": "/checkout/",
+          "width": 320
+        },
+        {
+          "profile": "plum",
+          "route": "/",
+          "width": 320
+        },
+        {
+          "profile": "plum",
+          "route": "/returns/",
+          "width": 1440
+        },
+        {
+          "profile": "plum",
+          "route": "/shop/",
+          "width": 768
+        },
+        {
+          "profile": "plum",
+          "route": "/product/dummy-devotional-study/",
+          "width": 1440
+        },
+        {
+          "profile": "plum",
+          "route": "/my-account/",
+          "width": 320
+        },
+        {
+          "profile": "plum",
+          "route": "/cart/",
+          "width": 320
+        },
+        {
+          "profile": "plum",
+          "route": "/checkout/",
+          "width": 768
+        },
+        {
+          "profile": "terracotta",
+          "route": "/",
+          "width": 768
+        },
+        {
+          "profile": "terracotta",
+          "route": "/shop/",
+          "width": 1440
+        },
+        {
+          "profile": "terracotta",
+          "route": "/my-account/",
+          "width": 768
+        },
+        {
+          "profile": "terracotta",
+          "route": "/product/dummy-devotional-study/",
+          "width": 320
+        },
+        {
+          "profile": "terracotta",
+          "route": "/returns/",
+          "width": 320
+        },
+        {
+          "profile": "terracotta",
+          "route": "/cart/",
+          "width": 768
+        },
+        {
+          "profile": "terracotta",
+          "route": "/checkout/",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "edition": "switchyard",
+      "zip": "solidmint-switchyard.zip",
+      "sha256": "e5fcb5edf3a8849db01edc2a5b009813b710f923f581cc3fe652d0a256dc8182",
+      "cases": [
+        {
+          "profile": "original",
+          "route": "/",
+          "width": 320
+        },
+        {
+          "profile": "original",
+          "route": "/shop/",
+          "width": 768
+        },
+        {
+          "profile": "original",
+          "route": "/returns/",
+          "width": 1440
+        },
+        {
+          "profile": "original",
+          "route": "/my-account/",
+          "width": 320
+        },
+        {
+          "profile": "original",
+          "route": "/product/dummy-devotional-study/",
+          "width": 1440
+        },
+        {
+          "profile": "original",
+          "route": "/checkout/",
+          "width": 768
+        },
+        {
+          "profile": "original",
+          "route": "/cart/",
+          "width": 320
+        },
+        {
+          "profile": "ocean",
+          "route": "/",
+          "width": 768
+        },
+        {
+          "profile": "ocean",
+          "route": "/my-account/",
+          "width": 768
+        },
+        {
+          "profile": "ocean",
+          "route": "/shop/",
+          "width": 1440
+        },
+        {
+          "profile": "ocean",
+          "route": "/returns/",
+          "width": 320
+        },
+        {
+          "profile": "ocean",
+          "route": "/product/dummy-devotional-study/",
+          "width": 320
+        },
+        {
+          "profile": "ocean",
+          "route": "/checkout/",
+          "width": 1440
+        },
+        {
+          "profile": "ocean",
+          "route": "/cart/",
+          "width": 768
+        },
+        {
+          "profile": "forest",
+          "route": "/returns/",
+          "width": 768
+        },
+        {
+          "profile": "forest",
+          "route": "/",
+          "width": 1440
+        },
+        {
+          "profile": "forest",
+          "route": "/product/dummy-devotional-study/",
+          "width": 768
+        },
+        {
+          "profile": "forest",
+          "route": "/shop/",
+          "width": 320
+        },
+        {
+          "profile": "forest",
+          "route": "/my-account/",
+          "width": 1440
+        },
+        {
+          "profile": "forest",
+          "route": "/cart/",
+          "width": 1440
+        },
+        {
+          "profile": "forest",
+          "route": "/checkout/",
+          "width": 320
+        },
+        {
+          "profile": "plum",
+          "route": "/my-account/",
+          "width": 320
+        },
+        {
+          "profile": "plum",
+          "route": "/",
+          "width": 320
+        },
+        {
+          "profile": "plum",
+          "route": "/shop/",
+          "width": 768
+        },
+        {
+          "profile": "plum",
+          "route": "/product/dummy-devotional-study/",
+          "width": 1440
+        },
+        {
+          "profile": "plum",
+          "route": "/returns/",
+          "width": 1440
+        },
+        {
+          "profile": "plum",
+          "route": "/cart/",
+          "width": 320
+        },
+        {
+          "profile": "plum",
+          "route": "/checkout/",
+          "width": 768
+        },
+        {
+          "profile": "terracotta",
+          "route": "/",
+          "width": 768
+        },
+        {
+          "profile": "terracotta",
+          "route": "/shop/",
+          "width": 1440
+        },
+        {
+          "profile": "terracotta",
+          "route": "/returns/",
+          "width": 320
+        },
+        {
+          "profile": "terracotta",
+          "route": "/my-account/",
+          "width": 768
+        },
+        {
+          "profile": "terracotta",
+          "route": "/product/dummy-devotional-study/",
+          "width": 320
+        },
+        {
+          "profile": "terracotta",
+          "route": "/checkout/",
+          "width": 1440
+        },
+        {
+          "profile": "terracotta",
+          "route": "/cart/",
+          "width": 768
+        }
+      ]
+    }
+  ]
+}

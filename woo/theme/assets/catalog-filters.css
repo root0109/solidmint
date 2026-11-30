@@ -1,0 +1,62 @@
+.shop-catalog-categories { margin-block: 1rem; }
+.shop-catalog-categories ul, .shop-facet-group ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+.shop-catalog-categories li, .shop-facet-group li { min-width: 0; max-width: 100%; }
+.shop-catalog-categories a, .shop-facet-group a {
+  display: flex;
+  align-items: center;
+  gap: .25rem;
+  min-height: 2.75rem;
+  padding: .35rem .7rem;
+  border: 1px solid var(--shop-edge);
+  border-radius: var(--shop-control-radius);
+  color: var(--shop-ink);
+  background: var(--shop-paper);
+  font-size: .875rem;
+  text-decoration: none;
+}
+.shop-catalog-categories a:hover, .shop-facet-group a:hover { border-color: var(--shop-action); text-decoration: underline; }
+.shop-facet-group .is-selected { border-color: var(--shop-action); color: var(--shop-action); font-weight: 700; }
+
+.shop-facets {
+  clear: both;
+  margin-block: 1rem;
+  border: 1px solid var(--shop-edge);
+  border-radius: var(--shop-panel-radius);
+  background: var(--shop-paper);
+}
+.shop-facets > summary { min-height: 2.75rem; padding: .65rem .9rem; font-weight: 700; }
+.shop-facets-count { margin-inline-start: .45rem; color: var(--shop-action); font-size: .875rem; }
+.shop-facets-content { padding: .9rem; border-top: 1px solid var(--shop-edge); }
+.shop-facet-form { display: flex; flex-wrap: wrap; align-items: end; gap: .8rem 1.15rem; }
+.shop-facet-form > label, .shop-facet-price label { display: grid; gap: .25rem; font-size: .875rem; }
+.shop-facet-form > label { min-width: 0; }
+.shop-facet-form > label, .shop-facet-price { flex: 1 1 min(10rem, 100%); }
+.shop-facet-form > label, .shop-facet-price legend, .shop-facet-group h2 { font-weight: 700; }
+.shop-facet-price { padding: 0; margin: 0; min-width: 0; border: 0; }
+.shop-facet-price legend { padding: 0; margin-block-end: .2rem; font-size: .875rem; }
+.shop-facet-price > div { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .45rem; }
+.shop-facet-form :is(input, select) { width: 100%; min-height: 2.75rem; font-weight: 400; }
+.shop-facet-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .55rem .85rem; }
+.shop-facet-actions button {
+  min-height: 2.75rem;
+  padding: .45rem .8rem;
+  border: 1px solid var(--shop-action);
+  border-radius: var(--shop-control-radius);
+  background: var(--shop-action);
+  color: var(--shop-paper);
+  font-weight: 700;
+}
+.shop-facet-actions a { display: inline-flex; align-items: center; min-height: 2.75rem; }
+.shop-facet-group { margin-block-start: .85rem; }
+.shop-facet-group h2 { margin-block: 0 .35rem; font: 700 .875rem/1.35 var(--shop-font); }
+
+@media (max-width: 550px) {
+  .shop-facet-form > label, .shop-facet-price, .shop-facet-actions { flex-basis: 100%; }
+}

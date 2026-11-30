@@ -1,0 +1,12 @@
+.shop-order-care { clear: both; margin-block: 2rem; padding: clamp(1rem,3vw,1.5rem); border: 1px solid var(--shop-edge); border-radius: .3rem; background: var(--shop-paper); color: var(--shop-ink); scroll-margin-top: 1.5rem; }
+.shop-order-care h2 { margin-top: 0; font-size: clamp(1.4rem,3vw,2rem); }
+.shop-order-care h3 { margin-top: 1.75rem; font-size: 1.12rem; }
+.shop-order-care form { max-width: 44rem; }
+.shop-order-care label { display: block; margin-bottom: .4rem; font-weight: 700; }
+.shop-order-care :is(select,textarea) { display: block; width: 100%; min-height: 2.75rem; border-color: var(--shop-edge); background: var(--shop-paper); color: var(--shop-ink); }
+.shop-order-care textarea { resize: vertical; }
+.shop-order-care #solidmint-care-message-help { display: block; margin-top: .4rem; font-size: .9rem; }
+.shop-order-care button[type=submit] { min-height: 2.75rem; white-space: normal; }
+.shop-order-care-receipts { padding-inline-start: 1.25rem; }
+.shop-order-care-receipts li { margin-block: .75rem; overflow-wrap: anywhere; }
+@media (max-width: 480px) { .shop-order-care { padding: 1rem; } .shop-order-care button[type=submit] { width: 100%; } }

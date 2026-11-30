@@ -1,0 +1,22 @@
+{
+  "reviewed_on": "2026-11-23",
+  "reviewer": "Reviewer 1, independent of owner launch centre and catalogue overlay author",
+  "scope": "Final original-only owner launch centre, gallery interactions, two devotional catalogue lines, commissioning guide and seed import safeguards",
+  "checks": {
+    "link_integrity": "Parsed 14 HTML pages. Local href/src paths and cross-page fragments resolve inside the launch pack. The active gallery's ten IDs match the original asset registry. No file named as an archived Mia Ganesha or Embossify asset, and no stl-sourcing folder, was present in launch-pack",
+    "catalogue": "240 broad briefs across 12 departments, 10 linked original CAD candidates, 7 design families and 59 distinct non-home STL paths. The remaining 230 require original design work. All entries require sampling and release approval",
+    "devotional_lines": "All four devotional CAD-backed drafts carry only modern-devotional. The other 16 devotional draft briefs carry only traditional-devotional. Neither tag appears outside the devotional department. The owner page presents both lines as distinct collection directions",
+    "commissioning": ["Traditional Devotional family-shrine Ganesha", "Modern Devotional contemporary Ganesha refinement", "The Kite Maker collector character", "Courtyard Routes tabletop puzzle"],
+    "seed": "All 240 rows remain draft, unpublished and zero-stock with Shopify inventory tracking and overselling denied. The emitted seed omits prices. A disposable test with active, published, stocked and oversell-enabled values rebuilt to the same safe seed bytes. A canonical Price column was refused before any observed output changed"
+  },
+  "browser_retest": {
+    "method": "Microsoft Edge via Playwright, opened from the local filesystem at 390 and 1440 pixels",
+    "results": [
+      "Ten gallery CAD images loaded from production-original on both widths. No page errors, failed requests or horizontal overflow occurred",
+      "A Ganesha gallery link opened the Padma blessing study with its STL and provenance paths. A chess gallery link opened the Baoli Court study with nine referenced STL paths and provenance. Both detail images loaded; Escape closed both dialogs",
+      "The catalogue count starts at 240 and describes sampling and release approval",
+      "The independently calculated contribution fixture returned INR 296.60, then INR 351.60 with a negative INR 15 net freight subsidy. The calculator rejected a 100 percent failed-attempt input"
+    ]
+  },
+  "limits": "The audit verifies asset links, file scope, release labels and owner-facing behaviour. An actual Shopify import, publication, product photography, physical sampling and legal clearance remain pending. The canonical Price guard was exercised. The emitted seed contains neither the modern nor legacy price column."
+}

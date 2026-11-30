@@ -1,0 +1,23 @@
+# Indian marketplace price and demand checks
+
+Two benchmarks bear directly on the organizer and Ganesh candidates.
+
+- Stanley 1-93-980, a 30-drawer polypropylene workbench cabinet, was ₹1,149 with 4.1/5 from 148 ratings. It weighs 1.34 kg and can hang on a wall. A small desktop tool holder faces a substantial storage-capacity benchmark at this price. [Flipkart listing](https://1.www.flipkart.com/stanley-1-93-980-polypropylene-friction-work-bench-cabinet/p/itm78f67087cc2ee)
+- Flipkart SmartBuy 10 cm brass Ganesha was ₹1,426 with 4.8/5 from five ratings. Brass contributes to the value of the physical item. The evidence for a printed Ganesh clearing this price is weak. [Flipkart listing](https://www.flipkart.com/flipkart-smartbuy-brass-ganesha-idol-ganesh-murti-idols-statue-showpiece-decorative-10-cm/p/itmd0bee19c4127a)
+
+Checked 29 November 2026 using indexed Flipkart product pages. The search index included snapshots up to two months old. Amounts are displayed asking prices before conditional offers. Ratings can span discounts, variants and time periods. Sales volume, prices actually paid and unit margins remain unknown.
+
+- Palm Royal 14-inch rosewood chess set — ₹2,582. 4.8/5 from 11. [Flipkart listing](https://www.flipkart.com/palm-royal-handicrafts-14-inch-magnetic-wooden-chess-board-made-indian-rosewood-chessmen-2-extra-queen-game-accessories/p/itmd0992971cace6)
+- Morex wooden chess set — ₹1,430. 4.1/5 from 62. [Flipkart listing](https://www.flipkart.com/morex-handicrafts-best-wooden-quality-handmade-chess-set-board-premium-educational-games-game/p/itmc442f9d2a529c)
+- Smartivity mechanical hand kit — ₹1,028. 4.3/5 from 617. Conditional offer ₹928. [Flipkart listing](https://www.flipkart.com/smartivity-mechanical-hand-stem-steam-educational-diy-building-construction-activity-toy-game-kit-easy-instructions-experiment-play-learn-science-engineering-project-8-with-opposable-thumb/p/itm8c50321412bc0)
+- Smartivity mechanical hand, second listing — ₹878. 4.3/5 from 617. Treat the repeated count as one audience. [Flipkart listing](https://www.flipkart.com/smartivity-robotic-mechanical-hand-stem-diy-fun-toys-educational-construction-based-activity-game-kids-8-14-gifts-boys-girls-learn-science-engineering-project-made-india/p/itmd55b4248b0b94)
+- Homicraft 32 cm Buddha fountain — ₹1,791. No product rating count observed. [Flipkart listing](https://www.flipkart.com/homicraft-buddha-waterfall-tabletop-fountain-meditation-house-office-decor-decorative-showpiece-32-cm/p/itmded68744b4dae)
+- eCraftIndia 25.4 cm polyresin Buddha — ₹394. 4.1/5 from 1,091. [Flipkart listing](https://www.flipkart.com/ecraftindia-golden-orange-black-polyresin-meditating-lord-buddha-statue-decorative-showpiece-25-4-cm/p/itm341df5206cece)
+- Geniyo four-compartment desk organizer — ₹345. 4.3/5 from 15. [Flipkart listing](https://www.flipkart.com/geniyo-4-compartments-wooden-desk-organizer-pen-holder-stationary-organizer-office-supplies-storage-accessories/p/itm0d47b0cbd7d03)
+- MOVEX 16-inch magnetic chess set — ₹1,792. No product rating count observed. [Flipkart listing](https://www.flipkart.com/movex-morex-handmade-16-x-inch-magnetic-wooden-chess-board-set-pieces-educational-games/p/itmef4ec2921dabc)
+- 3D MIND personalized 20 cm moon lamp — ₹871. 4.8/5 from five. [Flipkart listing](https://www.flipkart.com/3d-mind-personalized-moon-lamp-custom-gift-non-rechargeable-1-colour-night-lamp/p/itm9be2be07585af)
+- Krishnam printed moon lamp — ₹906. No product rating count observed. [Flipkart listing](https://www.flipkart.com/krishnam-3d-moon-lamp-wooden-stand-warm-white-led-night-light-usb-c-rechargeable-table/p/itm39aa2647c525b)
+
+The strongest sampled premium signal is a complete chess set with board and storage. The mechanical hand sits near the threshold. The fountain adds a pump and finish. Generic organizers, moon lamps and standalone devotional figures face lower-priced competition. The wooden sets and mechanical kit are comparable purchases made with different methods. No sampled listing establishes factory-scale economics or sales of an exact printable file.
+
+Amazon India product pages for the [articulated crystal dragon](https://www.amazon.in/dp/B0CY4765G2) and [Smartivity mechanical hand](https://www.amazon.in/dp/B0B61TCWNS) were inaccessible to the browser. The ASINs came from [dragon price history](https://pricehistory.app/p/12-3d-printed-articulated-crystal-dragon-fidget-Fzwmxnw8) and [mechanical hand price history](https://pricehistory.app/p/smartivity-robotic-mechanical-hand-toy-kids-8-iAaw0fw8). Amazon prices, product ratings, best-seller rank and recent purchase counts remain unverified.

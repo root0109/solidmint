@@ -1,0 +1,178 @@
+[
+  {
+    "edition": "bazaar",
+    "zip": "solidmint-bazaar.zip",
+    "sha256": "86f91ccf220851049dd16b7e5269a0143b7fefb7d76218c434d514a95d26d393",
+    "widths": [
+      {
+        "width": 320,
+        "policy": "http://localhost:18080/returns/",
+        "status": 200
+      },
+      {
+        "width": 768,
+        "policy": "http://localhost:18080/returns/",
+        "status": 200
+      },
+      {
+        "width": 1440,
+        "policy": "http://localhost:18080/returns/",
+        "status": 200
+      }
+    ]
+  },
+  {
+    "edition": "market",
+    "zip": "solidmint-market.zip",
+    "sha256": "ff0166e8d6d8985fc0455cfb9a3ed727959e3c083ad7c6195ed8e8727363b755",
+    "widths": [
+      {
+        "width": 320,
+        "policy": "http://localhost:18080/returns/",
+        "status": 200
+      },
+      {
+        "width": 768,
+        "policy": "http://localhost:18080/returns/",
+        "status": 200
+      },
+      {
+        "width": 1440,
+        "policy": "http://localhost:18080/returns/",
+        "status": 200
+      }
+    ]
+  },
+  {
+    "edition": "atlas",
+    "zip": "solidmint-atlas.zip",
+    "sha256": "018a77fb052ed9adb74b2d11366ede1757f7854decd5c6b3c8ae98db797af255",
+    "widths": [
+      {
+        "width": 320,
+        "policy": "http://localhost:18080/returns/",
+        "status": 200
+      },
+      {
+        "width": 768,
+        "policy": "http://localhost:18080/returns/",
+        "status": 200
+      },
+      {
+        "width": 1440,
+        "policy": "http://localhost:18080/returns/",
+        "status": 200
+      }
+    ]
+  },
+  {
+    "edition": "gridline",
+    "zip": "solidmint-gridline.zip",
+    "sha256": "c0d9153754f5ea56ecc27b555e6ab7bc8077e86ba7ce05629cbdea2331686dae",
+    "widths": [
+      {
+        "width": 320,
+        "policy": "http://localhost:18080/returns/",
+        "status": 200
+      },
+      {
+        "width": 768,
+        "policy": "http://localhost:18080/returns/",
+        "status": 200
+      },
+      {
+        "width": 1440,
+        "policy": "http://localhost:18080/returns/",
+        "status": 200
+      }
+    ]
+  },
+  {
+    "edition": "exchange",
+    "zip": "solidmint-exchange.zip",
+    "sha256": "442c372732f7673d0c7bff3b3db1cb3b18919a748302c12cdf9730046a636ee3",
+    "widths": [
+      {
+        "width": 320,
+        "policy": "http://localhost:18080/returns/",
+        "status": 200
+      },
+      {
+        "width": 768,
+        "policy": "http://localhost:18080/returns/",
+        "status": 200
+      },
+      {
+        "width": 1440,
+        "policy": "http://localhost:18080/returns/",
+        "status": 200
+      }
+    ]
+  },
+  {
+    "edition": "blockparty",
+    "zip": "solidmint-blockparty.zip",
+    "sha256": "39f33916b4d14f05feb6282dd82f8f46e57b8775781dfcdb3aecb3cfa91a788d",
+    "widths": [
+      {
+        "width": 320,
+        "policy": "http://localhost:18080/returns/",
+        "status": 200
+      },
+      {
+        "width": 768,
+        "policy": "http://localhost:18080/returns/",
+        "status": 200
+      },
+      {
+        "width": 1440,
+        "policy": "http://localhost:18080/returns/",
+        "status": 200
+      }
+    ]
+  },
+  {
+    "edition": "gather",
+    "zip": "solidmint-gather.zip",
+    "sha256": "3b5b0475645fc7a0968b9d47812bcf2ce6e4e414f3238ab10cc1fc7db20385b7",
+    "widths": [
+      {
+        "width": 320,
+        "policy": "http://localhost:18080/returns/",
+        "status": 200
+      },
+      {
+        "width": 768,
+        "policy": "http://localhost:18080/returns/",
+        "status": 200
+      },
+      {
+        "width": 1440,
+        "policy": "http://localhost:18080/returns/",
+        "status": 200
+      }
+    ]
+  },
+  {
+    "edition": "switchyard",
+    "zip": "solidmint-switchyard.zip",
+    "sha256": "ff9c3c96094f8a7628d25729b88e86947061ed46699ba8cb6fc49a98b2038e87",
+    "widths": [
+      {
+        "width": 320,
+        "policy": "http://localhost:18080/returns/",
+        "status": 200
+      },
+      {
+        "width": 768,
+        "policy": "http://localhost:18080/returns/",
+        "status": 200
+      },
+      {
+        "width": 1440,
+        "policy": "http://localhost:18080/returns/",
+        "status": 200
+      }
+    ]
+  }
+]

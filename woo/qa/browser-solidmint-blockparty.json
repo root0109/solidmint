@@ -1,0 +1,931 @@
+{
+  "theme": "solidmint-blockparty",
+  "started": "2026-11-28T15:39:06.356Z",
+  "cases": [
+    {
+      "width": 320,
+      "route": "/",
+      "errors": [],
+      "status": 200,
+      "expectedStatus": 200,
+      "title": "Solidmint QA",
+      "canonicals": [
+        "http://localhost:18080/"
+      ],
+      "robots": [
+        "max-image-preview:large"
+      ],
+      "overflow": 0,
+      "brokenImages": []
+    },
+    {
+      "width": 320,
+      "route": "/shop/",
+      "errors": [],
+      "status": 200,
+      "expectedStatus": 200,
+      "title": "Shop – Solidmint QA",
+      "canonicals": [
+        "http://localhost:18080/shop/"
+      ],
+      "robots": [
+        "max-image-preview:large"
+      ],
+      "overflow": 0,
+      "brokenImages": []
+    },
+    {
+      "width": 320,
+      "route": "/product/qa-decorative-object/",
+      "errors": [],
+      "status": 200,
+      "expectedStatus": 200,
+      "title": "QA Decorative Object – Solidmint QA",
+      "canonicals": [
+        "http://localhost:18080/product/qa-decorative-object/"
+      ],
+      "robots": [
+        "max-image-preview:large"
+      ],
+      "overflow": 0,
+      "brokenImages": []
+    },
+    {
+      "width": 320,
+      "route": "/product/qa-colour-choice/",
+      "errors": [],
+      "status": 200,
+      "expectedStatus": 200,
+      "title": "QA Colour Choice – Solidmint QA",
+      "canonicals": [
+        "http://localhost:18080/product/qa-colour-choice/"
+      ],
+      "robots": [
+        "max-image-preview:large"
+      ],
+      "overflow": 0,
+      "brokenImages": []
+    },
+    {
+      "width": 320,
+      "route": "/product-category/qa-collection/",
+      "errors": [],
+      "status": 200,
+      "expectedStatus": 200,
+      "title": "QA Collection – Solidmint QA",
+      "canonicals": [
+        "http://localhost:18080/product-category/qa-collection/"
+      ],
+      "robots": [
+        "max-image-preview:large"
+      ],
+      "overflow": 0,
+      "brokenImages": []
+    },
+    {
+      "width": 320,
+      "route": "/?s=QA&post_type=product",
+      "errors": [],
+      "status": 200,
+      "expectedStatus": 200,
+      "title": "Search Results for “QA” – Solidmint QA",
+      "canonicals": [],
+      "robots": [
+        "noindex, follow, max-image-preview:large"
+      ],
+      "overflow": 0,
+      "brokenImages": []
+    },
+    {
+      "width": 320,
+      "route": "/cart/",
+      "errors": [],
+      "status": 200,
+      "expectedStatus": 200,
+      "title": "Cart – Solidmint QA",
+      "canonicals": [
+        "http://localhost:18080/cart/"
+      ],
+      "robots": [
+        "max-image-preview:large, noindex, follow"
+      ],
+      "overflow": 0,
+      "brokenImages": []
+    },
+    {
+      "width": 320,
+      "route": "/checkout/",
+      "errors": [],
+      "status": 200,
+      "expectedStatus": 200,
+      "title": "Cart – Solidmint QA",
+      "canonicals": [
+        "http://localhost:18080/cart/"
+      ],
+      "robots": [
+        "max-image-preview:large, noindex, follow"
+      ],
+      "overflow": 0,
+      "brokenImages": []
+    },
+    {
+      "width": 320,
+      "route": "/my-account/",
+      "errors": [],
+      "status": 200,
+      "expectedStatus": 200,
+      "title": "My account – Solidmint QA",
+      "canonicals": [
+        "http://localhost:18080/my-account/"
+      ],
+      "robots": [
+        "max-image-preview:large, noindex, follow"
+      ],
+      "overflow": 0,
+      "brokenImages": []
+    },
+    {
+      "width": 320,
+      "route": "/contact/",
+      "errors": [],
+      "status": 200,
+      "expectedStatus": 200,
+      "title": "Contact – Solidmint QA",
+      "canonicals": [
+        "http://localhost:18080/contact/"
+      ],
+      "robots": [
+        "max-image-preview:large"
+      ],
+      "overflow": 0,
+      "brokenImages": []
+    },
+    {
+      "width": 320,
+      "route": "/qa-missing-page-987/",
+      "errors": [],
+      "status": 404,
+      "expectedStatus": 404,
+      "title": "Page not found – Solidmint QA",
+      "canonicals": [],
+      "robots": [
+        "max-image-preview:large"
+      ],
+      "overflow": 0,
+      "brokenImages": []
+    },
+    {
+      "width": 390,
+      "route": "/",
+      "errors": [],
+      "status": 200,
+      "expectedStatus": 200,
+      "title": "Solidmint QA",
+      "canonicals": [
+        "http://localhost:18080/"
+      ],
+      "robots": [
+        "max-image-preview:large"
+      ],
+      "overflow": 0,
+      "brokenImages": []
+    },
+    {
+      "width": 390,
+      "route": "/shop/",
+      "errors": [],
+      "status": 200,
+      "expectedStatus": 200,
+      "title": "Shop – Solidmint QA",
+      "canonicals": [
+        "http://localhost:18080/shop/"
+      ],
+      "robots": [
+        "max-image-preview:large"
+      ],
+      "overflow": 0,
+      "brokenImages": []
+    },
+    {
+      "width": 390,
+      "route": "/product/qa-decorative-object/",
+      "errors": [],
+      "status": 200,
+      "expectedStatus": 200,
+      "title": "QA Decorative Object – Solidmint QA",
+      "canonicals": [
+        "http://localhost:18080/product/qa-decorative-object/"
+      ],
+      "robots": [
+        "max-image-preview:large"
+      ],
+      "overflow": 0,
+      "brokenImages": []
+    },
+    {
+      "width": 390,
+      "route": "/product/qa-colour-choice/",
+      "errors": [],
+      "status": 200,
+      "expectedStatus": 200,
+      "title": "QA Colour Choice – Solidmint QA",
+      "canonicals": [
+        "http://localhost:18080/product/qa-colour-choice/"
+      ],
+      "robots": [
+        "max-image-preview:large"
+      ],
+      "overflow": 0,
+      "brokenImages": []
+    },
+    {
+      "width": 390,
+      "route": "/product-category/qa-collection/",
+      "errors": [],
+      "status": 200,
+      "expectedStatus": 200,
+      "title": "QA Collection – Solidmint QA",
+      "canonicals": [
+        "http://localhost:18080/product-category/qa-collection/"
+      ],
+      "robots": [
+        "max-image-preview:large"
+      ],
+      "overflow": 0,
+      "brokenImages": []
+    },
+    {
+      "width": 390,
+      "route": "/?s=QA&post_type=product",
+      "errors": [],
+      "status": 200,
+      "expectedStatus": 200,
+      "title": "Search Results for “QA” – Solidmint QA",
+      "canonicals": [],
+      "robots": [
+        "noindex, follow, max-image-preview:large"
+      ],
+      "overflow": 0,
+      "brokenImages": []
+    },
+    {
+      "width": 390,
+      "route": "/cart/",
+      "errors": [],
+      "status": 200,
+      "expectedStatus": 200,
+      "title": "Cart – Solidmint QA",
+      "canonicals": [
+        "http://localhost:18080/cart/"
+      ],
+      "robots": [
+        "max-image-preview:large, noindex, follow"
+      ],
+      "overflow": 0,
+      "brokenImages": []
+    },
+    {
+      "width": 390,
+      "route": "/checkout/",
+      "errors": [],
+      "status": 200,
+      "expectedStatus": 200,
+      "title": "Cart – Solidmint QA",
+      "canonicals": [
+        "http://localhost:18080/cart/"
+      ],
+      "robots": [
+        "max-image-preview:large, noindex, follow"
+      ],
+      "overflow": 0,
+      "brokenImages": []
+    },
+    {
+      "width": 390,
+      "route": "/my-account/",
+      "errors": [],
+      "status": 200,
+      "expectedStatus": 200,
+      "title": "My account – Solidmint QA",
+      "canonicals": [
+        "http://localhost:18080/my-account/"
+      ],
+      "robots": [
+        "max-image-preview:large, noindex, follow"
+      ],
+      "overflow": 0,
+      "brokenImages": []
+    },
+    {
+      "width": 390,
+      "route": "/contact/",
+      "errors": [],
+      "status": 200,
+      "expectedStatus": 200,
+      "title": "Contact – Solidmint QA",
+      "canonicals": [
+        "http://localhost:18080/contact/"
+      ],
+      "robots": [
+        "max-image-preview:large"
+      ],
+      "overflow": 0,
+      "brokenImages": []
+    },
+    {
+      "width": 390,
+      "route": "/qa-missing-page-987/",
+      "errors": [],
+      "status": 404,
+      "expectedStatus": 404,
+      "title": "Page not found – Solidmint QA",
+      "canonicals": [],
+      "robots": [
+        "max-image-preview:large"
+      ],
+      "overflow": 0,
+      "brokenImages": []
+    },
+    {
+      "width": 768,
+      "route": "/",
+      "errors": [],
+      "status": 200,
+      "expectedStatus": 200,
+      "title": "Solidmint QA",
+      "canonicals": [
+        "http://localhost:18080/"
+      ],
+      "robots": [
+        "max-image-preview:large"
+      ],
+      "overflow": 0,
+      "brokenImages": []
+    },
+    {
+      "width": 768,
+      "route": "/shop/",
+      "errors": [],
+      "status": 200,
+      "expectedStatus": 200,
+      "title": "Shop – Solidmint QA",
+      "canonicals": [
+        "http://localhost:18080/shop/"
+      ],
+      "robots": [
+        "max-image-preview:large"
+      ],
+      "overflow": 0,
+      "brokenImages": []
+    },
+    {
+      "width": 768,
+      "route": "/product/qa-decorative-object/",
+      "errors": [],
+      "status": 200,
+      "expectedStatus": 200,
+      "title": "QA Decorative Object – Solidmint QA",
+      "canonicals": [
+        "http://localhost:18080/product/qa-decorative-object/"
+      ],
+      "robots": [
+        "max-image-preview:large"
+      ],
+      "overflow": 0,
+      "brokenImages": []
+    },
+    {
+      "width": 768,
+      "route": "/product/qa-colour-choice/",
+      "errors": [],
+      "status": 200,
+      "expectedStatus": 200,
+      "title": "QA Colour Choice – Solidmint QA",
+      "canonicals": [
+        "http://localhost:18080/product/qa-colour-choice/"
+      ],
+      "robots": [
+        "max-image-preview:large"
+      ],
+      "overflow": 0,
+      "brokenImages": []
+    },
+    {
+      "width": 768,
+      "route": "/product-category/qa-collection/",
+      "errors": [],
+      "status": 200,
+      "expectedStatus": 200,
+      "title": "QA Collection – Solidmint QA",
+      "canonicals": [
+        "http://localhost:18080/product-category/qa-collection/"
+      ],
+      "robots": [
+        "max-image-preview:large"
+      ],
+      "overflow": 0,
+      "brokenImages": []
+    },
+    {
+      "width": 768,
+      "route": "/?s=QA&post_type=product",
+      "errors": [],
+      "status": 200,
+      "expectedStatus": 200,
+      "title": "Search Results for “QA” – Solidmint QA",
+      "canonicals": [],
+      "robots": [
+        "noindex, follow, max-image-preview:large"
+      ],
+      "overflow": 0,
+      "brokenImages": []
+    },
+    {
+      "width": 768,
+      "route": "/cart/",
+      "errors": [],
+      "status": 200,
+      "expectedStatus": 200,
+      "title": "Cart – Solidmint QA",
+      "canonicals": [
+        "http://localhost:18080/cart/"
+      ],
+      "robots": [
+        "max-image-preview:large, noindex, follow"
+      ],
+      "overflow": 0,
+      "brokenImages": []
+    },
+    {
+      "width": 768,
+      "route": "/checkout/",
+      "errors": [],
+      "status": 200,
+      "expectedStatus": 200,
+      "title": "Cart – Solidmint QA",
+      "canonicals": [
+        "http://localhost:18080/cart/"
+      ],
+      "robots": [
+        "max-image-preview:large, noindex, follow"
+      ],
+      "overflow": 0,
+      "brokenImages": []
+    },
+    {
+      "width": 768,
+      "route": "/my-account/",
+      "errors": [],
+      "status": 200,
+      "expectedStatus": 200,
+      "title": "My account – Solidmint QA",
+      "canonicals": [
+        "http://localhost:18080/my-account/"
+      ],
+      "robots": [
+        "max-image-preview:large, noindex, follow"
+      ],
+      "overflow": 0,
+      "brokenImages": []
+    },
+    {
+      "width": 768,
+      "route": "/contact/",
+      "errors": [],
+      "status": 200,
+      "expectedStatus": 200,
+      "title": "Contact – Solidmint QA",
+      "canonicals": [
+        "http://localhost:18080/contact/"
+      ],
+      "robots": [
+        "max-image-preview:large"
+      ],
+      "overflow": 0,
+      "brokenImages": []
+    },
+    {
+      "width": 768,
+      "route": "/qa-missing-page-987/",
+      "errors": [],
+      "status": 404,
+      "expectedStatus": 404,
+      "title": "Page not found – Solidmint QA",
+      "canonicals": [],
+      "robots": [
+        "max-image-preview:large"
+      ],
+      "overflow": 0,
+      "brokenImages": []
+    },
+    {
+      "width": 1024,
+      "route": "/",
+      "errors": [],
+      "status": 200,
+      "expectedStatus": 200,
+      "title": "Solidmint QA",
+      "canonicals": [
+        "http://localhost:18080/"
+      ],
+      "robots": [
+        "max-image-preview:large"
+      ],
+      "overflow": 0,
+      "brokenImages": []
+    },
+    {
+      "width": 1024,
+      "route": "/shop/",
+      "errors": [],
+      "status": 200,
+      "expectedStatus": 200,
+      "title": "Shop – Solidmint QA",
+      "canonicals": [
+        "http://localhost:18080/shop/"
+      ],
+      "robots": [
+        "max-image-preview:large"
+      ],
+      "overflow": 0,
+      "brokenImages": []
+    },
+    {
+      "width": 1024,
+      "route": "/product/qa-decorative-object/",
+      "errors": [],
+      "status": 200,
+      "expectedStatus": 200,
+      "title": "QA Decorative Object – Solidmint QA",
+      "canonicals": [
+        "http://localhost:18080/product/qa-decorative-object/"
+      ],
+      "robots": [
+        "max-image-preview:large"
+      ],
+      "overflow": 0,
+      "brokenImages": []
+    },
+    {
+      "width": 1024,
+      "route": "/product/qa-colour-choice/",
+      "errors": [],
+      "status": 200,
+      "expectedStatus": 200,
+      "title": "QA Colour Choice – Solidmint QA",
+      "canonicals": [
+        "http://localhost:18080/product/qa-colour-choice/"
+      ],
+      "robots": [
+        "max-image-preview:large"
+      ],
+      "overflow": 0,
+      "brokenImages": []
+    },
+    {
+      "width": 1024,
+      "route": "/product-category/qa-collection/",
+      "errors": [],
+      "status": 200,
+      "expectedStatus": 200,
+      "title": "QA Collection – Solidmint QA",
+      "canonicals": [
+        "http://localhost:18080/product-category/qa-collection/"
+      ],
+      "robots": [
+        "max-image-preview:large"
+      ],
+      "overflow": 0,
+      "brokenImages": []
+    },
+    {
+      "width": 1024,
+      "route": "/?s=QA&post_type=product",
+      "errors": [],
+      "status": 200,
+      "expectedStatus": 200,
+      "title": "Search Results for “QA” – Solidmint QA",
+      "canonicals": [],
+      "robots": [
+        "noindex, follow, max-image-preview:large"
+      ],
+      "overflow": 0,
+      "brokenImages": []
+    },
+    {
+      "width": 1024,
+      "route": "/cart/",
+      "errors": [],
+      "status": 200,
+      "expectedStatus": 200,
+      "title": "Cart – Solidmint QA",
+      "canonicals": [
+        "http://localhost:18080/cart/"
+      ],
+      "robots": [
+        "max-image-preview:large, noindex, follow"
+      ],
+      "overflow": 0,
+      "brokenImages": []
+    },
+    {
+      "width": 1024,
+      "route": "/checkout/",
+      "errors": [],
+      "status": 200,
+      "expectedStatus": 200,
+      "title": "Cart – Solidmint QA",
+      "canonicals": [
+        "http://localhost:18080/cart/"
+      ],
+      "robots": [
+        "max-image-preview:large, noindex, follow"
+      ],
+      "overflow": 0,
+      "brokenImages": []
+    },
+    {
+      "width": 1024,
+      "route": "/my-account/",
+      "errors": [],
+      "status": 200,
+      "expectedStatus": 200,
+      "title": "My account – Solidmint QA",
+      "canonicals": [
+        "http://localhost:18080/my-account/"
+      ],
+      "robots": [
+        "max-image-preview:large, noindex, follow"
+      ],
+      "overflow": 0,
+      "brokenImages": []
+    },
+    {
+      "width": 1024,
+      "route": "/contact/",
+      "errors": [],
+      "status": 200,
+      "expectedStatus": 200,
+      "title": "Contact – Solidmint QA",
+      "canonicals": [
+        "http://localhost:18080/contact/"
+      ],
+      "robots": [
+        "max-image-preview:large"
+      ],
+      "overflow": 0,
+      "brokenImages": []
+    },
+    {
+      "width": 1024,
+      "route": "/qa-missing-page-987/",
+      "errors": [],
+      "status": 404,
+      "expectedStatus": 404,
+      "title": "Page not found – Solidmint QA",
+      "canonicals": [],
+      "robots": [
+        "max-image-preview:large"
+      ],
+      "overflow": 0,
+      "brokenImages": []
+    },
+    {
+      "width": 1440,
+      "route": "/",
+      "errors": [],
+      "status": 200,
+      "expectedStatus": 200,
+      "title": "Solidmint QA",
+      "canonicals": [
+        "http://localhost:18080/"
+      ],
+      "robots": [
+        "max-image-preview:large"
+      ],
+      "overflow": 0,
+      "brokenImages": [],
+      "suggestion": {
+        "text": "QA Colour Choice",
+        "href": "http://localhost:18080/product/qa-colour-choice/"
+      }
+    },
+    {
+      "width": 1440,
+      "route": "/shop/",
+      "errors": [],
+      "status": 200,
+      "expectedStatus": 200,
+      "title": "Shop – Solidmint QA",
+      "canonicals": [
+        "http://localhost:18080/shop/"
+      ],
+      "robots": [
+        "max-image-preview:large"
+      ],
+      "overflow": 0,
+      "brokenImages": []
+    },
+    {
+      "width": 1440,
+      "route": "/product/qa-decorative-object/",
+      "errors": [],
+      "status": 200,
+      "expectedStatus": 200,
+      "title": "QA Decorative Object – Solidmint QA",
+      "canonicals": [
+        "http://localhost:18080/product/qa-decorative-object/"
+      ],
+      "robots": [
+        "max-image-preview:large"
+      ],
+      "overflow": 0,
+      "brokenImages": []
+    },
+    {
+      "width": 1440,
+      "route": "/product/qa-colour-choice/",
+      "errors": [],
+      "status": 200,
+      "expectedStatus": 200,
+      "title": "QA Colour Choice – Solidmint QA",
+      "canonicals": [
+        "http://localhost:18080/product/qa-colour-choice/"
+      ],
+      "robots": [
+        "max-image-preview:large"
+      ],
+      "overflow": 0,
+      "brokenImages": []
+    },
+    {
+      "width": 1440,
+      "route": "/product-category/qa-collection/",
+      "errors": [],
+      "status": 200,
+      "expectedStatus": 200,
+      "title": "QA Collection – Solidmint QA",
+      "canonicals": [
+        "http://localhost:18080/product-category/qa-collection/"
+      ],
+      "robots": [
+        "max-image-preview:large"
+      ],
+      "overflow": 0,
+      "brokenImages": []
+    },
+    {
+      "width": 1440,
+      "route": "/?s=QA&post_type=product",
+      "errors": [],
+      "status": 200,
+      "expectedStatus": 200,
+      "title": "Search Results for “QA” – Solidmint QA",
+      "canonicals": [],
+      "robots": [
+        "noindex, follow, max-image-preview:large"
+      ],
+      "overflow": 0,
+      "brokenImages": []
+    },
+    {
+      "width": 1440,
+      "route": "/cart/",
+      "errors": [],
+      "status": 200,
+      "expectedStatus": 200,
+      "title": "Cart – Solidmint QA",
+      "canonicals": [
+        "http://localhost:18080/cart/"
+      ],
+      "robots": [
+        "max-image-preview:large, noindex, follow"
+      ],
+      "overflow": 0,
+      "brokenImages": []
+    },
+    {
+      "width": 1440,
+      "route": "/checkout/",
+      "errors": [],
+      "status": 200,
+      "expectedStatus": 200,
+      "title": "Cart – Solidmint QA",
+      "canonicals": [
+        "http://localhost:18080/cart/"
+      ],
+      "robots": [
+        "max-image-preview:large, noindex, follow"
+      ],
+      "overflow": 0,
+      "brokenImages": []
+    },
+    {
+      "width": 1440,
+      "route": "/my-account/",
+      "errors": [],
+      "status": 200,
+      "expectedStatus": 200,
+      "title": "My account – Solidmint QA",
+      "canonicals": [
+        "http://localhost:18080/my-account/"
+      ],
+      "robots": [
+        "max-image-preview:large, noindex, follow"
+      ],
+      "overflow": 0,
+      "brokenImages": []
+    },
+    {
+      "width": 1440,
+      "route": "/contact/",
+      "errors": [],
+      "status": 200,
+      "expectedStatus": 200,
+      "title": "Contact – Solidmint QA",
+      "canonicals": [
+        "http://localhost:18080/contact/"
+      ],
+      "robots": [
+        "max-image-preview:large"
+      ],
+      "overflow": 0,
+      "brokenImages": []
+    },
+    {
+      "width": 1440,
+      "route": "/qa-missing-page-987/",
+      "errors": [],
+      "status": 404,
+      "expectedStatus": 404,
+      "title": "Page not found – Solidmint QA",
+      "canonicals": [],
+      "robots": [
+        "max-image-preview:large"
+      ],
+      "overflow": 0,
+      "brokenImages": []
+    }
+  ],
+  "failures": [],
+  "links": [
+    {
+      "url": "http://localhost:18080/",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:18080/product/qa-colour-choice/",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:18080/product/qa-decorative-object/",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:18080/my-account/",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:18080/cart/",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:18080/product-category/qa-collection/",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:18080/contact/",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:18080/shop/",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:18080/2026/11/",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:18080/category/uncategorized/",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:18080/checkout/",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:18080/product-category/uncategorized/",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:18080/my-account/lost-password/",
+      "status": 200
+    }
+  ],
+  "sitemap": {
+    "status": 200,
+    "xml": true,
+    "pageStatus": 200,
+    "excluded": true
+  }
+}

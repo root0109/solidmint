@@ -1,0 +1,772 @@
+{
+  "themes": [
+    {
+      "edition": "bazaar",
+      "zip": "solidmint-bazaar.zip",
+      "sha256": "67800767f294d77e01bf02008223acfe2cea869073bd8a27e3ae793503c66194",
+      "footerWidths": [
+        320,
+        768,
+        1440
+      ],
+      "pages": [
+        {
+          "label": "Browse collections",
+          "url": "http://localhost:18080/collections/",
+          "width": 320,
+          "status": 200
+        },
+        {
+          "label": "About Solidmint",
+          "url": "http://localhost:18080/about/",
+          "width": 768,
+          "status": 200
+        },
+        {
+          "label": "Contact Us",
+          "url": "http://localhost:18080/contact/",
+          "width": 1440,
+          "status": 200
+        },
+        {
+          "label": "Help Centre",
+          "url": "http://localhost:18080/help/",
+          "width": 320,
+          "status": 200
+        },
+        {
+          "label": "Track Your Order",
+          "url": "http://localhost:18080/track-order/",
+          "width": 768,
+          "status": 200
+        },
+        {
+          "label": "Grievance Redressal",
+          "url": "http://localhost:18080/grievance/",
+          "width": 1440,
+          "status": 200
+        },
+        {
+          "label": "Custom Orders",
+          "url": "http://localhost:18080/custom-orders/",
+          "width": 320,
+          "status": 200
+        },
+        {
+          "label": "Product Care",
+          "url": "http://localhost:18080/product-care/",
+          "width": 768,
+          "status": 200
+        },
+        {
+          "label": "Site Map",
+          "url": "http://localhost:18080/site-map/",
+          "width": 1440,
+          "status": 200
+        },
+        {
+          "label": "Privacy Policy",
+          "url": "http://localhost:18080/privacy-policy/",
+          "width": 320,
+          "status": 200
+        },
+        {
+          "label": "Returns and refunds",
+          "url": "http://localhost:18080/returns/",
+          "width": 768,
+          "status": 200
+        },
+        {
+          "label": "Terms of Service",
+          "url": "http://localhost:18080/terms/",
+          "width": 1440,
+          "status": 200
+        },
+        {
+          "label": "Shipping Policy",
+          "url": "http://localhost:18080/shipping/",
+          "width": 320,
+          "status": 200
+        },
+        {
+          "label": "Frequently Asked Questions",
+          "url": "http://localhost:18080/faq/",
+          "width": 768,
+          "status": 200
+        }
+      ]
+    },
+    {
+      "edition": "market",
+      "zip": "solidmint-market.zip",
+      "sha256": "7341812aed9c45580feed64d1cddd84160b253bd55d3c12b3e4a68dc49d68034",
+      "footerWidths": [
+        320,
+        768,
+        1440
+      ],
+      "pages": [
+        {
+          "label": "Browse collections",
+          "url": "http://localhost:18080/collections/",
+          "width": 768,
+          "status": 200
+        },
+        {
+          "label": "About Solidmint",
+          "url": "http://localhost:18080/about/",
+          "width": 1440,
+          "status": 200
+        },
+        {
+          "label": "Contact Us",
+          "url": "http://localhost:18080/contact/",
+          "width": 320,
+          "status": 200
+        },
+        {
+          "label": "Help Centre",
+          "url": "http://localhost:18080/help/",
+          "width": 768,
+          "status": 200
+        },
+        {
+          "label": "Track Your Order",
+          "url": "http://localhost:18080/track-order/",
+          "width": 1440,
+          "status": 200
+        },
+        {
+          "label": "Grievance Redressal",
+          "url": "http://localhost:18080/grievance/",
+          "width": 320,
+          "status": 200
+        },
+        {
+          "label": "Custom Orders",
+          "url": "http://localhost:18080/custom-orders/",
+          "width": 768,
+          "status": 200
+        },
+        {
+          "label": "Product Care",
+          "url": "http://localhost:18080/product-care/",
+          "width": 1440,
+          "status": 200
+        },
+        {
+          "label": "Site Map",
+          "url": "http://localhost:18080/site-map/",
+          "width": 320,
+          "status": 200
+        },
+        {
+          "label": "Privacy Policy",
+          "url": "http://localhost:18080/privacy-policy/",
+          "width": 768,
+          "status": 200
+        },
+        {
+          "label": "Returns and refunds",
+          "url": "http://localhost:18080/returns/",
+          "width": 1440,
+          "status": 200
+        },
+        {
+          "label": "Terms of Service",
+          "url": "http://localhost:18080/terms/",
+          "width": 320,
+          "status": 200
+        },
+        {
+          "label": "Shipping Policy",
+          "url": "http://localhost:18080/shipping/",
+          "width": 768,
+          "status": 200
+        },
+        {
+          "label": "Frequently Asked Questions",
+          "url": "http://localhost:18080/faq/",
+          "width": 1440,
+          "status": 200
+        }
+      ]
+    },
+    {
+      "edition": "atlas",
+      "zip": "solidmint-atlas.zip",
+      "sha256": "847b6e8b656b7dfeaf96522a4b70cfd60cba4db1d89834ada81d4cd6409aa78d",
+      "footerWidths": [
+        320,
+        768,
+        1440
+      ],
+      "pages": [
+        {
+          "label": "Browse collections",
+          "url": "http://localhost:18080/collections/",
+          "width": 1440,
+          "status": 200
+        },
+        {
+          "label": "About Solidmint",
+          "url": "http://localhost:18080/about/",
+          "width": 320,
+          "status": 200
+        },
+        {
+          "label": "Contact Us",
+          "url": "http://localhost:18080/contact/",
+          "width": 768,
+          "status": 200
+        },
+        {
+          "label": "Help Centre",
+          "url": "http://localhost:18080/help/",
+          "width": 1440,
+          "status": 200
+        },
+        {
+          "label": "Track Your Order",
+          "url": "http://localhost:18080/track-order/",
+          "width": 320,
+          "status": 200
+        },
+        {
+          "label": "Grievance Redressal",
+          "url": "http://localhost:18080/grievance/",
+          "width": 768,
+          "status": 200
+        },
+        {
+          "label": "Custom Orders",
+          "url": "http://localhost:18080/custom-orders/",
+          "width": 1440,
+          "status": 200
+        },
+        {
+          "label": "Product Care",
+          "url": "http://localhost:18080/product-care/",
+          "width": 320,
+          "status": 200
+        },
+        {
+          "label": "Site Map",
+          "url": "http://localhost:18080/site-map/",
+          "width": 768,
+          "status": 200
+        },
+        {
+          "label": "Privacy Policy",
+          "url": "http://localhost:18080/privacy-policy/",
+          "width": 1440,
+          "status": 200
+        },
+        {
+          "label": "Returns and refunds",
+          "url": "http://localhost:18080/returns/",
+          "width": 320,
+          "status": 200
+        },
+        {
+          "label": "Terms of Service",
+          "url": "http://localhost:18080/terms/",
+          "width": 768,
+          "status": 200
+        },
+        {
+          "label": "Shipping Policy",
+          "url": "http://localhost:18080/shipping/",
+          "width": 1440,
+          "status": 200
+        },
+        {
+          "label": "Frequently Asked Questions",
+          "url": "http://localhost:18080/faq/",
+          "width": 320,
+          "status": 200
+        }
+      ]
+    },
+    {
+      "edition": "gridline",
+      "zip": "solidmint-gridline.zip",
+      "sha256": "6e5b3819059e7bce51199e212590d9a2fce3e3e415830f5d9a7c18d9f5520e8f",
+      "footerWidths": [
+        320,
+        768,
+        1440
+      ],
+      "pages": [
+        {
+          "label": "Browse collections",
+          "url": "http://localhost:18080/collections/",
+          "width": 320,
+          "status": 200
+        },
+        {
+          "label": "About Solidmint",
+          "url": "http://localhost:18080/about/",
+          "width": 768,
+          "status": 200
+        },
+        {
+          "label": "Contact Us",
+          "url": "http://localhost:18080/contact/",
+          "width": 1440,
+          "status": 200
+        },
+        {
+          "label": "Help Centre",
+          "url": "http://localhost:18080/help/",
+          "width": 320,
+          "status": 200
+        },
+        {
+          "label": "Track Your Order",
+          "url": "http://localhost:18080/track-order/",
+          "width": 768,
+          "status": 200
+        },
+        {
+          "label": "Grievance Redressal",
+          "url": "http://localhost:18080/grievance/",
+          "width": 1440,
+          "status": 200
+        },
+        {
+          "label": "Custom Orders",
+          "url": "http://localhost:18080/custom-orders/",
+          "width": 320,
+          "status": 200
+        },
+        {
+          "label": "Product Care",
+          "url": "http://localhost:18080/product-care/",
+          "width": 768,
+          "status": 200
+        },
+        {
+          "label": "Site Map",
+          "url": "http://localhost:18080/site-map/",
+          "width": 1440,
+          "status": 200
+        },
+        {
+          "label": "Privacy Policy",
+          "url": "http://localhost:18080/privacy-policy/",
+          "width": 320,
+          "status": 200
+        },
+        {
+          "label": "Returns and refunds",
+          "url": "http://localhost:18080/returns/",
+          "width": 768,
+          "status": 200
+        },
+        {
+          "label": "Terms of Service",
+          "url": "http://localhost:18080/terms/",
+          "width": 1440,
+          "status": 200
+        },
+        {
+          "label": "Shipping Policy",
+          "url": "http://localhost:18080/shipping/",
+          "width": 320,
+          "status": 200
+        },
+        {
+          "label": "Frequently Asked Questions",
+          "url": "http://localhost:18080/faq/",
+          "width": 768,
+          "status": 200
+        }
+      ]
+    },
+    {
+      "edition": "exchange",
+      "zip": "solidmint-exchange.zip",
+      "sha256": "fc5327dae04a7742de97b94068fd7acd7b1d098c7dbd2ae7f1db75baffe6675b",
+      "footerWidths": [
+        320,
+        768,
+        1440
+      ],
+      "pages": [
+        {
+          "label": "Browse collections",
+          "url": "http://localhost:18080/collections/",
+          "width": 768,
+          "status": 200
+        },
+        {
+          "label": "About Solidmint",
+          "url": "http://localhost:18080/about/",
+          "width": 1440,
+          "status": 200
+        },
+        {
+          "label": "Contact Us",
+          "url": "http://localhost:18080/contact/",
+          "width": 320,
+          "status": 200
+        },
+        {
+          "label": "Help Centre",
+          "url": "http://localhost:18080/help/",
+          "width": 768,
+          "status": 200
+        },
+        {
+          "label": "Track Your Order",
+          "url": "http://localhost:18080/track-order/",
+          "width": 1440,
+          "status": 200
+        },
+        {
+          "label": "Grievance Redressal",
+          "url": "http://localhost:18080/grievance/",
+          "width": 320,
+          "status": 200
+        },
+        {
+          "label": "Custom Orders",
+          "url": "http://localhost:18080/custom-orders/",
+          "width": 768,
+          "status": 200
+        },
+        {
+          "label": "Product Care",
+          "url": "http://localhost:18080/product-care/",
+          "width": 1440,
+          "status": 200
+        },
+        {
+          "label": "Site Map",
+          "url": "http://localhost:18080/site-map/",
+          "width": 320,
+          "status": 200
+        },
+        {
+          "label": "Privacy Policy",
+          "url": "http://localhost:18080/privacy-policy/",
+          "width": 768,
+          "status": 200
+        },
+        {
+          "label": "Returns and refunds",
+          "url": "http://localhost:18080/returns/",
+          "width": 1440,
+          "status": 200
+        },
+        {
+          "label": "Terms of Service",
+          "url": "http://localhost:18080/terms/",
+          "width": 320,
+          "status": 200
+        },
+        {
+          "label": "Shipping Policy",
+          "url": "http://localhost:18080/shipping/",
+          "width": 768,
+          "status": 200
+        },
+        {
+          "label": "Frequently Asked Questions",
+          "url": "http://localhost:18080/faq/",
+          "width": 1440,
+          "status": 200
+        }
+      ]
+    },
+    {
+      "edition": "blockparty",
+      "zip": "solidmint-blockparty.zip",
+      "sha256": "ba18d8e7b10eb76487742ba1fbd3ce98f0f8962cd64101f754185b34ceb88c9b",
+      "footerWidths": [
+        320,
+        768,
+        1440
+      ],
+      "pages": [
+        {
+          "label": "Browse collections",
+          "url": "http://localhost:18080/collections/",
+          "width": 1440,
+          "status": 200
+        },
+        {
+          "label": "About Solidmint",
+          "url": "http://localhost:18080/about/",
+          "width": 320,
+          "status": 200
+        },
+        {
+          "label": "Contact Us",
+          "url": "http://localhost:18080/contact/",
+          "width": 768,
+          "status": 200
+        },
+        {
+          "label": "Help Centre",
+          "url": "http://localhost:18080/help/",
+          "width": 1440,
+          "status": 200
+        },
+        {
+          "label": "Track Your Order",
+          "url": "http://localhost:18080/track-order/",
+          "width": 320,
+          "status": 200
+        },
+        {
+          "label": "Grievance Redressal",
+          "url": "http://localhost:18080/grievance/",
+          "width": 768,
+          "status": 200
+        },
+        {
+          "label": "Custom Orders",
+          "url": "http://localhost:18080/custom-orders/",
+          "width": 1440,
+          "status": 200
+        },
+        {
+          "label": "Product Care",
+          "url": "http://localhost:18080/product-care/",
+          "width": 320,
+          "status": 200
+        },
+        {
+          "label": "Site Map",
+          "url": "http://localhost:18080/site-map/",
+          "width": 768,
+          "status": 200
+        },
+        {
+          "label": "Privacy Policy",
+          "url": "http://localhost:18080/privacy-policy/",
+          "width": 1440,
+          "status": 200
+        },
+        {
+          "label": "Returns and refunds",
+          "url": "http://localhost:18080/returns/",
+          "width": 320,
+          "status": 200
+        },
+        {
+          "label": "Terms of Service",
+          "url": "http://localhost:18080/terms/",
+          "width": 768,
+          "status": 200
+        },
+        {
+          "label": "Shipping Policy",
+          "url": "http://localhost:18080/shipping/",
+          "width": 1440,
+          "status": 200
+        },
+        {
+          "label": "Frequently Asked Questions",
+          "url": "http://localhost:18080/faq/",
+          "width": 320,
+          "status": 200
+        }
+      ]
+    },
+    {
+      "edition": "gather",
+      "zip": "solidmint-gather.zip",
+      "sha256": "5e4dc204ec2c9e842e5f4315a52973d4f2d68c161324ada46eec2210b5eb5fa9",
+      "footerWidths": [
+        320,
+        768,
+        1440
+      ],
+      "pages": [
+        {
+          "label": "Browse collections",
+          "url": "http://localhost:18080/collections/",
+          "width": 320,
+          "status": 200
+        },
+        {
+          "label": "About Solidmint",
+          "url": "http://localhost:18080/about/",
+          "width": 768,
+          "status": 200
+        },
+        {
+          "label": "Contact Us",
+          "url": "http://localhost:18080/contact/",
+          "width": 1440,
+          "status": 200
+        },
+        {
+          "label": "Help Centre",
+          "url": "http://localhost:18080/help/",
+          "width": 320,
+          "status": 200
+        },
+        {
+          "label": "Track Your Order",
+          "url": "http://localhost:18080/track-order/",
+          "width": 768,
+          "status": 200
+        },
+        {
+          "label": "Grievance Redressal",
+          "url": "http://localhost:18080/grievance/",
+          "width": 1440,
+          "status": 200
+        },
+        {
+          "label": "Custom Orders",
+          "url": "http://localhost:18080/custom-orders/",
+          "width": 320,
+          "status": 200
+        },
+        {
+          "label": "Product Care",
+          "url": "http://localhost:18080/product-care/",
+          "width": 768,
+          "status": 200
+        },
+        {
+          "label": "Site Map",
+          "url": "http://localhost:18080/site-map/",
+          "width": 1440,
+          "status": 200
+        },
+        {
+          "label": "Privacy Policy",
+          "url": "http://localhost:18080/privacy-policy/",
+          "width": 320,
+          "status": 200
+        },
+        {
+          "label": "Returns and refunds",
+          "url": "http://localhost:18080/returns/",
+          "width": 768,
+          "status": 200
+        },
+        {
+          "label": "Terms of Service",
+          "url": "http://localhost:18080/terms/",
+          "width": 1440,
+          "status": 200
+        },
+        {
+          "label": "Shipping Policy",
+          "url": "http://localhost:18080/shipping/",
+          "width": 320,
+          "status": 200
+        },
+        {
+          "label": "Frequently Asked Questions",
+          "url": "http://localhost:18080/faq/",
+          "width": 768,
+          "status": 200
+        }
+      ]
+    },
+    {
+      "edition": "switchyard",
+      "zip": "solidmint-switchyard.zip",
+      "sha256": "6f069e91250768a8041e330f9f996cb4064b5356ee996d07b46b59ab6bf1ffd0",
+      "footerWidths": [
+        320,
+        768,
+        1440
+      ],
+      "pages": [
+        {
+          "label": "Browse collections",
+          "url": "http://localhost:18080/collections/",
+          "width": 768,
+          "status": 200
+        },
+        {
+          "label": "About Solidmint",
+          "url": "http://localhost:18080/about/",
+          "width": 1440,
+          "status": 200
+        },
+        {
+          "label": "Contact Us",
+          "url": "http://localhost:18080/contact/",
+          "width": 320,
+          "status": 200
+        },
+        {
+          "label": "Help Centre",
+          "url": "http://localhost:18080/help/",
+          "width": 768,
+          "status": 200
+        },
+        {
+          "label": "Track Your Order",
+          "url": "http://localhost:18080/track-order/",
+          "width": 1440,
+          "status": 200
+        },
+        {
+          "label": "Grievance Redressal",
+          "url": "http://localhost:18080/grievance/",
+          "width": 320,
+          "status": 200
+        },
+        {
+          "label": "Custom Orders",
+          "url": "http://localhost:18080/custom-orders/",
+          "width": 768,
+          "status": 200
+        },
+        {
+          "label": "Product Care",
+          "url": "http://localhost:18080/product-care/",
+          "width": 1440,
+          "status": 200
+        },
+        {
+          "label": "Site Map",
+          "url": "http://localhost:18080/site-map/",
+          "width": 320,
+          "status": 200
+        },
+        {
+          "label": "Privacy Policy",
+          "url": "http://localhost:18080/privacy-policy/",
+          "width": 768,
+          "status": 200
+        },
+        {
+          "label": "Returns and refunds",
+          "url": "http://localhost:18080/returns/",
+          "width": 1440,
+          "status": 200
+        },
+        {
+          "label": "Terms of Service",
+          "url": "http://localhost:18080/terms/",
+          "width": 320,
+          "status": 200
+        },
+        {
+          "label": "Shipping Policy",
+          "url": "http://localhost:18080/shipping/",
+          "width": 768,
+          "status": 200
+        },
+        {
+          "label": "Frequently Asked Questions",
+          "url": "http://localhost:18080/faq/",
+          "width": 1440,
+          "status": 200
+        }
+      ]
+    }
+  ]
+}

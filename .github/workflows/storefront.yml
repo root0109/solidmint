@@ -2,7 +2,13 @@ name: Solidmint storefront checks
 
 on:
   push:
+    paths:
+      - 'shopify/**'
+      - '.github/workflows/storefront.yml'
   pull_request:
+    paths:
+      - 'shopify/**'
+      - '.github/workflows/storefront.yml'
   workflow_dispatch:
 
 permissions:
@@ -26,13 +32,13 @@ jobs:
         with:
           node-version: '24'
           cache: npm
-          cache-dependency-path: launch-pack/tools/package-lock.json
+          cache-dependency-path: shopify/launch-pack/tools/package-lock.json
       - run: npm ci
-        working-directory: launch-pack/tools
+        working-directory: shopify/launch-pack/tools
       - if: runner.os == 'Linux'
         run: npx --no-install playwright-core install --with-deps chromium firefox webkit
-        working-directory: launch-pack/tools
+        working-directory: shopify/launch-pack/tools
       - if: runner.os == 'Windows'
         run: npm run install:browsers
-        working-directory: launch-pack/tools
-      - run: python -B launch-pack/tools/theme_build.py --verify-only
+        working-directory: shopify/launch-pack/tools
+      - run: python -B shopify/launch-pack/tools/theme_build.py --verify-only

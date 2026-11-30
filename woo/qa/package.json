@@ -1,0 +1,9 @@
+{
+  "name": "solidmint-woocommerce-qa",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local Solidmint WooCommerce browser QA",
+  "devDependencies": {
+    "playwright": "1.65.1"
+  }
+}

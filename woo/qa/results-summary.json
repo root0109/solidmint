@@ -1,0 +1,71 @@
+{
+  "release": "1.1.0",
+  "comparison": {
+    "cases": 216,
+    "internal_links": 249,
+    "failures": 0,
+    "file": "parity-final-summary.json"
+  },
+  "footer": {
+    "cases": 24,
+    "failures": 0,
+    "file": "footer-release.json"
+  },
+  "mobile_interactions": {
+    "browsers": [
+      "chromium",
+      "webkit"
+    ],
+    "width": 320,
+    "passed": true
+  },
+  "drafts": {
+    "native_product_import": 37,
+    "department_categories": 6,
+    "shelf_categories": 4,
+    "page_templates": 12
+  },
+  "packages": [
+    {
+      "edition": "bazaar",
+      "file": "solidmint-bazaar.zip",
+      "sha256": "86f91ccf220851049dd16b7e5269a0143b7fefb7d76218c434d514a95d26d393"
+    },
+    {
+      "edition": "market",
+      "file": "solidmint-market.zip",
+      "sha256": "ff0166e8d6d8985fc0455cfb9a3ed727959e3c083ad7c6195ed8e8727363b755"
+    },
+    {
+      "edition": "atlas",
+      "file": "solidmint-atlas.zip",
+      "sha256": "018a77fb052ed9adb74b2d11366ede1757f7854decd5c6b3c8ae98db797af255"
+    },
+    {
+      "edition": "gridline",
+      "file": "solidmint-gridline.zip",
+      "sha256": "c0d9153754f5ea56ecc27b555e6ab7bc8077e86ba7ce05629cbdea2331686dae"
+    },
+    {
+      "edition": "exchange",
+      "file": "solidmint-exchange.zip",
+      "sha256": "442c372732f7673d0c7bff3b3db1cb3b18919a748302c12cdf9730046a636ee3"
+    },
+    {
+      "edition": "blockparty",
+      "file": "solidmint-blockparty.zip",
+      "sha256": "39f33916b4d14f05feb6282dd82f8f46e57b8775781dfcdb3aecb3cfa91a788d"
+    },
+    {
+      "edition": "gather",
+      "file": "solidmint-gather.zip",
+      "sha256": "3b5b0475645fc7a0968b9d47812bcf2ce6e4e414f3238ab10cc1fc7db20385b7"
+    },
+    {
+      "edition": "switchyard",
+      "file": "solidmint-switchyard.zip",
+      "sha256": "ff9c3c96094f8a7628d25729b88e86947061ed46699ba8cb6fc49a98b2038e87"
+    }
+  ],
+  "production_store_tested": false
+}

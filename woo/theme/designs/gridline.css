@@ -1,0 +1,65 @@
+.shop-theme-gridline {
+  --shop-bg: #f2f6f4;
+  --shop-ink: #162b27;
+  --shop-action: #245b45;
+  --shop-highlight: #cafa79;
+  --shop-header: #132623;
+  --gridline-elevated: #e4efdf;
+  --gridline-blue: #dcebe9;
+  background: var(--shop-bg);
+  --shop-paper: #fff;
+  --shop-line: color-mix(in srgb,var(--shop-ink) 18%,transparent);
+}
+
+.shop-theme-gridline .shop-home{padding-top:.7rem}
+.shop-theme-gridline .finder-front{display:grid;grid-template-columns:minmax(15rem,.85fr) minmax(0,1.55fr);gap:.34rem;margin-bottom:1rem;background:var(--shop-header);color:white}
+.shop-theme-gridline .finder-command{align-self:center;padding:clamp(1rem,3vw,3.25rem)}
+.shop-theme-gridline .finder-command h1{color:white;font-size:clamp(2.6rem,5.2vw,6rem);line-height:.94;letter-spacing:-.08em;margin:0}
+.shop-theme-gridline .finder-command p{max-width:24rem;margin:.9rem 0 1.15rem;color:#e0eee3}
+.shop-theme-gridline .finder-search-button{display:inline-flex;align-items:center;min-height:3rem;padding:.6rem 1.2rem;background:var(--shop-highlight);color:var(--shop-ink);text-decoration:none;font-weight:850}
+.shop-theme-gridline .finder-search-button:hover{background:white}
+.shop-theme-gridline .finder-scopes{display:grid;grid-template-columns:1fr 1fr;gap:.4rem;padding-top:1.1rem}
+.shop-theme-gridline .finder-scopes a{color:#e5f1e9;text-decoration:none;font-size:.87rem;min-height:2.4rem;padding:.52rem .42rem;border-top:1px solid #3c6557}
+.shop-theme-gridline .finder-scopes a:hover{text-decoration:underline;color:var(--shop-highlight)}
+.shop-theme-gridline .finder-display{min-width:0;display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,.88fr);gap:.34rem}
+.shop-theme-gridline .finder-primary,.shop-theme-gridline .finder-secondary{min-width:0}
+.shop-theme-gridline .finder-secondary{display:grid;gap:.34rem}
+.shop-theme-gridline .finder-primary .shop-feature{height:100%;min-height:24rem;background:var(--gridline-elevated)}
+.shop-theme-gridline .finder-secondary .shop-feature{min-height:11.5rem;background:var(--gridline-blue)}
+.shop-theme-gridline .finder-display .shop-feature img{object-fit:contain}
+.shop-theme-gridline .finder-display .shop-feature span{border-radius:0;padding:.48rem .58rem;font-family:Consolas,monospace;font-size:.84rem;line-height:1.25}
+.shop-theme-gridline .shop-toolbar{border:0;border-top:2px solid var(--shop-ink);background:#e3ede8}
+.shop-theme-gridline .shop-shelf{padding:.8rem 0 1rem;border:0;border-bottom:1px solid var(--shop-line);background:none}
+.shop-theme-gridline .shop-shelf-head{padding:.1rem .44rem}
+.shop-theme-gridline .shop-shelf-head h2{font-family:Consolas,monospace;letter-spacing:-.025em}
+
+.shop-theme-gridline .shop-tile{border-color:#c4d1c2}
+.shop-theme-gridline .shop-tile>a:first-child{background:#e1eddf}
+.shop-theme-gridline .shop-action {border-radius:0}
+
+@media(max-width:760px){
+  .shop-theme-gridline .finder-front{grid-template-columns:1fr}
+  .shop-theme-gridline .finder-command h1{max-width:13ch}
+  .shop-theme-gridline .finder-command p{margin:.65rem 0}
+  .shop-theme-gridline .finder-scopes{padding-top:.55rem}
+  .shop-theme-gridline .finder-primary .shop-feature{min-height:14.5rem}
+  .shop-theme-gridline .finder-secondary .shop-feature{min-height:7.35rem}
+  .shop-theme-gridline .finder-display .shop-feature span{font-size:.68rem}
+
+}
+
+.shop-theme-gridline .without-categories .finder-scopes {display:none}
+
+.shop-theme-gridline .without-products .finder-display {display:none}
+.shop-theme-gridline .without-products .finder-command {grid-column:1 / -1}
+
+/* Product mosaics and a compact console share the same measured gutters. */
+.shop-theme-gridline { --home-control-radius: .4rem; }
+.shop-theme-gridline .finder-front { border-radius: 1rem; padding: .4rem; gap: .42rem; overflow: clip; }
+.shop-theme-gridline .finder-command h1 { font-family: "Inter", "Segoe UI Variable Display", system-ui, sans-serif; font-weight: 730; letter-spacing: -.065em; }
+.shop-theme-gridline .finder-search-button { border-radius: .45rem; }
+.shop-theme-gridline .finder-scopes a { border-top-color: #537767; }
+.shop-theme-gridline .finder-display .shop-feature { border-radius: .55rem; }
+.shop-theme-gridline .finder-display .shop-feature span { border-radius: .35rem; color: #172f29; background: #f5f9f4; }
+.shop-theme-gridline .shop-shelf-head h2 { font-family: "IBM Plex Mono", ui-monospace, monospace; font-weight: 550; }
+.shop-theme-gridline .shop-shelf .shop-tile { border: 1px solid #cfddd4; overflow: clip; border-radius: .5rem; }
