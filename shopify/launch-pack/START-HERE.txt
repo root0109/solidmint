@@ -1,2 +1,0 @@
-Open README.md for the launch instructions and file map.
-Open themes/index.html in a browser to preview the storefronts.

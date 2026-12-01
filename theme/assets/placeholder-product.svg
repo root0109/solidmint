@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Image coming soon">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eef0f4"/><stop offset="1" stop-color="#dfe3ea"/></linearGradient></defs>
+<rect width="600" height="600" fill="url(#g)"/>
+<g fill="none" stroke="#9aa3b2" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+<path d="M300 205 395 255v100l-95 50-95-50V255z"/>
+<path d="M205 255 300 305 395 255M300 305v100"/>
+</g>
+<text x="300" y="480" text-anchor="middle" font-family="system-ui,sans-serif" font-size="26" fill="#8b94a5" letter-spacing="2">IMAGE COMING SOON</text>
+</svg>

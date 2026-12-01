@@ -1,5 +1,0 @@
-{% if compare_at > amount %}
-  <s class="compare-price"><span class="sr-only">{{ 'product.regular_price' | t }} </span>{{ compare_at | money }}</s>
-  <span class="sr-only">{{ 'product.sale_price' | t }} </span>
-{% endif %}
-{{ amount | money }}

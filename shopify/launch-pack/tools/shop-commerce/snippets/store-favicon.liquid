@@ -1,5 +1,0 @@
-{% if settings.favicon != blank %}
-  <link rel="icon" href="{{ settings.favicon | image_url: width: 32, height: 32 }}">
-{% elsif settings.use_solidmint_mark %}
-  <link rel="icon" type="image/svg+xml" href="{{ 'solidmint-mark.svg' | asset_url }}">
-{% endif %}

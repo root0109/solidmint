@@ -1,5 +1,0 @@
-{% if swatch.image or swatch.color %}
-  <span class="commerce-swatch" aria-hidden="true"{% if swatch.color %} style="--swatch-colour:rgb({{ swatch.color.rgb }})"{% endif %}>
-    {% if swatch.image %}{{ swatch.image | image_url: width: 56 | image_tag: width: 56, height: 56, alt: '', loading: 'lazy' }}{% endif %}
-  </span>
-{% endif %}

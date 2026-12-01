@@ -1,0 +1,77 @@
+/* Campaigns: festival looks, banner rail, countdown, offer pop-up, free-delivery bar.
+   Loaded only while a campaign is active. Colours use hsl() on purpose so the Ocean/Forest/Plum/Terracotta
+   presets never recolour a festival or a sale red. */
+body.solidmint-festival {
+  --fest-a: hsl(18 90% 36%); --fest-b: hsl(340 70% 26%);
+  --fest-pattern: repeating-linear-gradient(90deg, var(--fest-a) 0 26px, var(--shop-highlight) 26px 34px, var(--fest-b) 34px 60px);
+}
+body.solidmint-festival-diwali { --shop-highlight: hsl(42 100% 62%); --fest-a: hsl(18 90% 34%); --fest-b: hsl(340 70% 24%); }
+body.solidmint-festival-holi { --shop-highlight: hsl(325 90% 72%); --fest-a: hsl(280 60% 38%); --fest-b: hsl(190 85% 28%);
+  --fest-pattern: repeating-linear-gradient(90deg, hsl(325 90% 62%) 0 24px, hsl(48 100% 60%) 24px 48px, hsl(190 85% 45%) 48px 72px, hsl(130 65% 45%) 72px 96px); }
+body.solidmint-festival-navratri { --shop-highlight: hsl(46 100% 62%); --fest-a: hsl(0 75% 32%); --fest-b: hsl(18 85% 34%); }
+body.solidmint-festival-eid { --shop-highlight: hsl(48 90% 64%); --fest-a: hsl(160 70% 18%); --fest-b: hsl(175 60% 22%); }
+body.solidmint-festival-rakhi { --shop-highlight: hsl(38 95% 68%); --fest-a: hsl(335 65% 30%); --fest-b: hsl(15 75% 34%); }
+body.solidmint-festival-christmas { --shop-highlight: hsl(48 100% 68%); --fest-a: hsl(0 70% 30%); --fest-b: hsl(150 55% 20%);
+  --fest-pattern: repeating-linear-gradient(90deg, hsl(0 70% 38%) 0 20px, hsl(0 0% 96%) 20px 28px, hsl(150 55% 26%) 28px 48px, hsl(0 0% 96%) 48px 56px); }
+body.solidmint-festival-national-day { --shop-highlight: hsl(30 100% 62%); --fest-a: hsl(215 65% 22%); --fest-b: hsl(140 60% 20%);
+  --fest-pattern: linear-gradient(90deg, hsl(28 100% 55%) 0 33.3%, hsl(0 0% 98%) 33.3% 66.6%, hsl(140 65% 32%) 66.6%); }
+body.solidmint-festival-fire-sale { --shop-highlight: hsl(46 100% 58%); --fest-a: hsl(2 85% 34%); --fest-b: hsl(18 90% 32%);
+  --fest-pattern: repeating-linear-gradient(90deg, hsl(2 85% 45%) 0 18px, hsl(30 100% 52%) 18px 34px, hsl(46 100% 58%) 34px 48px); }
+body.solidmint-festival-end-of-season { --shop-highlight: hsl(52 100% 60%); --fest-a: hsl(230 28% 14%); --fest-b: hsl(260 32% 22%); }
+
+/* A thin festive garland over the header and a matching announcement bar. */
+.solidmint-festival .site-header::before { content: ""; display: block; block-size: 6px; background: var(--fest-pattern); }
+.solidmint-festival .shop-announcement { background: linear-gradient(90deg, var(--fest-a), var(--fest-b)); border-bottom-color: transparent; }
+.solidmint-festival .site-footer { border-block-start-color: var(--shop-highlight); background-image: linear-gradient(180deg, color-mix(in srgb, var(--fest-a) 35%, transparent), transparent 40%); }
+
+/* Banner rail: one banner fills the width; several scroll sideways with a peek of the next (no JavaScript). */
+.shop-campaign-rail { display: grid; grid-auto-flow: column; grid-auto-columns: 100%; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; overscroll-behavior-x: contain; }
+.shop-campaign-rail::-webkit-scrollbar { display: none; }
+.shop-campaign-rail.has-multiple { grid-auto-columns: 92%; }
+.shop-campaign-rail.has-multiple:focus-visible { outline: 3px solid var(--shop-action); outline-offset: -3px; }
+.shop-campaign-slide {
+  --c-a: hsl(2 85% 34%); --c-b: hsl(18 90% 32%);
+  position: relative; isolation: isolate; display: grid; align-items: center; scroll-snap-align: start; overflow: clip;
+  min-block-size: clamp(9rem, 22vw, 16rem); color: white; background: linear-gradient(110deg, var(--c-a), var(--c-b));
+}
+.shop-campaign-slide.is-festival { --c-a: var(--fest-a, hsl(18 90% 34%)); --c-b: var(--fest-b, hsl(340 70% 24%)); }
+.shop-campaign-slide.is-info { --c-a: var(--shop-header); --c-b: color-mix(in srgb, var(--shop-header) 65%, var(--shop-action)); }
+.shop-campaign-image { position: absolute; inset: 0; z-index: -2; inline-size: 100%; block-size: 100%; object-fit: cover; }
+.shop-campaign-slide.has-image::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, hsl(0 0% 0% / .66), hsl(0 0% 0% / .1) 75%); }
+.shop-campaign-slide.is-sale:not(.has-image)::after {
+  content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  background: radial-gradient(60% 120% at 90% 120%, hsl(46 100% 58% / .55), transparent 70%), radial-gradient(40% 90% at 70% 130%, hsl(30 100% 52% / .5), transparent 70%);
+}
+.shop-campaign-inner { inline-size: min(96%, 1540px); padding-block: clamp(1rem, 3vw, 2.2rem); }
+.shop-campaign-copy { max-inline-size: 38rem; display: grid; justify-items: start; gap: .4rem; }
+.shop-campaign-copy h2 { margin: 0; font-size: clamp(1.5rem, 4.4vw, 3.1rem); line-height: 1.08; letter-spacing: -.03em; text-wrap: balance; }
+.shop-campaign-text { margin: 0; font-size: clamp(.95rem, 1.6vw, 1.15rem); max-inline-size: 46ch; }
+.shop-campaign-cta { margin-block-start: .5rem; padding: .7rem 1.3rem; border-radius: 999px; background: var(--shop-highlight); color: hsl(30 20% 8%); font-weight: 750; text-decoration: none; min-block-size: 2.75rem; display: inline-flex; align-items: center; }
+.shop-campaign-cta:hover { filter: brightness(.94); }
+.shop-countdown { margin: .15rem 0 0; display: inline-flex; align-items: center; gap: .5rem; padding: .3rem .75rem; border-radius: 999px; background: hsl(0 0% 0% / .35); font: 700 .95rem/1.2 var(--shop-font, system-ui); font-variant-numeric: tabular-nums; }
+.shop-countdown time { letter-spacing: .02em; }
+@media (prefers-reduced-motion: no-preference) {
+  .shop-campaign-slide.is-sale:not(.has-image)::after { animation: sm-flicker 3.2s ease-in-out infinite alternate; will-change: opacity; }
+  @keyframes sm-flicker { from { opacity: .75; } to { opacity: 1; } }
+}
+@media (max-width: 640px) { .shop-campaign-slide { min-block-size: 11rem; } .shop-campaign-copy { max-inline-size: 100%; } }
+
+/* Offer pop-up */
+.shop-offer { inline-size: min(92vw, 26rem); padding: 1.6rem 1.4rem 1.4rem; border: 0; border-radius: 1.1rem; background: var(--shop-paper); color: var(--shop-ink); box-shadow: 0 24px 70px hsl(0 0% 0% / .35); text-align: center; }
+.shop-offer::backdrop { background: hsl(0 0% 6% / .6); }
+.shop-offer h2 { margin: 0 0 .4rem; font-size: 1.6rem; }
+.shop-offer p { margin: 0 0 .8rem; }
+.shop-offer-close { position: absolute; inset-block-start: .4rem; inset-inline-end: .4rem; inline-size: 2.75rem; block-size: 2.75rem; border: 0; font-size: 1.6rem; line-height: 1; border-radius: 50%; }
+.shop-offer-code { display: flex; align-items: center; justify-content: center; gap: .6rem; flex-wrap: wrap; }
+.shop-offer-code code { padding: .45rem .9rem; border: 2px dashed var(--shop-action); border-radius: .5rem; font: 800 1.15rem/1 ui-monospace, Consolas, monospace; letter-spacing: .1em; }
+.shop-offer-code button { min-block-size: 2.75rem; padding-inline: 1rem; border-radius: .5rem; }
+.shop-offer .shop-action { display: inline-flex; align-items: center; min-block-size: 2.75rem; padding: .6rem 1.4rem; border-radius: 999px; background: var(--shop-action); color: white; text-decoration: none; font-weight: 700; }
+
+/* Free-delivery progress on the cart */
+.shop-delivery-progress { margin-block: 0 1rem; padding: .8rem 1rem; border: 1px solid var(--shop-edge); border-radius: var(--shop-panel-radius, .8rem); background: var(--shop-paper); }
+.shop-delivery-progress p { margin: 0 0 .5rem; font-weight: 650; }
+.shop-delivery-progress progress { inline-size: 100%; block-size: .6rem; appearance: none; border: 0; border-radius: 999px; background: color-mix(in srgb, var(--shop-ink) 12%, transparent); overflow: clip; }
+.shop-delivery-progress progress::-webkit-progress-bar { background: color-mix(in srgb, var(--shop-ink) 12%, transparent); }
+.shop-delivery-progress progress::-webkit-progress-value { background: hsl(145 63% 28%); border-radius: 999px; }
+.shop-delivery-progress progress::-moz-progress-bar { background: hsl(145 63% 28%); border-radius: 999px; }
+@media print { .shop-campaign-rail, .shop-offer { display: none !important; } }

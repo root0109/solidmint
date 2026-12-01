@@ -1,0 +1,1347 @@
+{
+ "started": "2026-11-30T16:09:44.470Z",
+ "editions": {
+  "bazaar": [
+   {
+    "width": 390,
+    "route": "/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 390,
+    "route": "/shop/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 390,
+    "route": "/?s=lamp&post_type=product",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 390,
+    "route": "/product/sample-brass-tone-diya-stand/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 390,
+    "route": "/cart/",
+    "issues": [
+     {
+      "type": "small-target",
+      "el": "input.woocommerce-form__input woocommerce-form",
+      "detail": "20x20px"
+     }
+    ],
+    "errors": []
+   },
+   {
+    "width": 390,
+    "route": "/checkout/",
+    "issues": [
+     {
+      "type": "small-target",
+      "el": "input.woocommerce-form__input woocommerce-form",
+      "detail": "20x20px"
+     }
+    ],
+    "errors": []
+   },
+   {
+    "width": 390,
+    "route": "/my-account/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 390,
+    "route": "/my-account/?solidmint_return=http%3A%2F%2Flocalhost%3A18080%2F",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 768,
+    "route": "/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 768,
+    "route": "/shop/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 768,
+    "route": "/?s=lamp&post_type=product",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 768,
+    "route": "/product/sample-brass-tone-diya-stand/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 768,
+    "route": "/cart/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 768,
+    "route": "/checkout/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 768,
+    "route": "/my-account/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 768,
+    "route": "/my-account/?solidmint_return=http%3A%2F%2Flocalhost%3A18080%2F",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 1280,
+    "route": "/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 1280,
+    "route": "/shop/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 1280,
+    "route": "/?s=lamp&post_type=product",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 1280,
+    "route": "/product/sample-brass-tone-diya-stand/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 1280,
+    "route": "/cart/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 1280,
+    "route": "/checkout/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 1280,
+    "route": "/my-account/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 1280,
+    "route": "/my-account/?solidmint_return=http%3A%2F%2Flocalhost%3A18080%2F",
+    "issues": [],
+    "errors": []
+   }
+  ],
+  "market": [
+   {
+    "width": 390,
+    "route": "/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 390,
+    "route": "/shop/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 390,
+    "route": "/?s=lamp&post_type=product",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 390,
+    "route": "/product/sample-brass-tone-diya-stand/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 390,
+    "route": "/cart/",
+    "issues": [
+     {
+      "type": "small-target",
+      "el": "input.woocommerce-form__input woocommerce-form",
+      "detail": "20x20px"
+     }
+    ],
+    "errors": []
+   },
+   {
+    "width": 390,
+    "route": "/checkout/",
+    "issues": [
+     {
+      "type": "small-target",
+      "el": "input.woocommerce-form__input woocommerce-form",
+      "detail": "20x20px"
+     }
+    ],
+    "errors": []
+   },
+   {
+    "width": 390,
+    "route": "/my-account/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 390,
+    "route": "/my-account/?solidmint_return=http%3A%2F%2Flocalhost%3A18080%2F",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 768,
+    "route": "/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 768,
+    "route": "/shop/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 768,
+    "route": "/?s=lamp&post_type=product",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 768,
+    "route": "/product/sample-brass-tone-diya-stand/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 768,
+    "route": "/cart/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 768,
+    "route": "/checkout/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 768,
+    "route": "/my-account/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 768,
+    "route": "/my-account/?solidmint_return=http%3A%2F%2Flocalhost%3A18080%2F",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 1280,
+    "route": "/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 1280,
+    "route": "/shop/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 1280,
+    "route": "/?s=lamp&post_type=product",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 1280,
+    "route": "/product/sample-brass-tone-diya-stand/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 1280,
+    "route": "/cart/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 1280,
+    "route": "/checkout/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 1280,
+    "route": "/my-account/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 1280,
+    "route": "/my-account/?solidmint_return=http%3A%2F%2Flocalhost%3A18080%2F",
+    "issues": [],
+    "errors": []
+   }
+  ],
+  "atlas": [
+   {
+    "width": 390,
+    "route": "/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 390,
+    "route": "/shop/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 390,
+    "route": "/?s=lamp&post_type=product",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 390,
+    "route": "/product/sample-brass-tone-diya-stand/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 390,
+    "route": "/cart/",
+    "issues": [
+     {
+      "type": "small-target",
+      "el": "input.woocommerce-form__input woocommerce-form",
+      "detail": "20x20px"
+     }
+    ],
+    "errors": []
+   },
+   {
+    "width": 390,
+    "route": "/checkout/",
+    "issues": [
+     {
+      "type": "small-target",
+      "el": "input.woocommerce-form__input woocommerce-form",
+      "detail": "20x20px"
+     }
+    ],
+    "errors": []
+   },
+   {
+    "width": 390,
+    "route": "/my-account/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 390,
+    "route": "/my-account/?solidmint_return=http%3A%2F%2Flocalhost%3A18080%2F",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 768,
+    "route": "/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 768,
+    "route": "/shop/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 768,
+    "route": "/?s=lamp&post_type=product",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 768,
+    "route": "/product/sample-brass-tone-diya-stand/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 768,
+    "route": "/cart/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 768,
+    "route": "/checkout/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 768,
+    "route": "/my-account/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 768,
+    "route": "/my-account/?solidmint_return=http%3A%2F%2Flocalhost%3A18080%2F",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 1280,
+    "route": "/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 1280,
+    "route": "/shop/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 1280,
+    "route": "/?s=lamp&post_type=product",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 1280,
+    "route": "/product/sample-brass-tone-diya-stand/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 1280,
+    "route": "/cart/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 1280,
+    "route": "/checkout/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 1280,
+    "route": "/my-account/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 1280,
+    "route": "/my-account/?solidmint_return=http%3A%2F%2Flocalhost%3A18080%2F",
+    "issues": [],
+    "errors": []
+   }
+  ],
+  "gridline": [
+   {
+    "width": 390,
+    "route": "/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 390,
+    "route": "/shop/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 390,
+    "route": "/?s=lamp&post_type=product",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 390,
+    "route": "/product/sample-brass-tone-diya-stand/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 390,
+    "route": "/cart/",
+    "issues": [
+     {
+      "type": "small-target",
+      "el": "input.woocommerce-form__input woocommerce-form",
+      "detail": "20x20px"
+     }
+    ],
+    "errors": []
+   },
+   {
+    "width": 390,
+    "route": "/checkout/",
+    "issues": [
+     {
+      "type": "small-target",
+      "el": "input.woocommerce-form__input woocommerce-form",
+      "detail": "20x20px"
+     }
+    ],
+    "errors": []
+   },
+   {
+    "width": 390,
+    "route": "/my-account/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 390,
+    "route": "/my-account/?solidmint_return=http%3A%2F%2Flocalhost%3A18080%2F",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 768,
+    "route": "/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 768,
+    "route": "/shop/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 768,
+    "route": "/?s=lamp&post_type=product",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 768,
+    "route": "/product/sample-brass-tone-diya-stand/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 768,
+    "route": "/cart/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 768,
+    "route": "/checkout/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 768,
+    "route": "/my-account/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 768,
+    "route": "/my-account/?solidmint_return=http%3A%2F%2Flocalhost%3A18080%2F",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 1280,
+    "route": "/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 1280,
+    "route": "/shop/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 1280,
+    "route": "/?s=lamp&post_type=product",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 1280,
+    "route": "/product/sample-brass-tone-diya-stand/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 1280,
+    "route": "/cart/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 1280,
+    "route": "/checkout/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 1280,
+    "route": "/my-account/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 1280,
+    "route": "/my-account/?solidmint_return=http%3A%2F%2Flocalhost%3A18080%2F",
+    "issues": [],
+    "errors": []
+   }
+  ],
+  "exchange": [
+   {
+    "width": 390,
+    "route": "/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 390,
+    "route": "/shop/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 390,
+    "route": "/?s=lamp&post_type=product",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 390,
+    "route": "/product/sample-brass-tone-diya-stand/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 390,
+    "route": "/cart/",
+    "issues": [
+     {
+      "type": "small-target",
+      "el": "input.woocommerce-form__input woocommerce-form",
+      "detail": "20x20px"
+     }
+    ],
+    "errors": []
+   },
+   {
+    "width": 390,
+    "route": "/checkout/",
+    "issues": [
+     {
+      "type": "small-target",
+      "el": "input.woocommerce-form__input woocommerce-form",
+      "detail": "20x20px"
+     }
+    ],
+    "errors": []
+   },
+   {
+    "width": 390,
+    "route": "/my-account/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 390,
+    "route": "/my-account/?solidmint_return=http%3A%2F%2Flocalhost%3A18080%2F",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 768,
+    "route": "/",
+    "issues": [
+     {
+      "type": "unequal-heights",
+      "el": "section.ex-register",
+      "detail": "side-by-side boxes are 462 vs 38px tall"
+     }
+    ],
+    "errors": []
+   },
+   {
+    "width": 768,
+    "route": "/shop/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 768,
+    "route": "/?s=lamp&post_type=product",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 768,
+    "route": "/product/sample-brass-tone-diya-stand/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 768,
+    "route": "/cart/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 768,
+    "route": "/checkout/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 768,
+    "route": "/my-account/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 768,
+    "route": "/my-account/?solidmint_return=http%3A%2F%2Flocalhost%3A18080%2F",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 1280,
+    "route": "/",
+    "issues": [
+     {
+      "type": "unequal-heights",
+      "el": "section.ex-register",
+      "detail": "side-by-side boxes are 503 vs 38px tall"
+     }
+    ],
+    "errors": []
+   },
+   {
+    "width": 1280,
+    "route": "/shop/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 1280,
+    "route": "/?s=lamp&post_type=product",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 1280,
+    "route": "/product/sample-brass-tone-diya-stand/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 1280,
+    "route": "/cart/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 1280,
+    "route": "/checkout/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 1280,
+    "route": "/my-account/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 1280,
+    "route": "/my-account/?solidmint_return=http%3A%2F%2Flocalhost%3A18080%2F",
+    "issues": [],
+    "errors": []
+   }
+  ],
+  "blockparty": [
+   {
+    "width": 390,
+    "route": "/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 390,
+    "route": "/shop/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 390,
+    "route": "/?s=lamp&post_type=product",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 390,
+    "route": "/product/sample-brass-tone-diya-stand/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 390,
+    "route": "/cart/",
+    "issues": [
+     {
+      "type": "small-target",
+      "el": "input.woocommerce-form__input woocommerce-form",
+      "detail": "20x20px"
+     }
+    ],
+    "errors": []
+   },
+   {
+    "width": 390,
+    "route": "/checkout/",
+    "issues": [
+     {
+      "type": "small-target",
+      "el": "input.woocommerce-form__input woocommerce-form",
+      "detail": "20x20px"
+     }
+    ],
+    "errors": []
+   },
+   {
+    "width": 390,
+    "route": "/my-account/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 390,
+    "route": "/my-account/?solidmint_return=http%3A%2F%2Flocalhost%3A18080%2F",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 768,
+    "route": "/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 768,
+    "route": "/shop/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 768,
+    "route": "/?s=lamp&post_type=product",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 768,
+    "route": "/product/sample-brass-tone-diya-stand/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 768,
+    "route": "/cart/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 768,
+    "route": "/checkout/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 768,
+    "route": "/my-account/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 768,
+    "route": "/my-account/?solidmint_return=http%3A%2F%2Flocalhost%3A18080%2F",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 1280,
+    "route": "/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 1280,
+    "route": "/shop/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 1280,
+    "route": "/?s=lamp&post_type=product",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 1280,
+    "route": "/product/sample-brass-tone-diya-stand/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 1280,
+    "route": "/cart/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 1280,
+    "route": "/checkout/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 1280,
+    "route": "/my-account/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 1280,
+    "route": "/my-account/?solidmint_return=http%3A%2F%2Flocalhost%3A18080%2F",
+    "issues": [],
+    "errors": []
+   }
+  ],
+  "gather": [
+   {
+    "width": 390,
+    "route": "/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 390,
+    "route": "/shop/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 390,
+    "route": "/?s=lamp&post_type=product",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 390,
+    "route": "/product/sample-brass-tone-diya-stand/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 390,
+    "route": "/cart/",
+    "issues": [
+     {
+      "type": "small-target",
+      "el": "input.woocommerce-form__input woocommerce-form",
+      "detail": "20x20px"
+     }
+    ],
+    "errors": []
+   },
+   {
+    "width": 390,
+    "route": "/checkout/",
+    "issues": [
+     {
+      "type": "small-target",
+      "el": "input.woocommerce-form__input woocommerce-form",
+      "detail": "20x20px"
+     }
+    ],
+    "errors": []
+   },
+   {
+    "width": 390,
+    "route": "/my-account/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 390,
+    "route": "/my-account/?solidmint_return=http%3A%2F%2Flocalhost%3A18080%2F",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 768,
+    "route": "/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 768,
+    "route": "/shop/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 768,
+    "route": "/?s=lamp&post_type=product",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 768,
+    "route": "/product/sample-brass-tone-diya-stand/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 768,
+    "route": "/cart/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 768,
+    "route": "/checkout/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 768,
+    "route": "/my-account/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 768,
+    "route": "/my-account/?solidmint_return=http%3A%2F%2Flocalhost%3A18080%2F",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 1280,
+    "route": "/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 1280,
+    "route": "/shop/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 1280,
+    "route": "/?s=lamp&post_type=product",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 1280,
+    "route": "/product/sample-brass-tone-diya-stand/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 1280,
+    "route": "/cart/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 1280,
+    "route": "/checkout/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 1280,
+    "route": "/my-account/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 1280,
+    "route": "/my-account/?solidmint_return=http%3A%2F%2Flocalhost%3A18080%2F",
+    "issues": [],
+    "errors": []
+   }
+  ],
+  "switchyard": [
+   {
+    "width": 390,
+    "route": "/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 390,
+    "route": "/shop/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 390,
+    "route": "/?s=lamp&post_type=product",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 390,
+    "route": "/product/sample-brass-tone-diya-stand/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 390,
+    "route": "/cart/",
+    "issues": [
+     {
+      "type": "small-target",
+      "el": "input.woocommerce-form__input woocommerce-form",
+      "detail": "20x20px"
+     }
+    ],
+    "errors": []
+   },
+   {
+    "width": 390,
+    "route": "/checkout/",
+    "issues": [
+     {
+      "type": "small-target",
+      "el": "input.woocommerce-form__input woocommerce-form",
+      "detail": "20x20px"
+     }
+    ],
+    "errors": []
+   },
+   {
+    "width": 390,
+    "route": "/my-account/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 390,
+    "route": "/my-account/?solidmint_return=http%3A%2F%2Flocalhost%3A18080%2F",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 768,
+    "route": "/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 768,
+    "route": "/shop/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 768,
+    "route": "/?s=lamp&post_type=product",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 768,
+    "route": "/product/sample-brass-tone-diya-stand/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 768,
+    "route": "/cart/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 768,
+    "route": "/checkout/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 768,
+    "route": "/my-account/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 768,
+    "route": "/my-account/?solidmint_return=http%3A%2F%2Flocalhost%3A18080%2F",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 1280,
+    "route": "/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 1280,
+    "route": "/shop/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 1280,
+    "route": "/?s=lamp&post_type=product",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 1280,
+    "route": "/product/sample-brass-tone-diya-stand/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 1280,
+    "route": "/cart/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 1280,
+    "route": "/checkout/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 1280,
+    "route": "/my-account/",
+    "issues": [],
+    "errors": []
+   },
+   {
+    "width": 1280,
+    "route": "/my-account/?solidmint_return=http%3A%2F%2Flocalhost%3A18080%2F",
+    "issues": [],
+    "errors": []
+   }
+  ]
+ },
+ "footers": {
+  "bazaar": {
+   "footer": "rgb(22, 15, 51) | rgb(255, 255, 255) | system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif | 4px | rgb(255, 210, 61)",
+   "shell": "26..1254",
+   "heading": "system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif | 14.88px | 750 | rgb(255, 255, 255)",
+   "link": "16px | rgb(255, 255, 255) | 21.6px | 5.76px",
+   "small": "13.76px | system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif",
+   "columns": "210.016px 210.031px 210.031px 210.031px"
+  },
+  "market": {
+   "footer": "rgb(22, 15, 51) | rgb(255, 255, 255) | system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif | 4px | rgb(255, 210, 61)",
+   "shell": "26..1254",
+   "heading": "system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif | 14.88px | 750 | rgb(255, 255, 255)",
+   "link": "16px | rgb(255, 255, 255) | 21.6px | 5.76px",
+   "small": "13.76px | system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif",
+   "columns": "210.016px 210.031px 210.031px 210.031px"
+  },
+  "atlas": {
+   "footer": "rgb(22, 15, 51) | rgb(255, 255, 255) | system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif | 4px | rgb(255, 210, 61)",
+   "shell": "26..1254",
+   "heading": "system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif | 14.88px | 750 | rgb(255, 255, 255)",
+   "link": "16px | rgb(255, 255, 255) | 21.6px | 5.76px",
+   "small": "13.76px | system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif",
+   "columns": "210.016px 210.031px 210.031px 210.031px"
+  },
+  "gridline": {
+   "footer": "rgb(22, 15, 51) | rgb(255, 255, 255) | system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif | 4px | rgb(255, 210, 61)",
+   "shell": "26..1254",
+   "heading": "system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif | 14.88px | 750 | rgb(255, 255, 255)",
+   "link": "16px | rgb(255, 255, 255) | 21.6px | 5.76px",
+   "small": "13.76px | system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif",
+   "columns": "210.016px 210.031px 210.031px 210.031px"
+  },
+  "exchange": {
+   "footer": "rgb(22, 15, 51) | rgb(255, 255, 255) | system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif | 4px | rgb(255, 210, 61)",
+   "shell": "26..1254",
+   "heading": "system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif | 14.88px | 750 | rgb(255, 255, 255)",
+   "link": "16px | rgb(255, 255, 255) | 21.6px | 5.76px",
+   "small": "13.76px | system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif",
+   "columns": "210.016px 210.031px 210.031px 210.031px"
+  },
+  "blockparty": {
+   "footer": "rgb(22, 15, 51) | rgb(255, 255, 255) | system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif | 4px | rgb(255, 210, 61)",
+   "shell": "26..1254",
+   "heading": "system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif | 14.88px | 750 | rgb(255, 255, 255)",
+   "link": "16px | rgb(255, 255, 255) | 21.6px | 5.76px",
+   "small": "13.76px | system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif",
+   "columns": "210.016px 210.031px 210.031px 210.031px"
+  },
+  "gather": {
+   "footer": "rgb(22, 15, 51) | rgb(255, 255, 255) | system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif | 4px | rgb(255, 210, 61)",
+   "shell": "26..1254",
+   "heading": "system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif | 14.88px | 750 | rgb(255, 255, 255)",
+   "link": "16px | rgb(255, 255, 255) | 21.6px | 5.76px",
+   "small": "13.76px | system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif",
+   "columns": "206.719px 206.734px 206.734px 206.734px"
+  },
+  "switchyard": {
+   "footer": "rgb(22, 15, 51) | rgb(255, 255, 255) | system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif | 4px | rgb(255, 210, 61)",
+   "shell": "26..1254",
+   "heading": "system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif | 14.88px | 750 | rgb(255, 255, 255)",
+   "link": "16px | rgb(255, 255, 255) | 21.6px | 5.76px",
+   "small": "13.76px | system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif",
+   "columns": "206.719px 206.734px 206.734px 206.734px"
+  }
+ }
+}

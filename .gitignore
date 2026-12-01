@@ -1,8 +1,10 @@
-/woo/.runtime/
-/woo/dist/
+/.runtime/
+/dist/
+.DS_Store
 node_modules/
 __pycache__/
 *.py[cod]
 .env
 .env.*
 !.env.example
+/qa/woocommerce.zip
